@@ -10,5 +10,6 @@
 | Metodología | Revisión sistemática de la literatura 2009–2022 (trabajos académicos y comerciales), con 5 preguntas de investigación sobre gestión, compartición y procesamiento de datos genómicos con blockchain |
 | Hallazgo | Blockchain se propone como infraestructura segura y auditable para compartir datos genómicos, con control de propiedad, procedencia y control de acceso; el campo es mayoritariamente conceptual, con pocos despliegues en producción |
 | Evidencia | Moderada como síntesis (revisión sistemática), débil como prueba de eficacia: no es un experimento y no demuestra que blockchain supere a los sistemas tradicionales |
+| Criterios de calidad | No aplica directamente (no es un modelo de IA/predicción; es una revisión sistemática sobre genómica humana — análogo, no evidencia animal). Principios: metodología de revisión sistemática transparente (5 preguntas de investigación, literatura 2009–2022). No es un experimento; no demuestra eficacia. |
 | Aplicación | Principios de diseño transferibles a Genome ID: almacenar datos genómicos fuera de cadena + hash/consentimiento en cadena, procedencia y control de acceso |
 | Limitaciones | Solo genómica humana; ninguna validación en animales; no evalúa credenciales genéticas animales ni pasaportes digitales; muchas soluciones incluidas son propuestas, no sistemas en uso |

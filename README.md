@@ -38,10 +38,25 @@ Cada estudio se registra con la misma ficha, para poder comparar, buscar y reuti
 | Metodología | SNP, STR, secuenciación, etc. |
 | Hallazgo | Qué descubrieron |
 | Evidencia | Qué tan sólida es |
+| Criterios de calidad | Evaluación de la solidez de la evidencia con el marco TRIPOD+AI, PROBAST+AI y STARD-AI |
 | Aplicación | Cómo podría utilizarse |
 | Limitaciones | Qué no demuestra el estudio |
 
 Ver la plantilla en [TEMPLATE.md](TEMPLATE.md).
+
+### Criterios de calidad
+
+Para evaluar qué tan sólida es la evidencia de cada estudio, la biblioteca usa como marco tres estándares de la medicina humana: TRIPOD+AI, PROBAST+AI y STARD-AI. No existe una versión veterinaria de ninguno de los tres, por lo que se aplican aquí como marco de referencia, no como norma veterinaria.
+
+- **TRIPOD+AI (2024, BMJ)**: lista de 27 ítems que debe cumplir el informe de un modelo de predicción — qué datos se usaron, cómo se calibró y cómo se validó. Sirve para comprobar si un estudio reporta lo necesario para reproducir y evaluar el modelo.
+- **PROBAST+AI (2025, BMJ)**: herramienta para juzgar el riesgo de sesgo y la aplicabilidad de un modelo de predicción — 16 preguntas de señalización para el desarrollo y 18 para la evaluación. Sirve para detectar sesgos, por ejemplo datos de prueba ya vistos en el entrenamiento o muestras de un solo centro.
+- **STARD-AI (2025, Nature Medicine)**: 18 ítems añadidos a la lista clásica de estudios de precisión diagnóstica, específicos para IA. Sirve para comprobar si un estudio de precisión diagnóstica reporta sensibilidad, especificidad y valores predictivos con el contexto necesario: prevalencia, verdad de referencia y validación externa.
+
+Cómo se usan en la biblioteca:
+
+- En estudios con modelos de IA o de predicción, los tres criterios se aplican directamente: la ficha anota si el estudio reporta validación externa, si evaluó el riesgo de sesgo y si su reporte es transparente y reproducible.
+- En el resto de los estudios (genética clásica: marcadores SNP/STR, genomas de referencia, GWAS, pruebas genéticas), los criterios no aplican directamente, pero sus principios sí: validación externa o replicación independiente, riesgo de sesgo, tamaño de muestra y transparencia del reporte. La ficha lo anota como tal.
+- Ninguno de los 16 estudios iniciales es un modelo de IA o de predicción clínica, por lo que en esta primera tanda los criterios se aplican por principios. Los estudios nuevos — incluidas las actualizaciones semanales — llevarán el campo "Criterios de calidad" desde su primera versión, con la evaluación directa cuando el estudio sea un modelo de IA.
 
 ### Criterio de inclusión
 
