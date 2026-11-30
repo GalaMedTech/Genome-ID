@@ -39,6 +39,7 @@ Cada estudio se registra con la misma ficha, para poder comparar, buscar y reuti
 | Hallazgo | Qué descubrieron |
 | Evidencia | Qué tan sólida es |
 | Criterios de calidad | Evaluación de la solidez de la evidencia con el marco TRIPOD+AI, PROBAST+AI y STARD-AI |
+| Evidencia clínica | Si existe evidencia en historias clínicas a gran escala (VetCompass, Banfield) o en cohortes grandes publicadas que confirme el marcador en poblaciones reales, con su fuente publicada; si no existe, "Sin evidencia clínica a gran escala publicada" |
 | Aplicación | Cómo podría utilizarse |
 | Limitaciones | Qué no demuestra el estudio |
 
@@ -57,6 +58,13 @@ Cómo se usan en la biblioteca:
 - En estudios con modelos de IA o de predicción, los tres criterios se aplican directamente: la ficha anota si el estudio reporta validación externa, si evaluó el riesgo de sesgo y si su reporte es transparente y reproducible.
 - En el resto de los estudios (genética clásica: marcadores SNP/STR, genomas de referencia, GWAS, pruebas genéticas), los criterios no aplican directamente, pero sus principios sí: validación externa o replicación independiente, riesgo de sesgo, tamaño de muestra y transparencia del reporte. La ficha lo anota como tal.
 - Ninguno de los 16 estudios iniciales es un modelo de IA o de predicción clínica, por lo que en esta primera tanda los criterios se aplican por principios. Los estudios nuevos — incluidas las actualizaciones semanales — llevarán el campo "Criterios de calidad" desde su primera versión, con la evaluación directa cuando el estudio sea un modelo de IA.
+
+### Evidencia clínica y perfiles de riesgo
+
+Además de la ficha de cada estudio, la biblioteca añade una capa de evidencia clínica: el campo "Evidencia clínica" (campo 10, después de "Criterios de calidad") anota si existe evidencia en historias clínicas a gran escala (VetCompass, Banfield State of Pet Health) o en cohortes grandes publicadas que confirme el marcador en poblaciones reales, con su fuente publicada. Cuando no existe evidencia publicada, la ficha lo dice exactamente así: "Sin evidencia clínica a gran escala publicada". Solo se usa información publicada y verificable; no se inventan datos, cifras ni estudios.
+
+- [Análisis de huecos](analisis-huecos.md): cruza la carga clínica publicada por raza y enfermedad con los estudios de la biblioteca y prioriza qué estudios buscar en las próximas actualizaciones semanales.
+- [Perfiles de riesgo por raza](perfiles-riesgo/): primer perfil para el [bulldog francés](perfiles-riesgo/bulldog-frances.md) y el [labrador retriever](perfiles-riesgo/labrador-retriever.md), que cruzan los marcadores genéticos de la biblioteca con la prevalencia clínica publicada.
 
 ### Criterio de inclusión
 

@@ -9,5 +9,6 @@
 | Hallazgo | El ensayo es exacto, específico, reproducible y robusto; obtiene perfiles completos con solo 31,25 pg de ADN canino, con poder combinado de discriminación de 0,999999999999999999 y de exclusión de 0,999996451039850 |
 | Evidencia | Fuerte. Validación según guías SWGDAM y OSAC forense de fauna (PCR, precisión, especificidad de especie, sensibilidad, estabilidad, repetibilidad, reproducibilidad); estudio poblacional con 500 perros no emparentados y 16 casos de paternidad |
 | Criterios de calidad | No aplica directamente (no es un modelo de IA/predicción; es la validación de un ensayo STR). Principios que sí cumple: validación analítica completa según las guías forenses SWGDAM y OSAC (sensibilidad, especificidad, estabilidad, repetibilidad, reproducibilidad) y población de referencia de 500 perros no emparentados. Validación externa en una población independiente no reportada. |
+| Evidencia clínica | Sin evidencia clínica a gran escala publicada |
 | Aplicación | Identificación individual forense de perros y pruebas de parentesco/paternidad; control de pedigrí y programas de cría |
 | Limitaciones | Es la validación de un kit comercial concreto (Tronfo); la población de referencia son los 500 perros muestreados, por lo que las frecuencias alélicas pueden no extrapolarse a todas las razas o poblaciones |

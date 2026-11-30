@@ -11,5 +11,6 @@
 | Hallazgo | Propone NFT como certificados digitales seguros para el historial sanitario individual de cada bovino, con trazabilidad y automatización de citas, medicación y seguros; la evaluación de rendimiento reporta 4,1 ms de retraso, 249,8 TPS y 1,1 ms hasta finalidad |
 | Evidencia | Débil-moderada: es un marco/prototipo con evaluación de rendimiento (benchmark), sin despliegue en granjas reales ni animales reales probados |
 | Criterios de calidad | No aplica directamente (no es un modelo de IA/predicción; es un marco/prototipo blockchain — análogo, sin datos genéticos). Principios: evaluación de rendimiento (benchmark) reportada; sin despliegue en granjas reales ni animales reales probados. No hay validación externa. |
+| Evidencia clínica | Sin evidencia clínica a gran escala publicada |
 | Aplicación | Plantilla transferible: un NFT/certificado por animal podría anclar un resultado genético verificado (hash en cadena, datos fuera de cadena) como pasaporte digital |
 | Limitaciones | No contiene datos genéticos ni pruebas genéticas; no hay validación en campo; las cifras de rendimiento son de laboratorio; escalabilidad, coste y privacidad en granjas reales no están probados; revista de sistemas, no veterinaria |
