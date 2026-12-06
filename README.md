@@ -24,6 +24,54 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Bioinformática y análisis de datos](07-bioinformatica-analisis-datos/)
 - [Blockchain y credenciales genéticas](08-blockchain-credenciales-geneticas/)
 
+### Índice de estudios (30)
+
+**1. Identificación genética individual (3)**
+- [Ensayo STR 30-plex para identificación individual canina](01-identificacion-genetica-individual/liu-2024-30-plex-str-perro.md) — Liu et al. 2024
+- [Panel STR forense felino — 11 loci para individualización genética](01-identificacion-genetica-individual/menotti-raymond-2005-panel-str-11plex-gato.md) — Menotti-Raymond et al. 2005
+- [STR nineplex para identificación y parentesco canino](01-identificacion-genetica-individual/van-asch-2009-str-nineplex-perro.md) — van Asch et al. 2009
+
+**2. Marcadores SNP y STR (3)**
+- [Estandarización de un panel SNP para parentesco e identificación en el gato doméstico](02-marcadores-snp-str/de-groot-2021-panel-snp-gato.md) — de Groot et al. 2021
+- [Panel SNP ISAG-ICAR para control de parentesco bovino](02-marcadores-snp-str/schutz-brenig-2015-panel-snp-isag-bovino.md) — Schütz y Brenig 2015
+- [Caracterización genética de cuatro razas de perro con microarray CanineHD](02-marcadores-snp-str/yang-2019-caninehd-snp-perro.md) — Yang et al. 2019
+
+**3. Genómica animal (5)**
+- [Genoma de referencia del ganado taurino](03-genomica-animal/elsik-2009-genoma-bovino.md) — Elsik et al. 2009
+- [Genoma del cerdo doméstico y evolución porcina](03-genomica-animal/groenen-2012-genoma-cerdo.md) — Groenen et al. 2012
+- [Genoma del perro doméstico](03-genomica-animal/lindblad-toh-2005-genoma-perro.md) — Lindblad-Toh et al. 2005
+- [Genoma de referencia del gato doméstico](03-genomica-animal/montague-2014-genoma-gato.md) — Montague et al. 2014
+- [Genoma del caballo doméstico](03-genomica-animal/wade-2009-genoma-caballo.md) — Wade et al. 2009
+
+**4. Enfermedades hereditarias (7)**
+- [Mielopatía degenerativa canina — mutación SOD1](04-enfermedades-hereditarias/awano-2009-sod1-mielopatia-degenerativa.md) — Awano et al. 2009
+- [Condrodistrofia y enfermedad del disco intervertebral — retrogén FGF4 (CFA12)](04-enfermedades-hereditarias/brown-2017-fgf4-ivdd.md) — Brown et al. 2017
+- [Polineuropatía hereditaria de inicio juvenil — deleción en ARHGEF10](04-enfermedades-hereditarias/ekenstedt-2014-arhgef10-polineuropatia.md) — Ekenstedt et al. 2014
+- [Enfermedad renal poliquística felina — mutación PKD1](04-enfermedades-hereditarias/lyons-2004-pkd1-gato-persa.md) — Lyons et al. 2004
+- [Sensibilidad a ivermectina — deleción en ABCB1 (MDR1)](04-enfermedades-hereditarias/mealey-2001-abcb1-ivermectina.md) — Mealey et al. 2001
+- [Cardiomiopatía hipertrófica felina — mutación MYBPC3 en Maine Coon](04-enfermedades-hereditarias/meurs-2005-mybpc3-maine-coon.md) — Meurs et al. 2005
+- [Obesidad en labrador retriever — deleción en POMC](04-enfermedades-hereditarias/raffan-2016-pomc-obesidad-labrador.md) — Raffan et al. 2016
+
+**5. Variantes asociadas con características físicas (4)**
+- [Patrones de color del perro explicados por promotores modulares de ASIP](05-variantes-rasgos-fisicos/bannasch-2021-asip-color-perro.md) — Bannasch et al. 2021
+- [Braquicefalia canina — retrotransposón LINE-1 en SMOC2](05-variantes-rasgos-fisicos/marchant-2017-smoc2-braquicefalia.md) — Marchant et al. 2017
+- [Diversidad de la forma del cráneo canino — variante en BMP3](05-variantes-rasgos-fisicos/schoenebeck-2012-bmp3-craneo.md) — Schoenebeck et al. 2012
+- [Un solo alelo IGF1 es un determinante mayor del tamaño pequeño en perros](05-variantes-rasgos-fisicos/sutter-2007-igf1-tamano-perro.md) — Sutter et al. 2007
+
+**6. Pruebas genéticas veterinarias (3)**
+- [Variantes de enfermedad en más de 100.000 perros — cribado genético poblacional](06-pruebas-geneticas-veterinarias/donner-2018-variantes-enfermedad-100000-perros.md) — Donner et al. 2018
+- [Una crisis de identidad canina: pruebas genéticas de raza en perros de refugio](06-pruebas-geneticas-veterinarias/gunter-2018-pruebas-raza-refugio.md) — Gunter et al. 2018
+- [Muchas pruebas genéticas caninas directas al consumidor pueden identificar la raza de perros de raza pura](06-pruebas-geneticas-veterinarias/rando-2024-pruebas-dtc-perro.md) — Rando et al. 2024
+
+**7. Bioinformática y análisis de datos (3)**
+- [Imputación de datos de genotipado canino con 365 genomas completos](07-bioinformatica-analisis-datos/hayward-2019-imputacion-genotipos-perro.md) — Hayward et al. 2019
+- [Catálogo completo de variantes biomédicas basado en genomas de 582 perros y 8 lobos](07-bioinformatica-analisis-datos/jagannathan-2019-catalogo-variantes-perro.md) — Jagannathan et al. 2019
+- [Dog10K — secuenciación de 2.000 cánidos](07-bioinformatica-analisis-datos/meadows-2023-dog10k-2000-canidos.md) — Meadows et al. 2023
+
+**8. Blockchain y credenciales genéticas (2)**
+- [Blockchain para genómica: revisión sistemática de la literatura](08-blockchain-credenciales-geneticas/alghazwi-2022-blockchain-genomica-revision.md) — Alghazwi et al. 2022
+- [Gestión de producción lechera y salud bovina con NFTs y contratos inteligentes en blockchain](08-blockchain-credenciales-geneticas/krishnan-2025-blockchain-nft-bovino.md) — Krishnan y Ganesan 2025
+
 ### Cómo se organiza
 
 El repositorio tiene una carpeta por tema. Dentro de cada carpeta, un archivo por estudio.
