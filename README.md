@@ -64,7 +64,7 @@ Cómo se usan en la biblioteca:
 Además de la ficha de cada estudio, la biblioteca añade una capa de evidencia clínica: el campo "Evidencia clínica" (campo 10, después de "Criterios de calidad") anota si existe evidencia en historias clínicas a gran escala (VetCompass, Banfield State of Pet Health) o en cohortes grandes publicadas que confirme el marcador en poblaciones reales, con su fuente publicada. Cuando no existe evidencia publicada, la ficha lo dice exactamente así: "Sin evidencia clínica a gran escala publicada". Solo se usa información publicada y verificable; no se inventan datos, cifras ni estudios.
 
 - [Análisis de huecos](analisis-huecos.md): cruza la carga clínica publicada por raza y enfermedad con los estudios de la biblioteca y prioriza qué estudios buscar en las próximas actualizaciones semanales.
-- [Perfiles de riesgo por raza](perfiles-riesgo/): primer perfil para el [bulldog francés](perfiles-riesgo/bulldog-frances.md) y el [labrador retriever](perfiles-riesgo/labrador-retriever.md), que cruzan los marcadores genéticos de la biblioteca con la prevalencia clínica publicada.
+- [Perfiles de riesgo por raza](perfiles-riesgo/): perfiles para el [bulldog francés](perfiles-riesgo/bulldog-frances.md), el [labrador retriever](perfiles-riesgo/labrador-retriever.md) y el [san bernardo](perfiles-riesgo/san-bernardo.md), que cruzan los marcadores genéticos de la biblioteca con la prevalencia clínica publicada.
 
 ### Criterio de inclusión
 
