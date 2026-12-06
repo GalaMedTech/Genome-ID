@@ -1,6 +1,19 @@
 # Análisis de huecos — carga clínica frente a cobertura genética
 
-Fecha: 30 de noviembre de 2026; actualizado 6 de diciembre de 2026 (se añade la Prioridad 6: san bernardo, y su perfil de riesgo). Alcance: perros y gatos, a partir de la carga clínica publicada (VetCompass, Banfield State of Pet Health) cruzada con los 16 estudios actuales de la biblioteca.
+Fecha: 30 de noviembre de 2026; actualizado 6 de diciembre de 2026 (se añade la Prioridad 6: san bernardo, y su perfil de riesgo).
+
+## Actualización semanal — 6 de diciembre de 2026
+
+Se añadieron 14 estudios verificados a la biblioteca (de 16 a 30 estudios en total), cubriendo parte de las acciones priorizadas:
+
+- **Prioridad 1 (BOAS)**: fichados Marchant et al. 2017 (*SMOC2*, Tema 5) y Schoenebeck et al. 2012 (*BMP3*, Tema 5). Pendientes: Packer et al. 2015 y Liu et al. 2017 (riesgo conformacional de BOAS).
+- **Prioridad 2 (obesidad)**: fichado Raffan et al. 2016 (deleción *POMC*, Tema 4).
+- **Prioridad 3 (IVDD)**: fichado Brown et al. 2017 (retrogén *FGF4* CFA12, Tema 4).
+- **Prioridad 5 (felinas)**: fichados Lyons et al. 2004 (*PKD1*, Tema 4) y Meurs et al. 2005 (*MYBPC3*, Tema 4).
+- **Prioridad 6 (san bernardo)**: fichado Ekenstedt et al. 2014 (deleción *ARHGEF10*, Tema 4). Pendientes: Bech-Nielsen et al. 1978 (osteosarcoma familiar) y Karlsson et al. 2013 (GWAS multirraza de osteosarcoma, sin san bernardo).
+- **Prioridad 4 (displasia de cadera/artrosis)**: pendiente — Lavrijsen et al. 2014 y el GWAS sueco 2024 (Kieler et al.) quedan para la próxima actualización.
+- **Otros temas**: panel STR forense felino (Menotti-Raymond et al. 2005, Tema 1); panel SNP ISAG-ICAR bovino (Schütz y Brenig 2015, Tema 2); genomas de gato (Montague et al. 2014), bovino (Elsik et al. 2009) y cerdo (Groenen et al. 2012) (Tema 3); cribado de 152 variantes en más de 100.000 perros (Donner et al. 2018, Tema 6); Dog10K, secuenciación de 2.000 cánidos (Meadows et al. 2023, Tema 7).
+- **Tema 8 (blockchain)**: sin estudios nuevos sólidos esta semana; sigue con sus 2 análogos y sin estudios directos de credenciales genéticas animales. Alcance: perros y gatos, a partir de la carga clínica publicada (VetCompass, Banfield State of Pet Health) cruzada con los 16 estudios actuales de la biblioteca.
 
 ## Método
 

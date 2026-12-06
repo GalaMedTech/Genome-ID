@@ -1,0 +1,14 @@
+# Panel STR forense felino — 11 loci para individualización genética
+
+| Elemento | Información |
+| --- | --- |
+| Publicación | Menotti-Raymond MA, David VA, Wachter LL, Butler JM, O'Brien SJ. "An STR forensic typing system for genetic individualization of domestic cat (*Felis catus*) samples". *Journal of Forensic Sciences*, 2005;50(5):1061–1070. [https://doi.org/10.1520/jfs2004317](https://doi.org/10.1520/jfs2004317) |
+| Especie | Gato doméstico (*Felis catus*) |
+| Tema | Identificación genética individual |
+| Metodología | Panel forense de 11 loci STR tetranucleotídicos (motivos de 3–4 pb) + locus de identificación de sexo (SRY), amplificados en multiplex por PCR; caracterización de 49 loci STR candidatos y evaluación de frecuencias en poblaciones de gatos; herencia mendeliana comprobada en un pedigrí multigeneracional |
+| Hallazgo | Los 11 loci seleccionados están no ligados, bien distribuidos en los 18 autosomas felinos y son muy heterocigotos en razas de gatos (heterocigosidad media del panel 0,71 en razas, 0,86 en gatos mestizos). El poder de discriminación es de moderado a alto: probabilidad de coincidencia media (Pm) de 3,7E-06 en razas y 5,31E-08 en gatos mestizos. El protocolo multiplex es específico de especie y robusto, y genera un perfil con tan solo 0,125 ng de ADN genómico |
+| Evidencia | Sólida para un panel forense: 49 loci candidatos evaluados, herencia mendeliana verificada en pedigrí, heterocigosidad medida en 28 razas y en gatos mestizos, y validación de desarrollo posterior (Coomber et al. 2007) que confirmó especificidad de especie, reproducibilidad en sangre, pelo y mucosa bucal del mismo individuo (n = 13), y herencia y tasas de mutación en un pedigrí de 263 gatos |
+| Criterios de calidad | No aplica directamente (no es un modelo de IA/predicción; es un panel de marcadores STR con validación forense). Principios que sí cumple: validación de desarrollo independiente (Coomber et al. 2007, *Croatian Medical Journal* 48:547–555), reproducibilidad en varios tipos de tejido y especificidad de especie comprobada frente a 26 especies de mamíferos norteamericanos. Limitación: la probabilidad de coincidencia se calculó por raza y para gatos mestizos, no para una población general sin estructura |
+| Evidencia clínica | Sin evidencia clínica a gran escala publicada |
+| Aplicación | Individualización genética forense de muestras de gato (escenas de crimen, identificación de tejidos), pruebas de parentesco felino y base para paneles de identificación individual en gatos |
+| Limitaciones | El poder de discriminación es moderado en algunas razas (Pm media 3,7E-06, menor que en gatos mestizos); el panel se diseñó y validó en poblaciones de razas y mestizos concretas, por lo que sus frecuencias alélicas no son extrapolables sin más a otras poblaciones; no incluye SNP, por lo que no sustituye a los paneles de parentesco SNP estandarizados más recientes (de Groot et al. 2021) |

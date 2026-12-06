@@ -1,0 +1,14 @@
+# Cardiomiopatía hipertrófica felina — mutación MYBPC3 en Maine Coon
+
+| Elemento | Información |
+| --- | --- |
+| Publicación | Meurs KM, Sanchez X, David RM, Bowles NE, Towbin JA, Reiser PJ, Kittleson JA, Munro MJ, Dryburgh K, Macdonald KA, Kittleson MD. "A cardiac myosin binding protein C mutation in the Maine Coon cat with familial hypertrophic cardiomyopathy". *Human Molecular Genetics*, 2005;14(23):3587–3593. [https://doi.org/10.1093/hmg/ddi386](https://doi.org/10.1093/hmg/ddi386) |
+| Especie | Gato doméstico (*Felis catus*) — Maine Coon |
+| Tema | Enfermedades hereditarias |
+| Metodología | Gen candidato (*MYBPC3*) elegido tras detectar reducción de la proteína en miocardio de gatos afectados frente a controles (P < 0,001); secuenciación del gen y evaluación de si el cambio altera el aminoácido, si está conservado y si cambia la estructura de la proteína |
+| Hallazgo | Un cambio de un solo par de bases (G→C) en el gen felino *MYBPC3* — mutación A31P (alanina por prolina en el codón 31) — altera computacionalmente la conformación de la proteína y produce desorganización sarcomérica. Es la primera mutación espontánea descrita que causa cardiomiopatía hipertrófica (HCM) en una especie no humana y el primer modelo animal grande espontáneo de HCM familiar |
+| Evidencia | Sólida para una variante causal: gen candidato elegido por evidencia proteica (reducción de MYBPC3 en miocardio afectado), mutación única que segrega con la enfermedad familiar y cambio predicho de conformación proteica con desorganización sarcomérica; la HCM es una de las causas más frecuentes de muerte súbita cardiaca y es familiar en al menos el 60 % de los casos humanos |
+| Criterios de calidad | No aplica directamente (no es un modelo de IA/predicción; es un estudio de gen candidato con secuenciación). Principios que sí cumple: evidencia proteica previa en tejido afectado, cambio de aminoácido conservado y coherencia con la HCM humana (mutaciones en genes sarcoméricos, incluido *MYBPC3*). Limitación: la causalidad se apoya en una familia/serie de gatos afectados y en predicción computacional, sin validación funcional directa de la proteína mutante |
+| Evidencia clínica | Sin evidencia clínica a gran escala publicada |
+| Aplicación | Prueba genética de HCM familiar en Maine Coon (cribado de reproductores, detección de portadores antes de la aparición de signos); modelo animal grande espontáneo para estudiar la fisiopatología de la HCM y evaluar intervenciones farmacológicas o genéticas |
+| Limitaciones | La mutación se describió en la HCM familiar del Maine Coon; no explica todos los casos de HCM felina ni de otras razas (existen otras mutaciones, p. ej. R820W, y casos sin mutación conocida); la penetrancia es incompleta y la edad de aparición variable, por lo que un resultado positivo indica riesgo, no certeza de enfermedad; la validación funcional directa de la proteína mutante no se realizó en este estudio |

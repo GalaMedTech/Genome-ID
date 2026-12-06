@@ -1,0 +1,14 @@
+# Condrodistrofia y enfermedad del disco intervertebral — retrogén FGF4 (CFA12)
+
+| Elemento | Información |
+| --- | --- |
+| Publicación | Brown EA, Dickinson PJ, Mansour T, Sturges BK, Aguilar M, Young AE, Korff C, Lind J, Ettinger CL, Varon S, Pollard R, Brown CT, Raudsepp T, Bannasch DL. "*FGF4* retrogene on CFA12 is responsible for chondrodystrophy and intervertebral disc disease in dogs". *Proceedings of the National Academy of Sciences of the USA (PNAS)*, 2017;114(43):11476–11481. [https://doi.org/10.1073/pnas.1709082114](https://doi.org/10.1073/pnas.1709082114) |
+| Especie | Perro (*Canis lupus familiaris*) — varias razas condrodistróficas (p. ej. teckel, beagle, bulldog francés) |
+| Tema | Enfermedades hereditarias |
+| Metodología | Dos GWAS independientes (displasia esquelética/patas cortas dentro de una raza, y enfermedad del disco intervertebral entre razas) + secuenciación de genoma completo para identificar el retrogén en la región compartida del cromosoma CFA12 |
+| Hallazgo | Los dos GWAS señalaron la misma región en CFA12. La secuenciación de genoma completo identificó un retrogén de *FGF4* muy expresado en esa región, que segrega con la longitud de las extremidades y tiene una odds ratio de 51,23 (IC 95 %: 46,69–56,20) para enfermedad del disco intervertebral (IVDD). Es un ejemplo único de varias retrocopias causantes de enfermedad del mismo gen parental en una especie de mamífero |
+| Evidencia | Muy sólida para una variante causal: dos GWAS independientes convergentes en la misma región, identificación del retrogén por secuenciación completa y odds ratio muy alta (51,23) para IVDD; la carga clínica es alta (la condrodistrofia con enfermedad discal es frecuente en razas populares como teckel, beagle y bulldog francés) |
+| Criterios de calidad | No aplica directamente (no es un modelo de IA/predicción; es un estudio de asociación con secuenciación). Principios que sí cumple: dos GWAS independientes en la misma región, identificación molecular del retrogén y efecto de gran magnitud con intervalo de confianza estrecho. Limitación: la OR se estimó en el diseño del estudio y no equivale a riesgo absoluto en una raza concreta |
+| Evidencia clínica | Sin evidencia clínica a gran escala publicada |
+| Aplicación | Prueba genética de riesgo de condrodistrofia e IVDD en razas predispuestas (selección de reproductores, asesoramiento al propietario); base para la eliminación selectiva de una enfermedad médicamente devastadora; modelo para estudiar la biología de los retrogenes |
+| Limitaciones | La presencia del retrogén no equivale a diagnóstico de IVDD: muchos perros portadores no desarrollan la enfermedad y otros factores (raza, edad, peso, ambiente) modulan el riesgo; el estudio no establece un programa de cribado clínico validado; la OR de 51,23 describe asociación, no riesgo absoluto individual |
