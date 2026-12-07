@@ -24,7 +24,7 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Bioinformática y análisis de datos](07-bioinformatica-analisis-datos/)
 - [Blockchain y credenciales genéticas](08-blockchain-credenciales-geneticas/)
 
-### Índice de estudios (38)
+### Índice de estudios (54)
 
 **1. Identificación genética individual (3)**
 - [Ensayo STR 30-plex para identificación individual canina](01-identificacion-genetica-individual/liu-2024-30-plex-str-perro.md) — Liu et al. 2024
@@ -36,12 +36,28 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Panel SNP ISAG-ICAR para control de parentesco bovino](02-marcadores-snp-str/schutz-brenig-2015-panel-snp-isag-bovino.md) — Schütz y Brenig 2015
 - [Caracterización genética de cuatro razas de perro con microarray CanineHD](02-marcadores-snp-str/yang-2019-caninehd-snp-perro.md) — Yang et al. 2019
 
-**3. Genómica animal (5)**
+**3. Genómica animal (21)**
+- [Genoma caprino de referencia ARS1](03-genomica-animal/bickhart-2017-genoma-caprino-ars1.md) — Bickhart et al. 2017
+- [Genoma felino de referencia Felis_catus_9.0](03-genomica-animal/buckley-2020-genoma-gato-felis-catus-9.md) — Buckley et al. 2020
+- [Genoma del conejo](03-genomica-animal/carneiro-2014-genoma-conejo.md) — Carneiro et al. 2014
+- [Genoma del pavo doméstico](03-genomica-animal/dalloul-2010-genoma-pavo.md) — Dalloul et al. 2010
+- [Genoma de la cabra doméstica](03-genomica-animal/dong-2013-genoma-caprino.md) — Dong et al. 2013
 - [Genoma de referencia del ganado taurino](03-genomica-animal/elsik-2009-genoma-bovino.md) — Elsik et al. 2009
 - [Genoma del cerdo doméstico y evolución porcina](03-genomica-animal/groenen-2012-genoma-cerdo.md) — Groenen et al. 2012
+- [Genoma del pato](03-genomica-animal/huang-2013-genoma-pato.md) — Huang et al. 2013
+- [Genoma del pollo](03-genomica-animal/international-chicken-genome-sequencing-consortium-2004-genoma-pollo.md) — International Chicken Genome Sequencing Consortium 2004
+- [Genoma de la oveja](03-genomica-animal/jiang-2014-genoma-ovino.md) — Jiang et al. 2014
+- [Genoma equino de referencia EquCab3](03-genomica-animal/kalbfleisch-2018-genoma-caballo-equcab3.md) — Kalbfleisch et al. 2018
+- [Pangenoma bovino basado en variantes estructurales](03-genomica-animal/leonard-2022-pangenoma-bovino.md) — Leonard et al. 2022
 - [Genoma del perro doméstico](03-genomica-animal/lindblad-toh-2005-genoma-perro.md) — Lindblad-Toh et al. 2005
+- [Genoma del búfalo de agua](03-genomica-animal/low-2019-genoma-bufalo.md) — Low et al. 2019
 - [Genoma de referencia del gato doméstico](03-genomica-animal/montague-2014-genoma-gato.md) — Montague et al. 2014
+- [Genoma del yak](03-genomica-animal/qiu-2012-genoma-yak.md) — Qiu et al. 2012
+- [Genoma del burro doméstico](03-genomica-animal/renaud-2018-genoma-burro.md) — Renaud et al. 2018
+- [Genoma bovino de referencia ARS-UCD1.2](03-genomica-animal/rosen-2020-genoma-bovino-ars-ucd12.md) — Rosen et al. 2020
 - [Genoma del caballo doméstico](03-genomica-animal/wade-2009-genoma-caballo.md) — Wade et al. 2009
+- [Genoma canino de referencia GSD_1.0](03-genomica-animal/wang-2021-genoma-perro-gsd10.md) — Wang et al. 2021
+- [Genoma porcino de referencia Sscrofa11.1](03-genomica-animal/warr-2020-genoma-cerdo-sscrofa11.md) — Warr et al. 2020
 
 **4. Enfermedades hereditarias (15)**
 - [Mielopatía degenerativa canina — mutación SOD1](04-enfermedades-hereditarias/awano-2009-sod1-mielopatia-degenerativa.md) — Awano et al. 2009

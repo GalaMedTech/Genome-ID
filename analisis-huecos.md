@@ -2,6 +2,15 @@
 
 Fecha: 30 de noviembre de 2026; actualizado 7 de diciembre de 2026 (se añade la actualización diaria del 7 de diciembre: Prioridad 1 completada con Packer 2015 y Liu 2017).
 
+## Carga masiva — Tema 3 (Genómica animal) — 7 de diciembre de 2026
+
+Se añadieron 16 estudios verificados sobre genómica animal (de 38 a 54 estudios en total), Tema 3 de 5 a 21 estudios:
+
+- **Genomas de referencia de especies nuevas (8)**: oveja (Jiang et al. 2014), cabra (Dong et al. 2013), pollo (International Chicken Genome Sequencing Consortium 2004), conejo (Carneiro et al. 2014), pavo (Dalloul et al. 2010), pato (Huang et al. 2013), yak (Qiu et al. 2012) y búfalo de agua (Low et al. 2019).
+- **Actualizaciones importantes de genomas de referencia (6)**: bovino ARS-UCD1.2 (Rosen et al. 2020), porcino Sscrofa11.1 (Warr et al. 2020), caprino ARS1 (Bickhart et al. 2017), equino EquCab3 (Kalbfleisch et al. 2018), canino GSD_1.0/canFam4 (Wang et al. 2021) y felino Felis_catus_9.0 (Buckley et al. 2020).
+- **Otros (2)**: genoma del burro (Renaud et al. 2018) y pangenoma bovino basado en variantes estructurales (Leonard et al. 2022).
+- Excluidos de esta tanda por pertenecer a otros temas: proyectos de secuenciación poblacional (Tema 7), catálogos de variantes y paneles de marcadores SNP (Tema 2), estudios de una sola enfermedad o rasgo (Temas 4 y 5). Genomas de especies silvestres sin relevancia veterinaria/productiva directa quedan fuera del alcance por ahora. Pangenomas porcino y ovino quedan como candidatos para la siguiente tanda.
+
 ## Actualización enfocada — 7 de diciembre de 2026
 
 Se añadieron 6 estudios verificados sobre genética de displasia de cadera (de 32 a 38 estudios en total), completando la Prioridad 4:

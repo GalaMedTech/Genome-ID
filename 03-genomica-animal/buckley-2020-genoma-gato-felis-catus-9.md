@@ -1,0 +1,14 @@
+# Genoma felino de referencia Felis_catus_9.0
+
+| Elemento | Información |
+| --- | --- |
+| Publicación | Buckley RM, Davis BW, Brashear WA, Farias FHG, Kuroki K, Graves T, Hillier LW, Kremitzki M, Li G, Middleton RP, et al. "A new domestic cat genome assembly based on long sequence reads empowers feline genomic medicine and identifies a novel gene for dwarfism". *PLoS Genetics*, 2020;16(10):e1008926. [https://doi.org/10.1371/journal.pgen.1008926](https://doi.org/10.1371/journal.pgen.1008926) |
+| Especie | Gato doméstico (*Felis catus*) |
+| Tema | Genómica animal |
+| Metodología | Nuevo ensamblaje de referencia del gato (Felis_catus_9.0) a partir de lecturas largas PacBio; secuenciación de genoma completo de 54 gatos domésticos alineados a la referencia para identificar variantes de un solo nucleótido (SNV) y variantes estructurales (SV) |
+| Hallazgo | El ensamblaje Felis_catus_9.0 mejora significativamente la representación de la secuencia y la contigüidad del genoma felino; en los 54 gatos se identificaron 16 SNV con impacto deletéreo predicho en estado singleton como candidatos prioritarios de mutaciones causales, entre ellos un codón de parada en el supresor tumoral *FBXW7*, presente en gatos con linfoma mediastínico felino y candidato a susceptibilidad hereditaria al cáncer; el análisis de variantes estructurales reveló una deleción compleja con una posible duplicación cercana, compartida en privado por tres gatos no emparentados con enanismo, que interrumpe el gen *UGDH* (UDP-glucosa 6-deshidrogenasa), no asociado antes con enanismo en ninguna especie |
+| Evidencia | Muy sólida: ensamblaje con lecturas largas + secuenciación de 54 gatos para catalogar variación, publicado en *PLoS Genetics*; los hallazgos de *FBXW7* y *UGDH* son candidatos apoyados por segregación y por la biología conocida de los genes |
+| Criterios de calidad | No aplica directamente (no es un modelo de IA/predicción; es un genoma de referencia con catálogo de variación). Principios que sí cumple: recurso revisado por pares en *PLoS Genetics*; análisis de variación en 54 gatos con priorización por impacto predicho y contexto de restricción génica humana. No es una validación clínica ni un modelo. |
+| Evidencia clínica | Sin evidencia clínica a gran escala publicada |
+| Aplicación | Referencia actual para identificación genética, pruebas de enfermedades hereditarias y medicina genómica felina; base para buscar alelos causales de enfermedad en el gato y modelos biomédicos felinos; *UGDH* debe evaluarse en pacientes humanos con enanismo no diagnosticado |
+| Limitaciones | *FBXW7* y *UGDH* son candidatos a variantes causales, no causalidad demostrada funcionalmente; el ensamblaje se basa en un solo animal de referencia; no identifica por sí mismo todas las variantes causales de enfermedad felina |

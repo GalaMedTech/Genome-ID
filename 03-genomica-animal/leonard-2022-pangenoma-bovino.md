@@ -1,0 +1,14 @@
+# Pangenoma bovino basado en variantes estructurales
+
+| Elemento | Información |
+| --- | --- |
+| Publicación | Leonard AS, Crysnanto D, Fang ZH, Heaton MP, Vander Ley BL, Herrera C, Bollwein H, Bickhart DM, Kuhn KL, Smith TPL, et al. "Structural variant-based pangenome construction has low sensitivity to variability of haplotype-resolved bovine assemblies". *Nature Communications*, 2022;13:3012. [https://doi.org/10.1038/s41467-022-30680-2](https://doi.org/10.1038/s41467-022-30680-2) |
+| Especie | Bovino (*Bos taurus* y bovinos silvestres) |
+| Tema | Genómica animal |
+| Metodología | Ensamblajes resueltos por haplotipo generados a partir de la descendencia de tres tríos bovinos con niveles crecientes de heterocigosidad (plataformas HiFi y ONT), combinados en pangenomas basados en variantes estructurales; comparación de pangenomas construidos con distintas plataformas, ensambladores y coberturas |
+| Hallazgo | Los pangenomas basados en variantes estructurales mostraron un consenso significativo independientemente de la plataforma de secuenciación, el algoritmo de ensamblaje o la cobertura; la inspección de las topologías del pangenoma identificó 90 000 variantes estructurales, 931 de ellas solapando secuencias codificantes, y reveló variantes que afectan a los genes *QRICH2*, *PRDM9*, *HSPA1A*, *TAS2R46* y *GC*, con potencial efecto sobre el fenotipo; una cobertura diploide de solo 20× con HiFi o 60× con ONT basta para producir dos ensamblajes resueltos por haplotipo que cumplen los estándares del Vertebrate Genomes Project |
+| Evidencia | Muy sólida: tres tríos bovinos independientes con heterocigosidad creciente, ensamblajes resueltos por haplotipo con dos plataformas y análisis de sensibilidad metodológica, publicado en *Nature Communications* |
+| Criterios de calidad | No aplica directamente (no es un modelo de IA/predicción; es un recurso genómico de referencia). Principios que sí cumple: recurso revisado por pares en *Nature Communications*; análisis de sensibilidad que demuestra robustez frente a plataforma, ensamblador y cobertura; ensamblajes que cumplen estándares del Vertebrate Genomes Project. No es una validación clínica ni un modelo. |
+| Evidencia clínica | Sin evidencia clínica a gran escala publicada |
+| Aplicación | Supera la referencia lineal única para representar la diversidad genética bovina; base para descubrir variación de secuencia ausente en el genoma de referencia (incluidas variantes que afectan genes con potencial efecto fenotípico) y para GWAS y selección genómica más completos en bovinos |
+| Limitaciones | Se basa en la descendencia de solo tres tríos bovinos, por lo que no representa toda la diversidad de razas; las variantes con potencial efecto fenotípico (QRICH2, PRDM9, HSPA1A, TAS2R46, GC) son candidatas inferidas del pangenoma, no variantes causales demostradas funcionalmente |
