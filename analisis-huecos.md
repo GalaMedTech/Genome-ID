@@ -2,11 +2,17 @@
 
 Fecha: 30 de noviembre de 2026; actualizado 7 de diciembre de 2026 (se añade la actualización diaria del 7 de diciembre: Prioridad 1 completada con Packer 2015 y Liu 2017).
 
+## Actualización enfocada — 7 de diciembre de 2026
+
+Se añadieron 6 estudios verificados sobre genética de displasia de cadera (de 32 a 38 estudios en total), completando la Prioridad 4:
+
+- **Prioridad 4 (displasia de cadera)**: fichados Lavrijsen et al. 2014 (GWAS en labrador holandés; genes candidatos *LAMA2*, *COL6A3*, *GDF15*, *COMP*; Tema 4), Kieler et al. 2024 (GWAS en labrador sueco; locus CFA24, gen *NDRG3*, validado con EBVHD; Tema 4), Zhou et al. 2010 (GWAS multirraza; 4 SNP de displasia cerca de *COL15A1*, *PARD3B*, *PTPRD*; Tema 4), Friedenberg et al. 2011 (haplotipo de deleción de 10 pb en el intrón 30 de *FBN2*; Tema 4), Sánchez-Molano et al. 2015 (predicción genómica en 1.179 labradores del Reino Unido; Tema 4) y Fels y Distl 2014 (GWAS en pastor alemán; 5 SNP en CFA 19, 24, 26 y 34, validados en 843 perros; Tema 4). Todos son estudios genéticos; ninguno es solo morfométrico. Pendiente para próximas actualizaciones: Prioridad 6 (Bech-Nielsen 1978, Karlsson 2013 — osteosarcoma).
+
 ## Actualización diaria — 7 de diciembre de 2026
 
 Se añadieron 2 estudios verificados a la biblioteca (de 30 a 32 estudios en total), completando la Prioridad 1 (BOAS):
 
-- **Prioridad 1 (BOAS)**: fichados Packer et al. 2015 (riesgo conformacional de BOAS; umbral CFR < 0,5; Tema 4) y Liu et al. 2017 (factores conformacionales de riesgo en carlino, bulldog francés y bulldog; NGR > 0,71 en bulldogs macho; Tema 4). Ambos son estudios morfométricos de riesgo, no de marcadores genéticos: las fichas lo anotan así en Metodología y Limitaciones. Pendientes para próximas actualizaciones: Prioridad 4 (Lavrijsen et al. 2014 y GWAS sueco 2024, displasia de cadera) y Prioridad 6 (Bech-Nielsen et al. 1978 y Karlsson et al. 2013, osteosarcoma).
+- **Prioridad 1 (BOAS)**: fichados Packer et al. 2015 (riesgo conformacional de BOAS; umbral CFR < 0,5; Tema 4) y Liu et al. 2017 (factores conformacionales de riesgo en carlino, bulldog francés y bulldog; NGR > 0,71 en bulldogs macho; Tema 4). Ambos son estudios morfométricos de riesgo, no de marcadores genéticos: las fichas lo anotan así en Metodología y Limitaciones. Pendientes para próximas actualizaciones: Prioridad 6 (Bech-Nielsen 1978, Karlsson 2013 — osteosarcoma).
 
 ## Actualización semanal — 6 de diciembre de 2026
 
@@ -63,7 +69,7 @@ Se añadieron 14 estudios verificados a la biblioteca (de 16 a 30 estudios en to
 
 - **Carga clínica**: enfermedad articular degenerativa en el 5,5 % de los labradores (McGreevy et al. 2018) y artrosis en el 5,54 % de los pastores alemanes (O'Neill et al. 2017); la artrosis fue la primera causa de muerte musculoesquelética en el pastor alemán (16,3 % de las muertes). Banfield 2019: diagnósticos de artrosis +66 % en perros en 10 años.
 - **Genética publicada que falta en la biblioteca**: no hay un marcador único; hay loci candidatos por GWAS — Lavrijsen et al. 2014 (*PLOS ONE* 9:e87735, https://doi.org/10.1371/journal.pone.0087735; genes candidatos *LAMA2*, *COL6A3*, *GDF15*, *COMP*) y GWAS en labradores suecos 2024 (*Scientific Reports* 14:6090, https://doi.org/10.1038/s41598-024-56060-y; locus en el cromosoma 24, gen *NDRG3*).
-- **Acción**: fichar Lavrijsen 2014 y el GWAS sueco 2024 como estudios de enfermedad poligénica (Tema 4), anotando que no son un test de un solo marcador.
+- **Acción**: fichar Lavrijsen 2014 y el GWAS sueco 2024 como estudios de enfermedad poligénica (Tema 4), anotando que no son un test de un solo marcador. **Completada el 7 de diciembre de 2026** con una tanda enfocada de 6 estudios (ver "Actualización enfocada — 7 de diciembre de 2026" arriba): Lavrijsen 2014, Kieler 2024, Zhou 2010, Friedenberg 2011, Sánchez-Molano 2015 y Fels y Distl 2014.
 - **Fuentes de carga**: McGreevy et al. 2018; O'Neill et al. 2017; Banfield State of Pet Health 2019.
 
 ### Prioridad 5 — Enfermedades genéticas felinas: PKD1 (persa) y MYBPC3 (Maine Coon)

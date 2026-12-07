@@ -24,7 +24,7 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Bioinformática y análisis de datos](07-bioinformatica-analisis-datos/)
 - [Blockchain y credenciales genéticas](08-blockchain-credenciales-geneticas/)
 
-### Índice de estudios (32)
+### Índice de estudios (38)
 
 **1. Identificación genética individual (3)**
 - [Ensayo STR 30-plex para identificación individual canina](01-identificacion-genetica-individual/liu-2024-30-plex-str-perro.md) — Liu et al. 2024
@@ -43,16 +43,22 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Genoma de referencia del gato doméstico](03-genomica-animal/montague-2014-genoma-gato.md) — Montague et al. 2014
 - [Genoma del caballo doméstico](03-genomica-animal/wade-2009-genoma-caballo.md) — Wade et al. 2009
 
-**4. Enfermedades hereditarias (9)**
+**4. Enfermedades hereditarias (15)**
 - [Mielopatía degenerativa canina — mutación SOD1](04-enfermedades-hereditarias/awano-2009-sod1-mielopatia-degenerativa.md) — Awano et al. 2009
 - [Condrodistrofia y enfermedad del disco intervertebral — retrogén FGF4 (CFA12)](04-enfermedades-hereditarias/brown-2017-fgf4-ivdd.md) — Brown et al. 2017
 - [Polineuropatía hereditaria de inicio juvenil — deleción en ARHGEF10](04-enfermedades-hereditarias/ekenstedt-2014-arhgef10-polineuropatia.md) — Ekenstedt et al. 2014
+- [Identificación y validación de loci de rasgos cuantitativos (QTL) para displasia de cadera en pastor alemán](04-enfermedades-hereditarias/fels-distl-2014-displasia-cadera-pastor-aleman.md) — Fels y Distl 2014
+- [Haplotipo del gen de fibrilina 2 (FBN2) asociado a displasia de cadera y artrosis incipiente en perros](04-enfermedades-hereditarias/friedenberg-2011-fbn2-displasia-cadera.md) — Friedenberg et al. 2011
+- [Estudio de asociación genómica en labradores suecos: locus de displasia de cadera en el cromosoma 24 (gen NDRG3)](04-enfermedades-hereditarias/kieler-2024-displasia-cadera-labrador-sueco.md) — Kieler et al. 2024
+- [Análisis genómico de genes de proteínas de membrana basal y matriz cartilaginosa como candidatos para displasia de cadera en labrador retriever](04-enfermedades-hereditarias/lavrijsen-2014-displasia-cadera-labrador.md) — Lavrijsen et al. 2014
 - [Factores conformacionales de riesgo de BOAS en carlino, bulldog francés y bulldog](04-enfermedades-hereditarias/liu-2017-boas-factores-riesgo-carlino-bulldog.md) — Liu et al. 2017
 - [Enfermedad renal poliquística felina — mutación PKD1](04-enfermedades-hereditarias/lyons-2004-pkd1-gato-persa.md) — Lyons et al. 2004
 - [Sensibilidad a ivermectina — deleción en ABCB1 (MDR1)](04-enfermedades-hereditarias/mealey-2001-abcb1-ivermectina.md) — Mealey et al. 2001
 - [Cardiomiopatía hipertrófica felina — mutación MYBPC3 en Maine Coon](04-enfermedades-hereditarias/meurs-2005-mybpc3-maine-coon.md) — Meurs et al. 2005
 - [Impacto de la conformación facial en la salud canina: síndrome braquicefálico obstructivo de las vías respiratorias (BOAS)](04-enfermedades-hereditarias/packer-2015-boas-conformacion-perro.md) — Packer et al. 2015
 - [Obesidad en labrador retriever — deleción en POMC](04-enfermedades-hereditarias/raffan-2016-pomc-obesidad-labrador.md) — Raffan et al. 2016
+- [Predicción genómica de rasgos relacionados con la displasia de cadera canina](04-enfermedades-hereditarias/sanchez-molano-2015-prediccion-genomica-displasia-cadera.md) — Sánchez-Molano et al. 2015
+- [Regulación genética diferencial de la displasia de cadera y la artrosis caninas](04-enfermedades-hereditarias/zhou-2010-displasia-cadera-artrosis-multirraza.md) — Zhou et al. 2010
 
 **5. Variantes asociadas con características físicas (4)**
 - [Patrones de color del perro explicados por promotores modulares de ASIP](05-variantes-rasgos-fisicos/bannasch-2021-asip-color-perro.md) — Bannasch et al. 2021
