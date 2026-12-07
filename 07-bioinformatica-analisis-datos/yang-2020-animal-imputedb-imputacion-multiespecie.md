@@ -1,0 +1,14 @@
+# Animal-ImputeDB — paneles de referencia de imputación para 13 especies animales
+
+| Elemento | Información |
+| --- | --- |
+| Publicación | Yang W, Yang Y, Zhao C, Yang K, Wang D, Yang J, Niu X, Gong J. "Animal-ImputeDB: a comprehensive database with multiple animal reference panels for genotype imputation". *Nucleic Acids Research*, 2020;48(D1):D659–D667. [https://doi.org/10.1093/nar/gkz854](https://doi.org/10.1093/nar/gkz854) |
+| Especie | Multiespecie: 13 especies animales (cerdo, perro, mono, pato, pollo, caballo, oveja, bovino, búfalo, conejo, tarpán, panda y cabra) |
+| Tema | Bioinformática y análisis de datos |
+| Metodología | Recopilación sistemática de datos de genotipado y de resecuenciación de genoma completo de las 13 especies a partir de la literatura y de bases de datos públicas, procesados con una pipeline computacional unificada para construir paneles de referencia de alta calidad; herramienta en línea de imputación de genotipos con dos programas (Beagle y Minimac3), búsqueda de variantes y descarga libre de los paneles |
+| Hallazgo | Se construyeron 13 paneles de referencia de alta calidad con ~400 millones de SNP a partir de 2.265 muestras. La precisión media de imputación (R²) varió según la especie: de 0,679 (pato) a 0,812 (oveja) con Beagle, y de 0,751 (pato) a 0,856 (oveja) con Minimac3. Los paneles permiten aumentar la potencia de los GWAS y afinar el mapeo de variantes causales en especies que carecían de paneles de referencia de calidad |
+| Evidencia | Sólida como recurso metodológico: 2.265 muestras de 13 especies, ~400 millones de SNP, evaluación cuantitativa de la precisión de imputación con dos herramientas estándar, y paneles públicos y descargables |
+| Criterios de calidad | No aplica directamente (no es un modelo clínico de predicción con IA; es un recurso computacional de imputación de genotipos). Principios que sí cumple: validación cuantitativa de la precisión de imputación por especie y por herramienta, pipeline de procesamiento documentada, y paneles públicos y reproducibles. Limitación: la precisión depende de la representación de cada especie y raza en el panel; la especie con menor precisión (pato, R² medio 0,679 con Beagle) muestra los límites del enfoque en especies poco muestreadas |
+| Evidencia clínica | Sin evidencia clínica a gran escala publicada |
+| Aplicación | Imputar genotipos de alta densidad a partir de datos baratos de array SNP en 13 especies animales; ampliar la potencia de GWAS y el mapeo fino de variantes de enfermedad y de rasgos; usar como referencia de imputación en una biblioteca de identificación genética multiespecie |
+| Limitaciones | La precisión de imputación es desigual entre especies y depende del tamaño y la diversidad del panel de cada una; no sustituye a la secuenciación de genoma completo; las imputaciones requieren validación y no demuestran por sí solas causalidad; el recurso se basa en los datos públicos disponibles hasta 2019 |

@@ -1,0 +1,14 @@
+# Cardiomiopatía dilatada familiar en Doberman — mutación PDK4
+
+| Elemento | Información |
+| --- | --- |
+| Publicación | Meurs KM, Lahmers S, Keene BW, White SN, Oyama MA, Mauceli E, Lindblad-Toh K. "A splice site mutation in a gene encoding for PDK4, a mitochondrial protein, is associated with the development of dilated cardiomyopathy in the Doberman pinscher". *Human Genetics*, 2012;131(8):1319–1325. [https://doi.org/10.1007/s00439-012-1158-2](https://doi.org/10.1007/s00439-012-1158-2) |
+| Especie | Perro (*Canis lupus familiaris*) — Doberman Pinscher |
+| Tema | Enfermedades hereditarias |
+| Metodología | GWAS con 48 casos de cardiomiopatía dilatada (CMD) y 48 controles Doberman de al menos 10 años sin evidencia de CMD; mapeo fino de SNP flanqueantes; secuenciación del gen candidato *PDK4*; análisis de expresión génica y microscopía electrónica del miocardio |
+| Hallazgo | El GWAS identificó una región significativa en el cromosoma canino 14 (p corregida <0,009). La secuenciación reveló una deleción de 16 pares de bases en el sitio donador de splicing 5' del intrón 10 del gen *PDK4* (piruvato deshidrogenasa quinasa 4), fuertemente asociada con CMD (p <0,0001) en 66 casos y 66 controles, y ausente en 100 controles de 11 razas adicionales. La deleción altera el ARNm de *PDK4* y el miocardio afectado mostró desorganización de la línea Z, dilatación de túbulos T y retículo sarcoplásmico, y alteraciones mitocondriales graves con megamitocondrias, compatibles con PDK4 inactiva |
+| Evidencia | Sólida para una variante de riesgo: GWAS + mapeo fino + secuenciación + confirmación funcional (ARNm alterado y ultraestructura mitocondrial). La asociación no se replicó en Doberman europeos en estudios posteriores, por lo que su valor es específico de la población estadounidense estudiada |
+| Criterios de calidad | No aplica directamente (no es un modelo de IA/predicción; es un GWAS con secuenciación y validación funcional). Principios que sí cumple: controles de edad avanzada sin enfermedad (reduce falsos negativos); validación de la variante en una cohorte independiente de casos y controles; evidencia funcional a nivel de ARNm y ultraestructura. Limitación: GWAS inicial pequeño (48 casos / 48 controles, una sola raza y población) |
+| Evidencia clínica | Sin evidencia clínica a gran escala publicada |
+| Aplicación | Prueba genética de riesgo para CMD en Doberman Pinscher (selección de reproductores y vigilancia cardiológica precoz con ecocardiograma y Holter); modelo animal de la CMD familiar humana |
+| Limitaciones | La asociación es específica de Doberman estadounidenses y no se confirmó en Doberman europeos, por lo que no es un marcador universal de la raza; la CMD del Doberman es poligénica y esta variante explica solo parte del riesgo; la prueba indica riesgo, no diagnóstico definitivo |

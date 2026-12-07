@@ -2,6 +2,15 @@
 
 Fecha: 30 de noviembre de 2026; actualizado 7 de diciembre de 2026 (se añade la actualización diaria del 7 de diciembre: Prioridad 1 completada con Packer 2015 y Liu 2017).
 
+## Carga masiva — Oleada 2 (Temas 4, 6, 7 y 8) — 7 de diciembre de 2026
+
+Se añadieron 55 estudios verificados (de 92 a 147 estudios en total): Tema 4 de 15 a 27, Tema 6 de 3 a 17, Tema 7 de 3 a 18 y Tema 8 de 2 a 16.
+
+- **Tema 4 (12 nuevos)**: Prioridad 6 completada — osteosarcoma familiar (Bech-Nielsen 1978) y GWAS multirraza de osteosarcoma con 33 loci (Karlsson 2013). Además: cardiomiopatías (PDK4 Doberman, STRN Boxer), hemangiosarcoma/linfoma en Golden Retriever (Tonomura 2015), GDV (Piras 2020), dermatitis atópica (Tengvall 2013), epilepsia juvenil LGI2 (Seppälä 2011), rotura de ligamento cruzado (Baker 2017), toxicosis por cobre (COMMD1, ATP7A/ATP7B) e hiperuricosuria SLC2A9 (Bannasch 2008).
+- **Tema 6 (14 nuevos)**: variantes mendelianas en más de un millón de perros (Donner 2023) y en más de 11.000 gatos (Anderson 2022), validez de pruebas comerciales PSSM2/MFM (Valberg 2021, 2023), identificación de raza visual vs. ADN (Voith 2009, Olson 2015), competencia genética veterinaria (Bogaerts 2022), percepción de pruebas DTC (Bennett 2025, Bennett 2022 ×2, Adant 2025, Adant 2026 ×2) y el comentario de Moses et al. 2018 en Nature (revisión editorial, no artículo de investigación revisado por pares en sentido estricto — se incluye por su relevancia y DOI verificado).
+- **Tema 7 (15 nuevos)**: bases de datos y recursos (OMIA, Animal QTLdb, iDog 2.0, DoGSD, Animal-ImputeDB), genómica poblacional (Parker 2017, Bergström 2020, Bovine HapMap 2009, Kijas 2012), modelos de predicción/IA con TRIPOD+AI, PROBAST+AI y STARD-AI aplicados directamente (Wang 2020, Meuwissen 2001, Baker 2020, Jiang 2021, Edwards 2018) y secuenciación felina 99 Lives (Lyons 2016).
+- **Tema 8 (14 nuevos)**: solo 1 estudio directo — verificación de huella de ADN ganadera por oráculo blockchain (Pasdar 2023, prototipo de congreso). El resto son análogos claramente marcados: trazabilidad ganadera/cárnica (4) y genómica humana/consentimiento (9). El tema queda esencialmente agotado en literatura directa: no existe ningún estudio revisado por pares sobre credenciales genéticas animales, pedigrí en blockchain ni pasaportes genéticos de animales de compañía.
+
 ## Carga masiva — Tema 1 — 7 de diciembre de 2026
 
 Se añadieron 14 estudios verificados (de 78 a 92 estudios en total): Tema 1 de 3 a 17 estudios.

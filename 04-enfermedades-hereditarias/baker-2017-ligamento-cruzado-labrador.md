@@ -1,0 +1,14 @@
+# Rotura del ligamento cruzado craneal en Labrador — 99 loci de riesgo
+
+| Elemento | Información |
+| --- | --- |
+| Publicación | Baker LA, Kirkpatrick B, Rosa GJM, Gianola D, Valente B, Sumner JP, Chapman W, et al. "Genome-wide association analysis in dogs implicates 99 loci as risk variants for anterior cruciate ligament rupture". *PLoS ONE*, 2017;12(4):e0173810. [https://doi.org/10.1371/journal.pone.0173810](https://doi.org/10.1371/journal.pone.0173810) |
+| Especie | Perro (*Canis lupus familiaris*) — Labrador Retriever |
+| Tema | Enfermedades hereditarias |
+| Metodología | GWAS en 98 casos y 139 controles de Labrador Retriever, con análisis de modelo lineal mixto mediante tres métodos (GCTA, GEMMA y PUMA, este último de regresión múltiple penalizada); umbrales de significación definidos por 1.000 permutaciones de fenotipo; análisis de vías funcionales (DAVID) y análisis de potencia |
+| Hallazgo | Se identificaron 129 SNP en 99 loci de riesgo. Los loci asociados (p <5×10⁻⁴) explican aproximadamente la mitad de la varianza fenotípica de la rotura del ligamento cruzado anterior. Un locus del cromosoma 24, con nueve genes de funciones diversas, alcanzó significación a nivel genómico (p = 3,63×10⁻⁶). Las vías enriquecidas incluyen lectinas de tipo C, un conjunto que incluye el agrecano, proteínas antimicrobianas y proteínas de transporte de membrana. El análisis de potencia estimó que ~172 loci explican la contribución genética, con una heredabilidad estimada de 0,48 |
+| Evidencia | Moderada-sólida: GWAS con tres métodos analíticos convergentes y umbrales definidos por permutación; heredabilidad cuantificada (0,48). Es un rasgo altamente poligénico y la mayoría de los loci son solo sugerentes, no significativos a nivel genómico |
+| Criterios de calidad | No aplica directamente (no es un modelo de IA/predicción; es un GWAS). Principios que sí cumple: corrección de parentesco críptico y estructura poblacional con modelo lineal mixto; significación definida por permutación; análisis de potencia y heredabilidad reportados. Limitación: muestra moderada (98 casos / 139 controles) y una sola raza; solo un locus alcanzó significación genómica; sin replicación en cohorte independiente |
+| Evidencia clínica | Sin evidencia clínica a gran escala publicada |
+| Aplicación | Base para un futuro modelo de puntuación de riesgo genómico de rotura del ligamento cruzado en Labrador; selección de reproductores; modelo espontáneo de la rotura del ligamento cruzado anterior humano; implicación de las vías de lectinas de tipo C en la homeostasis del ligamento |
+| Limitaciones | Rasgo altamente poligénico: 99 loci identificados pero solo uno con significación genómica; los loci explican solo ~50 % de la varianza; no hay una variante causal identificada ni una prueba genética clínica aplicable; estudio limitado a Labrador Retriever |

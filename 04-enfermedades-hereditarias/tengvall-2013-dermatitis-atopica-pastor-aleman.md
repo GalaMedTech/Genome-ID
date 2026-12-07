@@ -1,0 +1,14 @@
+# Dermatitis atópica canina en Pastor Alemán — locus en CFA27 (PKP2)
+
+| Elemento | Información |
+| --- | --- |
+| Publicación | Tengvall K, Kierczak M, Bergvall K, Olsson M, Frankowiack M, Farias FHG, Pielberg G, Carlborg Ö, Leeb T, Andersson G, Hammarström L, Hedhammar Å, Lindblad-Toh K. "Genome-Wide Analysis in German Shepherd Dogs Reveals Association of a Locus on CFA 27 with Atopic Dermatitis". *PLoS Genetics*, 2013;9(5):e1003475. [https://doi.org/10.1371/journal.pgen.1003475](https://doi.org/10.1371/journal.pgen.1003475) |
+| Especie | Perro (*Canis lupus familiaris*) — Pastor Alemán (cohorte sueca) |
+| Tema | Enfermedades hereditarias |
+| Metodología | GWAS en 91 casos de dermatitis atópica canina (CAD) y 88 controles de Pastor Alemán suecos, genotipados con el array Illumina CanineHD de 170.000 SNP; el modelo incluyó los niveles séricos de IgA (significativamente más bajos en los casos) y la edad; resecuenciación dirigida y genotipado adicional para el mapeo fino de la región asociada |
+| Hallazgo | Se detectó una asociación significativa a nivel genómico en el cromosoma 27 (p = 3,1×10⁻⁷; p genómica = 0,03). La región asociada total era un haplotipo de ~1,5 Mb con ocho genes; el mapeo fino la redujo a una región de ~209 kb que contiene un único gen, *PKP2*, que codifica la placofilina 2, una proteína de los desmosomas importante para la estructura de la piel. El hallazgo sugiere que una barrera cutánea defectuosa es un factor de riesgo de dermatitis atópica |
+| Evidencia | Moderada-sólida: asociación significativa a nivel genómico con corrección por IgA y edad; mapeo fino hasta un solo gen candidato con plausibilidad biológica (estructura de la piel). No se identificó la variante causal concreta |
+| Criterios de calidad | No aplica directamente (no es un modelo de IA/predicción; es un GWAS con mapeo fino). Principios que sí cumple: ajuste por el factor de confusión IgA y por edad; mapeo fino con resecuenciación que reduce la región a un solo gen; cohorte de una sola población sueca bien caracterizada. Limitación: muestra moderada (91 casos / 88 controles) y una sola raza y población; sin replicación independiente reportada |
+| Evidencia clínica | Sin evidencia clínica a gran escala publicada |
+| Aplicación | *PKP2* como gen candidato para entender la disfunción de la barrera cutánea en la dermatitis atópica canina y humana; base para futuros marcadores de riesgo en Pastor Alemán; refuerza el enfoque terapéutico en la restauración de la barrera cutánea |
+| Limitaciones | No se identificó la variante causal dentro de *PKP2*; asociación demostrada solo en Pastor Alemán sueco, sin replicación en otras razas o poblaciones; la dermatitis atópica es poligénica y este locus explica solo parte del riesgo; el estudio no distingue si la variante afecta a la expresión o a la función de PKP2 |

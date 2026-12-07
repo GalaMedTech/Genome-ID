@@ -1,0 +1,14 @@
+# Bovine HapMap — estructura genética de las razas bovinas
+
+| Elemento | Información |
+| --- | --- |
+| Publicación | The Bovine HapMap Consortium. "Genome-Wide Survey of SNP Variation Uncovers the Genetic Structure of Cattle Breeds". *Science*, 2009;324(5926):528–532. [https://doi.org/10.1126/science.1167936](https://doi.org/10.1126/science.1167936) |
+| Especie | Bovino (*Bos taurus*); también búfalo (*Bubalus quarlesi* y *Bubalus bubalis*) como grupos externos |
+| Tema | Bioinformática y análisis de datos |
+| Metodología | A partir de un ensamblaje borrador profundo de una vaca Hereford y de secuencias comparativas de seis razas adicionales, se diseñaron sondas para interrogar 37.470 SNP en 497 bovinos de 19 razas diversas geográfica y biológicamente (14 taurinas, 3 índicas y 2 híbridas), además de 2 individuos de cada especie de búfalo; análisis de alelos compartidos, desequilibrio de ligamiento, firmas de selección, parentesco y coeficientes de endogamia |
+| Hallazgo | El ganado sufrió una disminución rápida y reciente del tamaño efectivo de población desde una población ancestral muy grande, probablemente por cuellos de botella asociados a domesticación, selección y formación de razas. La domesticación y la selección artificial dejaron firmas de selección detectables en el genoma, y sin embargo los niveles actuales de diversidad dentro de cada raza son al menos tan grandes como los que existen dentro de los humanos |
+| Evidencia | Muy sólida como estudio de estructura poblacional: 497 animales de 19 razas, 37.470 SNP en todo el genoma, y análisis múltiples (LD, selección, endogamia) en un consorcio internacional; los SNP se descubrieron en pocas razas, con el consiguiente sesgo de descubrimiento reconocido por los autores |
+| Criterios de calidad | No aplica directamente (no es un modelo de IA ni de predicción clínica; es un análisis de genómica poblacional). Principios que sí cumple: muestra grande y diversa, varios análisis independientes convergentes, y datos públicos depositados en NCBI (genoma y SNP). Limitación: sesgo de descubrimiento de SNP (los SNP descubiertos en razas taurinas tienen mayor frecuencia alélica en taurinas que en índicas, y viceversa) |
+| Evidencia clínica | Sin evidencia clínica a gran escala publicada |
+| Aplicación | Conjunto unificado de marcadores para pruebas de paternidad y estimación de endogamia en bovino; base para la selección genómica y los GWAS en ganado; referencia para interpretar la diversidad y la estructura de razas antes de diseñar paneles de marcadores bovinos |
+| Limitaciones | Es un estudio descriptivo de estructura poblacional, no de enfermedad: no identifica variantes causales; el sesgo de descubrimiento de SNP afecta a las comparaciones entre razas taurinas e índicas; los datos corresponden a 2009 y los paneles de SNP actuales son mucho más densos |

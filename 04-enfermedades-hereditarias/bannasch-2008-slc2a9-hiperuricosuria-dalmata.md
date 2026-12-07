@@ -1,0 +1,14 @@
+# Hiperuricosuria e hiperuricemia en perro — mutaciones en SLC2A9
+
+| Elemento | Información |
+| --- | --- |
+| Publicación | Bannasch D, Safra N, Young A, Karmi N, Schaible RS, Ling GV. "Mutations in the SLC2A9 Gene Cause Hyperuricosuria and Hyperuricemia in the Dog". *PLoS Genetics*, 2008;4(11):e1000246. [https://doi.org/10.1371/journal.pgen.1000246](https://doi.org/10.1371/journal.pgen.1000246) |
+| Especie | Perro (*Canis lupus familiaris*) — Dálmata y otras razas (Bulldog, Terrier Ruso Negro) |
+| Tema | Enfermedades hereditarias |
+| Metodología | Clonación posicional mediante un retrocruzamiento interracial Dálmata × Pointer de varias generaciones y mapeo por homocigosidad dentro de la raza Dálmata; secuenciación y análisis de expresión del gen candidato *SLC2A9*; genotipado de la mutación missense en 247 Dálmatas y en perros hiperuricosúricos de otras razas |
+| Hallazgo | La hiperuricosuria y la hiperuricemia (huu) es un rasgo autosómico recesivo simple del que todos los Dálmatas son homocigotos. El análisis de secuencia y expresión de *SLC2A9* indicó tres posibles mutaciones: una mutación missense (G616T; C188F) en el exón 5 y dos mutaciones en el promotor que parecen reducir la expresión de una de las isoformas. La mutación missense fue homocigota en los 247 Dálmatas analizados y en perros hiperuricosúricos de otras razas. El defecto resulta de un transporte ineficiente de ácido úrico en el hígado y en los túbulos proximales renales, lo que predispone a la formación de cálculos de urato |
+| Evidencia | Sólida: clonación posicional + mapeo por homocigosidad + genotipado en 247 Dálmatas (todos homocigotos) + confirmación en otras razas; la mutación se validó posteriormente en Bulldog y Terrier Ruso Negro (Karmi et al., 2010) |
+| Criterios de calidad | No aplica directamente (no es un modelo de IA/predicción; es clonación posicional con mapeo por homocigosidad). Principios que sí cumple: segregación completa de la mutación con el fenotipo en el retrocruzamiento; genotipado en una muestra grande de Dálmatas (247); confirmación independiente en otras razas. Limitación: las dos mutaciones del promotor no se demostraron causales por separado |
+| Evidencia clínica | Sin evidencia clínica a gran escala publicada |
+| Aplicación | Prueba genética de hiperuricosuria para Dálmata, Bulldog, Terrier Ruso Negro y otras razas, que permite seleccionar reproductores y prevenir la urolitiasis por uratos mediante dieta baja en purinas y control del pH urinario; el Dálmata como modelo del transporte de urato mediado por *SLC2A9* en mamíferos, relevante para la gota humana |
+| Limitaciones | Las mutaciones del promotor no se demostraron causales de forma independiente; la hiperuricosuria es un factor de riesgo de cálculos de urato, no una garantía de que se formen; el estudio no cuantifica la penetrancia clínica (proporción de homocigotos que desarrollan cálculos) |

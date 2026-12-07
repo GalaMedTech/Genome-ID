@@ -1,0 +1,14 @@
+# Pruebas genéticas directas al consumidor en perros: interpretación y comprensión por parte del público
+
+| Elemento | Información |
+| --- | --- |
+| Publicación | Adant L, Govaert E, Szymczak V, Peelman L, Broeckx BJG. "Direct-to-consumer genetic testing in dogs: interpretation and comprehension by the public". *Journal of Small Animal Practice*, 2026 (publicado en línea el 13 de noviembre de 2026). [https://doi.org/10.1111/jsap.70221](https://doi.org/10.1111/jsap.70221) |
+| Especie | Perro (*Canis lupus familiaris*) |
+| Tema | Pruebas genéticas veterinarias |
+| Metodología | Estudio transversal basado en encuesta, con un componente de seguimiento, para evaluar la comprensión de informes de pruebas genéticas directas al consumidor por parte de interesados no genetistas (propietarios de perros, veterinarios, criadores y asistentes veterinarios), antes y después de ver un clip digital breve de aprendizaje; se evaluó si los participantes identificaban correctamente la enfermedad y proponían estrategias de cría adecuadas a partir de los resultados |
+| Hallazgo | Los informes de pruebas DTC se interpretaron mal con frecuencia, independientemente del nivel educativo (P = 0,41) o de la categoría del interesado (P = 0,19). Los participantes tuvieron dificultades para identificar correctamente la enfermedad y para proponer estrategias de cría adecuadas basadas en los resultados. El clip digital de aprendizaje no mejoró significativamente la comprensión de los informes respecto al grupo control (P = 0,47) |
+| Evidencia | Moderada: estudio con grupo control y seguimiento, pero el número de participantes no se indica en el resumen disponible y los resultados se limitan a informes DTC caninos |
+| Criterios de calidad | No aplica directamente (no es un modelo de IA/predicción; es un estudio de comprensión de informes). Principios que sí cumple: diseño con grupo control y medición antes/después de una intervención educativa, con datos incluidos en el artículo y su información suplementaria. Limitación: el tamaño de la muestra no se indica en el resumen consultado; no se evaluaron informes de salud frente a informes de raza por separado en el resumen |
+| Evidencia clínica | Sin evidencia clínica a gran escala publicada |
+| Aplicación | Evidencia de que los informes DTC se malinterpretan incluso por veterinarios y criadores, y de que un vídeo educativo breve no basta para corregirlo; apoyo para un enfoque unificado con consejo genético por profesionales formados y prácticas estandarizadas entre laboratorios, con el fin de mejorar las decisiones informadas, la cría y el bienestar animal |
+| Limitaciones | El tamaño de la muestra no se indica en el resumen consultado; no se evaluó si otros formatos educativos (consejo personalizado, informes rediseñados) mejorarían la comprensión; limitado a informes DTC caninos y los autores son de la Universidad de Gante (Bélgica), sin que el resumen indique la procedencia de los participantes |

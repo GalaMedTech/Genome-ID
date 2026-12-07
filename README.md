@@ -24,7 +24,7 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Bioinformática y análisis de datos](07-bioinformatica-analisis-datos/)
 - [Blockchain y credenciales genéticas](08-blockchain-credenciales-geneticas/)
 
-### Índice de estudios (92)
+### Índice de estudios (147)
 
 **1. Identificación genética individual (17)**
 - [Validación de dos ensayos multiplex STR caninos según las recomendaciones ISFG](01-identificacion-genetica-individual/berger-2014-dos-multiplex-str-perro.md) — Berger et al. 2014
@@ -84,21 +84,33 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Genoma canino de referencia GSD_1.0](03-genomica-animal/wang-2021-genoma-perro-gsd10.md) — Wang et al. 2021
 - [Genoma porcino de referencia Sscrofa11.1](03-genomica-animal/warr-2020-genoma-cerdo-sscrofa11.md) — Warr et al. 2020
 
-**4. Enfermedades hereditarias (15)**
+**4. Enfermedades hereditarias (27)**
 - [Mielopatía degenerativa canina — mutación SOD1](04-enfermedades-hereditarias/awano-2009-sod1-mielopatia-degenerativa.md) — Awano et al. 2009
+- [Rotura del ligamento cruzado craneal en Labrador — 99 loci de riesgo](04-enfermedades-hereditarias/baker-2017-ligamento-cruzado-labrador.md) — Baker et al. 2017
+- [Hiperuricosuria e hiperuricemia en perro — mutaciones en SLC2A9](04-enfermedades-hereditarias/bannasch-2008-slc2a9-hiperuricosuria-dalmata.md) — Bannasch et al. 2008
+- [Osteosarcoma familiar en San Bernardo — agregación en parientes de primer grado](04-enfermedades-hereditarias/bech-nielsen-1978-osteosarcoma-san-bernardo.md) — Bech-Nielsen et al. 1978
 - [Condrodistrofia y enfermedad del disco intervertebral — retrogén FGF4 (CFA12)](04-enfermedades-hereditarias/brown-2017-fgf4-ivdd.md) — Brown et al. 2017
 - [Polineuropatía hereditaria de inicio juvenil — deleción en ARHGEF10](04-enfermedades-hereditarias/ekenstedt-2014-arhgef10-polineuropatia.md) — Ekenstedt et al. 2014
 - [Identificación y validación de loci de rasgos cuantitativos (QTL) para displasia de cadera en pastor alemán](04-enfermedades-hereditarias/fels-distl-2014-displasia-cadera-pastor-aleman.md) — Fels y Distl 2014
+- [Toxicosis por cobre en Labrador Retriever — ATP7B de riesgo y ATP7A protector](04-enfermedades-hereditarias/fieten-2016-atp7a-atp7b-toxicosis-cobre-labrador.md) — Fieten et al. 2016
 - [Haplotipo del gen de fibrilina 2 (FBN2) asociado a displasia de cadera y artrosis incipiente en perros](04-enfermedades-hereditarias/friedenberg-2011-fbn2-displasia-cadera.md) — Friedenberg et al. 2011
+- [Osteosarcoma canino — 33 loci de riesgo en tres razas](04-enfermedades-hereditarias/karlsson-2013-osteosarcoma-multirraza.md) — Karlsson et al. 2013
 - [Estudio de asociación genómica en labradores suecos: locus de displasia de cadera en el cromosoma 24 (gen NDRG3)](04-enfermedades-hereditarias/kieler-2024-displasia-cadera-labrador-sueco.md) — Kieler et al. 2024
 - [Análisis genómico de genes de proteínas de membrana basal y matriz cartilaginosa como candidatos para displasia de cadera en labrador retriever](04-enfermedades-hereditarias/lavrijsen-2014-displasia-cadera-labrador.md) — Lavrijsen et al. 2014
 - [Factores conformacionales de riesgo de BOAS en carlino, bulldog francés y bulldog](04-enfermedades-hereditarias/liu-2017-boas-factores-riesgo-carlino-bulldog.md) — Liu et al. 2017
 - [Enfermedad renal poliquística felina — mutación PKD1](04-enfermedades-hereditarias/lyons-2004-pkd1-gato-persa.md) — Lyons et al. 2004
 - [Sensibilidad a ivermectina — deleción en ABCB1 (MDR1)](04-enfermedades-hereditarias/mealey-2001-abcb1-ivermectina.md) — Mealey et al. 2001
 - [Cardiomiopatía hipertrófica felina — mutación MYBPC3 en Maine Coon](04-enfermedades-hereditarias/meurs-2005-mybpc3-maine-coon.md) — Meurs et al. 2005
+- [Cardiomiopatía arritmogénica del ventrículo derecho en Boxer — deleción STRN](04-enfermedades-hereditarias/meurs-2010-strn-cardiomiopatia-arritmogenica-boxer.md) — Meurs et al. 2010
+- [Cardiomiopatía dilatada familiar en Doberman — mutación PDK4](04-enfermedades-hereditarias/meurs-2012-pdk4-cardiomiopatia-dilatada-doberman.md) — Meurs et al. 2012
 - [Impacto de la conformación facial en la salud canina: síndrome braquicefálico obstructivo de las vías respiratorias (BOAS)](04-enfermedades-hereditarias/packer-2015-boas-conformacion-perro.md) — Packer et al. 2015
+- [Torsión gástrica (GDV) en perro — factores genéticos de susceptibilidad](04-enfermedades-hereditarias/piras-2020-torsion-gastrica-gdv-perro.md) — Piras et al. 2020
 - [Obesidad en labrador retriever — deleción en POMC](04-enfermedades-hereditarias/raffan-2016-pomc-obesidad-labrador.md) — Raffan et al. 2016
 - [Predicción genómica de rasgos relacionados con la displasia de cadera canina](04-enfermedades-hereditarias/sanchez-molano-2015-prediccion-genomica-displasia-cadera.md) — Sánchez-Molano et al. 2015
+- [Epilepsia juvenil familiar benigna en Lagotto Romagnolo — truncación de LGI2](04-enfermedades-hereditarias/seppala-2011-lgi2-epilepsia-juvenil-lagotto.md) — Seppälä et al. 2011
+- [Dermatitis atópica canina en Pastor Alemán — locus en CFA27 (PKP2)](04-enfermedades-hereditarias/tengvall-2013-dermatitis-atopica-pastor-aleman.md) — Tengvall et al. 2013
+- [Hemangiosarcoma y linfoma de células B en Golden Retriever — loci compartidos de riesgo](04-enfermedades-hereditarias/tonomura-2015-hemangiosarcoma-linfoma-golden-retriever.md) — Tonomura et al. 2015
+- [Toxicosis por cobre en Bedlington Terrier — deleción del exón 2 de COMMD1 (MURR1)](04-enfermedades-hereditarias/van-de-sluis-2002-commd1-toxicosis-cobre-bedlington.md) — van de Sluis et al. 2002
 - [Regulación genética diferencial de la displasia de cadera y la artrosis caninas](04-enfermedades-hereditarias/zhou-2010-displasia-cadera-artrosis-multirraza.md) — Zhou et al. 2010
 
 **5. Variantes asociadas con características físicas (17)**
@@ -120,19 +132,62 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Diversidad de la forma del cráneo canino — variante en BMP3](05-variantes-rasgos-fisicos/schoenebeck-2012-bmp3-craneo.md) — Schoenebeck et al. 2012
 - [Un solo alelo IGF1 es un determinante mayor del tamaño pequeño en perros](05-variantes-rasgos-fisicos/sutter-2007-igf1-tamano-perro.md) — Sutter et al. 2007
 
-**6. Pruebas genéticas veterinarias (3)**
+**6. Pruebas genéticas veterinarias (17)**
+- [Consejo genético en medicina veterinaria: hacia una definición basada en la evidencia para la práctica de pequeños animales](06-pruebas-geneticas-veterinarias/adant-2025-consejo-genetico-veterinario.md) — Adant et al. 2025
+- [Pruebas genéticas directas al consumidor en perros: interpretación y comprensión por parte del público](06-pruebas-geneticas-veterinarias/adant-2026-comprension-publico-pruebas-dtc.md) — Adant et al. 2026
+- [Encuesta sobre pruebas genéticas directas al consumidor en pequeños animales en laboratorios europeos](06-pruebas-geneticas-veterinarias/adant-2026-encuesta-laboratorios-europeos-dtc.md) — Adant et al. 2026
+- [Epidemiología genética de variantes de grupo sanguíneo, enfermedad y rasgos en más de 11.000 gatos domésticos](06-pruebas-geneticas-veterinarias/anderson-2022-variantes-enfermedad-11000-gatos.md) — Anderson et al. 2022
+- [Análisis exploratorio de contenido de la genómica directa al consumidor en mascotas: qué se comercializa y qué dicen los consumidores](06-pruebas-geneticas-veterinarias/bennett-2022-analisis-contenido-genomica-mascotas.md) — Bennett et al. 2022
+- [Estudio de las motivaciones, percepciones y respuestas de los consumidores ante los resultados de las pruebas genéticas caninas directas al consumidor](06-pruebas-geneticas-veterinarias/bennett-2022-motivaciones-consumidor-pruebas-perro.md) — Bennett & Gray 2022
+- [Los proveedores de atención veterinaria reconocen la utilidad clínica de las pruebas genéticas, pero reportan confianza limitada para interpretar los resultados directos al consumidor](06-pruebas-geneticas-veterinarias/bennett-2025-proveedores-veterinarios-pruebas-dtc.md) — Bennett et al. 2025
+- [Competencia de los veterinarios para aplicar principios genéticos básicos e implementar la genética clínica en el día a día: un estudio en un entorno universitario](06-pruebas-geneticas-veterinarias/bogaerts-2022-competencia-genetica-veterinarios.md) — Bogaerts et al. 2022
 - [Variantes de enfermedad en más de 100.000 perros — cribado genético poblacional](06-pruebas-geneticas-veterinarias/donner-2018-variantes-enfermedad-100000-perros.md) — Donner et al. 2018
+- [Prevalencia y relevancia clínica de variantes mendelianas caninas en más de un millón de perros](06-pruebas-geneticas-veterinarias/donner-2023-variantes-mendelianas-millon-perros.md) — Donner et al. 2023
 - [Una crisis de identidad canina: pruebas genéticas de raza en perros de refugio](06-pruebas-geneticas-veterinarias/gunter-2018-pruebas-raza-refugio.md) — Gunter et al. 2018
+- [La medicina genómica de las mascotas se desboca](06-pruebas-geneticas-veterinarias/moses-2018-genomica-mascotas-sin-control.md) — Moses et al. 2018
+- [Identificación inconsistente de perros de tipo pit bull por el personal de refugios](06-pruebas-geneticas-veterinarias/olson-2015-identificacion-pit-bull-refugio.md) — Olson et al. 2015
 - [Muchas pruebas genéticas caninas directas al consumidor pueden identificar la raza de perros de raza pura](06-pruebas-geneticas-veterinarias/rando-2024-pruebas-dtc-perro.md) — Rando et al. 2024
+- [Las pruebas genéticas comerciales para miopatía por almacenamiento de polisacáridos tipo 2 y miopatía miofibrilar no corresponden con el diagnóstico histopatológico en caballos](06-pruebas-geneticas-veterinarias/valberg-2021-pruebas-pssm2-mfm-warmblood-arabe.md) — Valberg et al. 2021
+- [Ausencia de miopatía miofibrilar en Quarter Horses con diagnóstico histopatológico de miopatía por almacenamiento de polisacáridos tipo 2 y falta de asociación con las pruebas genéticas comerciales](06-pruebas-geneticas-veterinarias/valberg-2023-pssm2-mfm-quarter-horse.md) — Valberg et al. 2023
+- [Comparación de la identificación de raza por agencias de adopción y la identificación de raza por ADN en perros](06-pruebas-geneticas-veterinarias/voith-2009-identificacion-visual-vs-adn-perro.md) — Voith et al. 2009
 
-**7. Bioinformática y análisis de datos (3)**
+**7. Bioinformática y análisis de datos (18)**
+- [DoGSD — base de datos de SNP del genoma de perro y lobo](07-bioinformatica-analisis-datos/bai-2015-dogsd-snp-perro-lobo.md) — Bai et al. 2015
+- [Predicción genómica de la rotura del ligamento cruzado anterior en labrador retriever](07-bioinformatica-analisis-datos/baker-2020-prediccion-rotura-lca-labrador.md) — Baker et al. 2020
+- [Orígenes y legado genético de los perros prehistóricos](07-bioinformatica-analisis-datos/bergstrom-2020-perros-prehistoricos-genomas-antiguos.md) — Bergström et al. 2020
+- [Bovine HapMap — estructura genética de las razas bovinas](07-bioinformatica-analisis-datos/bovine-hapmap-2009-estructura-razas-bovino.md) — The Bovine HapMap Consortium 2009
+- [Predicción genómica conjunta de displasia de cadera en labradores de Reino Unido y EE. UU.](07-bioinformatica-analisis-datos/edwards-2018-prediccion-conjunta-displasia-cadera-labrador.md) — Edwards et al. 2018
 - [Imputación de datos de genotipado canino con 365 genomas completos](07-bioinformatica-analisis-datos/hayward-2019-imputacion-genotipos-perro.md) — Hayward et al. 2019
+- [Animal QTLdb — base de conocimiento de QTL y asociaciones genómicas en ganado](07-bioinformatica-analisis-datos/hu-2019-animal-qtldb-ganado.md) — Hu et al. 2019
 - [Catálogo completo de variantes biomédicas basado en genomas de 582 perros y 8 lobos](07-bioinformatica-analisis-datos/jagannathan-2019-catalogo-variantes-perro.md) — Jagannathan et al. 2019
+- [Predicción genómica de displasia de cadera y rotura de ligamento cruzado craneal en varias razas](07-bioinformatica-analisis-datos/jiang-2021-prediccion-genomica-displasia-multirraza.md) — Jiang et al. 2021
+- [Análisis genómico de las razas ovinas del mundo](07-bioinformatica-analisis-datos/kijas-2012-razas-ovinas-mundo-oveja.md) — Kijas et al. 2012
+- [iDog 2.0 — recurso multi-ómico para cánidos](07-bioinformatica-analisis-datos/liu-2025-idog-multiomica-canidos.md) — Liu et al. 2025
+- [Secuenciación de genoma completo en gatos (iniciativa 99 Lives)](07-bioinformatica-analisis-datos/lyons-2016-secuenciacion-genoma-gato-99-lives.md) — Lyons et al. 2016
 - [Dog10K — secuenciación de 2.000 cánidos](07-bioinformatica-analisis-datos/meadows-2023-dog10k-2000-canidos.md) — Meadows et al. 2023
+- [Selección genómica: predicción del valor genético total con mapas densos de marcadores](07-bioinformatica-analisis-datos/meuwissen-2001-seleccion-genomica-valor-genetico.md) — Meuwissen et al. 2001
+- [Cladograma genómico de 161 razas caninas](07-bioinformatica-analisis-datos/parker-2017-cladogama-161-razas-perro.md) — Parker et al. 2017
+- [OMIA — base de datos de herencia mendeliana en animales vertebrados](07-bioinformatica-analisis-datos/tammen-2024-omia-base-datos-vertebrados.md) — Tammen et al. 2024
+- [Reloj epigenético: traducción de la edad entre perro y humano por metilación del ADN](07-bioinformatica-analisis-datos/wang-2020-reloj-epigenetico-edad-perro.md) — Wang et al. 2020
+- [Animal-ImputeDB — paneles de referencia de imputación para 13 especies animales](07-bioinformatica-analisis-datos/yang-2020-animal-imputedb-imputacion-multiespecie.md) — Yang et al. 2020
 
-**8. Blockchain y credenciales genéticas (2)**
+**8. Blockchain y credenciales genéticas (16)**
+- [Blockchain para genómica y salud: revisión, estado actual, clasificación y cuestiones abiertas](08-blockchain-credenciales-geneticas/adanur-dedeturk-2021-blockchain-genomica-salud-revision.md) — Adanur Dedeturk et al. 2021
+- [¿Puede blockchain revolucionar la producción de carne? Transparencia, confianza y cumplimiento](08-blockchain-credenciales-geneticas/ahmadi-kaliji-2025-blockchain-carne-trazabilidad.md) — Ahmadi Kaliji et al. 2025
+- [ConsentChain: arquitectura blockchain de consentimiento dinámico para compartir datos genómicos clínicos](08-blockchain-credenciales-geneticas/albalwy-2021-consentchain-consentimiento-genomico.md) — Albalwy et al. 2021
 - [Blockchain para genómica: revisión sistemática de la literatura](08-blockchain-credenciales-geneticas/alghazwi-2022-blockchain-genomica-revision.md) — Alghazwi et al. 2022
+- [Blockchain para la gestión de datos genómicos en salud: estudio sistemático](08-blockchain-credenciales-geneticas/arya-2026-blockchain-genomica-revision-sistematica.md) — Arya y Malik 2026
+- [Revisión de alcance de la tecnología de libro mayor distribuido en genómica](08-blockchain-credenciales-geneticas/beyene-2022-ledger-distribuido-genomica-revision.md) — Beyene et al. 2022
+- [Blockchain en la seguridad de datos bioinformáticos: evidencia sistemática, brechas y caminos a seguir](08-blockchain-credenciales-geneticas/boadu-2026-blockchain-bioinformatica-revision.md) — Boadu et al. 2026
+- [El modelo Genesy para un ecosistema justo de datos genómicos basado en blockchain](08-blockchain-credenciales-geneticas/carlini-2020-genesy-ecosistema-datos-genomicos.md) — Carlini et al. 2020
+- [Avances recientes en trazabilidad de la carne, verificación de autenticidad y sistemas de certificación voluntaria](08-blockchain-credenciales-geneticas/conter-2025-trazabilidad-carne-adn-blockchain.md) — Conter 2025
+- [FLEX: confianza descentralizada e intercambio seguro de datos ganaderos](08-blockchain-credenciales-geneticas/ghafoor-2025-flex-datos-ganado-blockchain.md) — Ghafoor et al. 2025
+- [Compartición autenticada con blockchain de datos genómicos y clínicos de pacientes con cáncer: estudio de cohorte prospectivo](08-blockchain-credenciales-geneticas/glicksberg-2020-cancer-gene-trust-blockchain.md) — Glicksberg et al. 2020
+- [Plataforma blockchain para gestionar y proteger datos genómicos personales: el caso LifeCODE.ai en China](08-blockchain-credenciales-geneticas/jin-2019-lifecode-datos-genomicos-blockchain.md) — Jin et al. 2019
 - [Gestión de producción lechera y salud bovina con NFTs y contratos inteligentes en blockchain](08-blockchain-credenciales-geneticas/krishnan-2025-blockchain-nft-bovino.md) — Krishnan y Ganesan 2025
+- [Servicio de oráculo en blockchain para verificar la huella de ADN del ganado](08-blockchain-credenciales-geneticas/pasdar-2023-oraculo-blockchain-huella-adn-ganado.md) — Pasdar et al. 2023
+- [Consentimiento dinámico y revocable con blockchain para el uso secundario de datos de salud: revisión sistemática](08-blockchain-credenciales-geneticas/phuyal-2026-consentimiento-dinamico-blockchain-revision.md) — Phuyal et al. 2026
+- [Blockchain en la cadena agroalimentaria: revisión sistemática de oportunidades y retos](08-blockchain-credenciales-geneticas/vern-2025-blockchain-agroalimentario-revision.md) — Vern et al. 2025
 
 ### Cómo se organiza
 

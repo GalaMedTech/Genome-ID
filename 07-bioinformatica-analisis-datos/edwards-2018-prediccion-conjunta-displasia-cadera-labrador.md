@@ -1,0 +1,14 @@
+# Predicción genómica conjunta de displasia de cadera en labradores de Reino Unido y EE. UU.
+
+| Elemento | Información |
+| --- | --- |
+| Publicación | Edwards SM, Woolliams JA, Hickey JM, Blott SC, Clements DN, Sánchez-Molano E, Todhunter RJ, Wiener P. "Joint Genomic Prediction of Canine Hip Dysplasia in UK and US Labrador Retrievers". *Frontiers in Genetics*, 2018;9:101. [https://doi.org/10.3389/fgene.2018.00101](https://doi.org/10.3389/fgene.2018.00101) |
+| Especie | Perro (*Canis lupus familiaris*, labrador retriever) |
+| Tema | Bioinformática y análisis de datos |
+| Metodología | Predicción genómica de la displasia de cadera canina (ángulo de Norberg) combinando dos conjuntos de datos de labradores retriever genotipados: 1.179 perros de Reino Unido y 242 de EE. UU.; se comparó la precisión de predicción usando cada población por separado frente a un conjunto de entrenamiento conjunto, con validación cruzada |
+| Hallazgo | Combinar los datos de ambos países aportó poco o ningún beneficio: la precisión de predicción con una sola población fue de 0,179 (Reino Unido) y 0,290 (EE. UU.), y con el conjunto de entrenamiento conjunto cambió a 0,189 y 0,260, respectivamente, con un aumento del sesgo de los valores genómicos de cría (sesgados al alza en la población de EE. UU. y a la baja en la del Reino Unido). Los autores lo atribuyen a las diferencias en el fondo genético de ambas poblaciones y al pequeño tamaño de la muestra estadounidense |
+| Evidencia | Sólida como estudio de predicción con validación entre poblaciones: 1.421 labradores en total de dos países, con comparación directa de entrenamiento simple frente a conjunto; la muestra de EE. UU. es pequeña (242 perros) y la precisión absoluta es baja |
+| Criterios de calidad | Sí aplica directamente el marco TRIPOD+AI, PROBAST+AI y STARD-AI. Validación externa: la validación entre poblaciones (Reino Unido ↔ EE. UU.) funciona como validación externa y mostró que el modelo no se transfiere bien entre poblaciones con distinto fondo genético. Riesgo de sesgo: el estudio reporta explícitamente el aumento del sesgo al combinar poblaciones, aunque no aplica una evaluación formal PROBAST. Transparencia: artículo de acceso abierto con precisión y sesgo reportados por población |
+| Evidencia clínica | Sin evidencia clínica a gran escala publicada |
+| Aplicación | Advertir que juntar datos de distintos países no mejora automáticamente la predicción genómica si las poblaciones difieren genéticamente; guiar el diseño de poblaciones de referencia nacionales para la selección contra la displasia de cadera en labrador retriever |
+| Limitaciones | Precisión de predicción baja (0,18–0,29); muestra estadounidense pequeña (242 perros); solo una raza y un solo rasgo (ángulo de Norberg); no se evaluaron métodos de corrección del sesgo entre poblaciones |
