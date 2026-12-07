@@ -1,0 +1,14 @@
+# Impacto de la conformación facial en la salud canina: síndrome braquicefálico obstructivo de las vías respiratorias (BOAS)
+
+| Elemento | Información |
+| --- | --- |
+| Publicación | Packer RMA, Hendricks A, Tivers MS, Burn CC. "*Impact of Facial Conformation on Canine Health: Brachycephalic Obstructive Airway Syndrome*". *PLOS ONE*, 2015;10(10):e0137496. [https://doi.org/10.1371/journal.pone.0137496](https://doi.org/10.1371/journal.pone.0137496) |
+| Especie | Perro (*Canis lupus familiaris*) — varias razas y mestizos; razas braquicefálicas (bulldog, carlino, bulldog francés, entre otras) |
+| Tema | Enfermedades hereditarias |
+| Metodología | Morfometría con cinta métrica flexible: 13 rasgos conformacionales medidos en cada perro y razón craneofacial (CFR = longitud del hocico / longitud craneal), combinada con evaluación clínica de BOAS. Estudio exploratorio con 700 perros de diversas razas y conformaciones, y estudio confirmatorio con 154 perros braquicefálicos |
+| Hallazgo | El riesgo de BOAS aumenta de forma marcada y no lineal al acortarse el hocico relativo. BOAS solo se presentó en perros cuyo hocico medía menos de la mitad de la longitud craneal (CFR < 0,5). Un perímetro del cuello más grueso también aumentó el riesgo de BOAS en ambas poblaciones, y la obesidad lo aumentó aún más |
+| Evidencia | Sólida para un estudio observacional de riesgo conformacional: dos poblaciones independientes (700 + 154 perros), con un estudio confirmatorio limitado a razas braquicefálicas que reprodujo los resultados; establece un umbral cuantitativo (CFR < 0,5) útil para la selección |
+| Criterios de calidad | No aplica directamente (no es un modelo de IA/predicción; es un estudio observacional morfométrico). Principios que sí cumple: replicación en una segunda población independiente, medición no invasiva y estandarizada, tamaño de muestra grande. Limitación: el diseño observacional no establece causalidad genética directa y el diagnóstico de BOAS se basó en evaluación clínica |
+| Evidencia clínica | Sí: O'Neill et al. 2021 (VetCompass, 2.781 bulldogs franceses y 21.850 perros de otras razas, Reino Unido, 2016) confirman la carga de BOAS en atención primaria: BOAS con odds ajustadas de 30,89 (prevalencia registrada 5,5 %) en el bulldog francés. *Canine Medicine and Genetics* 8:13. [https://doi.org/10.1186/s40575-021-00112-3](https://doi.org/10.1186/s40575-021-00112-3) |
+| Aplicación | Selección de reproductores con hocicos menos extremos (CFR ≥ 0,5 como referencia cuantitativa), control del peso corporal y del perímetro del cuello; base cuantitativa para revisar los estándares de raza y asesorar a compradores sobre el riesgo |
+| Limitaciones | No es un estudio genético: no identifica un marcador ni una variante. La conformación por sí sola no explica toda la presentación de BOAS; el umbral CFR < 0,5 es un marcador de riesgo, no un diagnóstico; el estudio no establece un programa de cribado clínico validado |

@@ -1,6 +1,12 @@
 # Análisis de huecos — carga clínica frente a cobertura genética
 
-Fecha: 30 de noviembre de 2026; actualizado 6 de diciembre de 2026 (se añade la Prioridad 6: san bernardo, y su perfil de riesgo).
+Fecha: 30 de noviembre de 2026; actualizado 7 de diciembre de 2026 (se añade la actualización diaria del 7 de diciembre: Prioridad 1 completada con Packer 2015 y Liu 2017).
+
+## Actualización diaria — 7 de diciembre de 2026
+
+Se añadieron 2 estudios verificados a la biblioteca (de 30 a 32 estudios en total), completando la Prioridad 1 (BOAS):
+
+- **Prioridad 1 (BOAS)**: fichados Packer et al. 2015 (riesgo conformacional de BOAS; umbral CFR < 0,5; Tema 4) y Liu et al. 2017 (factores conformacionales de riesgo en carlino, bulldog francés y bulldog; NGR > 0,71 en bulldogs macho; Tema 4). Ambos son estudios morfométricos de riesgo, no de marcadores genéticos: las fichas lo anotan así en Metodología y Limitaciones. Pendientes para próximas actualizaciones: Prioridad 4 (Lavrijsen et al. 2014 y GWAS sueco 2024, displasia de cadera) y Prioridad 6 (Bech-Nielsen et al. 1978 y Karlsson et al. 2013, osteosarcoma).
 
 ## Actualización semanal — 6 de diciembre de 2026
 

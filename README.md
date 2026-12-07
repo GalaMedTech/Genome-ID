@@ -24,7 +24,7 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Bioinformática y análisis de datos](07-bioinformatica-analisis-datos/)
 - [Blockchain y credenciales genéticas](08-blockchain-credenciales-geneticas/)
 
-### Índice de estudios (30)
+### Índice de estudios (32)
 
 **1. Identificación genética individual (3)**
 - [Ensayo STR 30-plex para identificación individual canina](01-identificacion-genetica-individual/liu-2024-30-plex-str-perro.md) — Liu et al. 2024
@@ -43,13 +43,15 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Genoma de referencia del gato doméstico](03-genomica-animal/montague-2014-genoma-gato.md) — Montague et al. 2014
 - [Genoma del caballo doméstico](03-genomica-animal/wade-2009-genoma-caballo.md) — Wade et al. 2009
 
-**4. Enfermedades hereditarias (7)**
+**4. Enfermedades hereditarias (9)**
 - [Mielopatía degenerativa canina — mutación SOD1](04-enfermedades-hereditarias/awano-2009-sod1-mielopatia-degenerativa.md) — Awano et al. 2009
 - [Condrodistrofia y enfermedad del disco intervertebral — retrogén FGF4 (CFA12)](04-enfermedades-hereditarias/brown-2017-fgf4-ivdd.md) — Brown et al. 2017
 - [Polineuropatía hereditaria de inicio juvenil — deleción en ARHGEF10](04-enfermedades-hereditarias/ekenstedt-2014-arhgef10-polineuropatia.md) — Ekenstedt et al. 2014
+- [Factores conformacionales de riesgo de BOAS en carlino, bulldog francés y bulldog](04-enfermedades-hereditarias/liu-2017-boas-factores-riesgo-carlino-bulldog.md) — Liu et al. 2017
 - [Enfermedad renal poliquística felina — mutación PKD1](04-enfermedades-hereditarias/lyons-2004-pkd1-gato-persa.md) — Lyons et al. 2004
 - [Sensibilidad a ivermectina — deleción en ABCB1 (MDR1)](04-enfermedades-hereditarias/mealey-2001-abcb1-ivermectina.md) — Mealey et al. 2001
 - [Cardiomiopatía hipertrófica felina — mutación MYBPC3 en Maine Coon](04-enfermedades-hereditarias/meurs-2005-mybpc3-maine-coon.md) — Meurs et al. 2005
+- [Impacto de la conformación facial en la salud canina: síndrome braquicefálico obstructivo de las vías respiratorias (BOAS)](04-enfermedades-hereditarias/packer-2015-boas-conformacion-perro.md) — Packer et al. 2015
 - [Obesidad en labrador retriever — deleción en POMC](04-enfermedades-hereditarias/raffan-2016-pomc-obesidad-labrador.md) — Raffan et al. 2016
 
 **5. Variantes asociadas con características físicas (4)**
