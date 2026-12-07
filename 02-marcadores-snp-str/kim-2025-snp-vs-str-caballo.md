@@ -1,0 +1,14 @@
+# SNP frente a microsatélites para verificación de parentesco en razas de caballos
+
+| Elemento | Información |
+| --- | --- |
+| Publicación | Kim D, Lee S, Oyungerel B, Cho G. "Evaluation of the Effectiveness of Single-Nucleotide Polymorphisms Versus Microsatellites for Parentage Verification in Horse Breeds". *Veterinary Sciences*, 2025;12(9):890. [https://doi.org/10.3390/vetsci12090890](https://doi.org/10.3390/vetsci12090890) |
+| Especie | Caballo doméstico (*Equus ferus caballus*) |
+| Tema | Marcadores SNP y STR |
+| Metodología | SNP y STR comparados en las mismas muestras: 15 loci microsatélites del panel de uso rutinario en el registro coreano de purasangres (kit Equine Genotypes Panel 1.1, analizador AB 3500XL, discriminación alélica según ISAG) frente a 71 SNP del panel central ISAG en estudio (matriz Axiom Equine 670K); ADN extraído de 189 muestras de raíz de pelo: 38 purasangres, 17 caballos de Jeju, 20 Quarter Horse, 21 American Miniature y 93 caballos mongoles; paternidad aplicada a casos reales en purasangres y caballos mongoles |
+| Hallazgo | La heterocigosidad esperada media de los SNP (0,468–0,491) y su contenido de información polimórfica (0,349–0,364) fueron menores que los de los STR (0,695–0,791 y 0,635–0,761), pero la probabilidad de exclusión acumulada del panel de 71 SNP superó 0,9999, frente a 0,9988 (un progenitor conocido) y 0,9999 (ambos progenitores) de los STR, por lo que los SNP pueden ser suficientes para la verificación de parentesco |
+| Evidencia | Moderada-fuerte: 189 caballos de cinco razas con ambos tipos de marcador y aplicación a casos reales de paternidad, aunque con tamaños por raza desiguales (de 17 a 93 animales) y sin tríos familiares verificados de forma sistemática |
+| Criterios de calidad | No aplica directamente (no es un modelo de IA/predicción; es una comparación de paneles de marcadores). Principios que sí cumple: comparación directa SNP–STR en las mismas muestras, marcadores alineados con el panel central ISAG en estudio (381 SNP autosómicos) y aplicación a casos reales de paternidad. Limitación: tamaños de muestra por raza pequeños y desiguales; los STR mostraron inconsistencias mendelianas en cinco loci en purasangres y cuatro en caballos mongoles |
+| Evidencia clínica | Sin evidencia clínica a gran escala publicada |
+| Aplicación | Sustitución potencial de los STR por SNP en la verificación rutinaria de paternidad y en la identificación individual en registros equinos; desarrollo de paneles personalizados y rentables para identificación de raza y trazabilidad de productos de marca por raza |
+| Limitaciones | Muestra total modesta (189 caballos) y desigual por raza; solo 71 de los 381 SNP del panel central ISAG; las inconsistencias mendelianas observadas en los STR en casos reales no se resolvieron por completo; estudio de un solo laboratorio y un solo país |

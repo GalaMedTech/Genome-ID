@@ -2,6 +2,13 @@
 
 Fecha: 30 de noviembre de 2026; actualizado 7 de diciembre de 2026 (se añade la actualización diaria del 7 de diciembre: Prioridad 1 completada con Packer 2015 y Liu 2017).
 
+## Carga masiva — Temas 2 y 5 — 7 de diciembre de 2026
+
+Se añadieron 24 estudios verificados (de 54 a 78 estudios en total): Tema 2 de 3 a 14 estudios y Tema 5 de 4 a 17 estudios.
+
+- **Tema 2 (Marcadores SNP y STR, 11 nuevos)**: paneles SNP de parentesco en caballo (Holl 2017, Aminou 2024, Kim 2025), bovino (Heaton 2002), ovino (Tortereau 2017, Calvo 2021, Yilmaz 2025), caprino (Talenti 2018), pequeños rumiantes de Brasil (Rodrigues 2026), porcino (Ballester 2007) y panel STR felino (Lipinski 2007). Excluido: van Asch et al. 2009 (nineplex STR canino), ya fichado en el Tema 1 — el subagente lo había incluido por error y se retiró de la tanda para no duplicar.
+- **Tema 5 (Variantes de rasgos físicos, 13 nuevos)**: color y pelaje (CBD103 negro, RSPO2/FGF5/KRT71, Taqpep tabby, SILV merle, KIT blanco, MC1R alazán, MITF manchado, STX17 gris), tamaño (seis genes, Rimbault 2013), morfología (Boyko 2010), patas cortas por retrogén FGF4 (Parker 2009) y cuernos/polledness (RXFP2 ovino, POLLED bovino). Excluidos: Kaelin 2021 (DKK4 felino, DOI sin verificar — candidato para la siguiente tanda), Hillbertz 2007 (cresta del Rhodesian Ridgeback, cubierto por Karlsson 2007) y variantes de enfermedad (Tema 4).
+
 ## Carga masiva — Tema 3 (Genómica animal) — 7 de diciembre de 2026
 
 Se añadieron 16 estudios verificados sobre genómica animal (de 38 a 54 estudios en total), Tema 3 de 5 a 21 estudios:

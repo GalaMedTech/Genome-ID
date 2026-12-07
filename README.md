@@ -24,17 +24,28 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Bioinformática y análisis de datos](07-bioinformatica-analisis-datos/)
 - [Blockchain y credenciales genéticas](08-blockchain-credenciales-geneticas/)
 
-### Índice de estudios (54)
+### Índice de estudios (78)
 
 **1. Identificación genética individual (3)**
 - [Ensayo STR 30-plex para identificación individual canina](01-identificacion-genetica-individual/liu-2024-30-plex-str-perro.md) — Liu et al. 2024
 - [Panel STR forense felino — 11 loci para individualización genética](01-identificacion-genetica-individual/menotti-raymond-2005-panel-str-11plex-gato.md) — Menotti-Raymond et al. 2005
 - [STR nineplex para identificación y parentesco canino](01-identificacion-genetica-individual/van-asch-2009-str-nineplex-perro.md) — van Asch et al. 2009
 
-**2. Marcadores SNP y STR (3)**
+**2. Marcadores SNP y STR (14)**
+- [SNP frente a microsatélites para verificación de parentesco en caballos marroquíes](02-marcadores-snp-str/aminou-2024-snp-vs-str-caballo.md) — Aminou et al. 2024
+- [Identificación individual y trazabilidad genética en el cerdo con el sistema SNPlex](02-marcadores-snp-str/ballester-2007-panel-snp-porcino.md) — Ballester et al. 2007
+- [Desarrollo de un panel SNP de asignación de parentesco en razas ovinas cárnicas del noreste de España](02-marcadores-snp-str/calvo-2021-panel-snp-ovino.md) — Calvo et al. 2021
 - [Estandarización de un panel SNP para parentesco e identificación en el gato doméstico](02-marcadores-snp-str/de-groot-2021-panel-snp-gato.md) — de Groot et al. 2021
+- [Selección y uso de marcadores SNP para identificación y paternidad en bovino de carne de EE. UU.](02-marcadores-snp-str/heaton-2002-panel-snp-bovino.md) — Heaton et al. 2002
+- [Panel SNP para tipificación de ADN en el caballo doméstico](02-marcadores-snp-str/holl-2017-panel-snp-caballo.md) — Holl et al. 2017
+- [SNP frente a microsatélites para verificación de parentesco en razas de caballos](02-marcadores-snp-str/kim-2025-snp-vs-str-caballo.md) — Kim et al. 2025
+- [Panel internacional STR de parentesco e identificación en el gato doméstico](02-marcadores-snp-str/lipinski-2007-panel-str-gato.md) — Lipinski et al. 2007
+- [Paneles SNP para asignación de parentesco en razas locales de pequeños rumiantes de Brasil](02-marcadores-snp-str/rodrigues-2026-panel-snp-pequenos-rumiantes.md) — Rodrigues et al. 2026
 - [Panel SNP ISAG-ICAR para control de parentesco bovino](02-marcadores-snp-str/schutz-brenig-2015-panel-snp-isag-bovino.md) — Schütz y Brenig 2015
+- [Panel SNP funcional para evaluación y asignación de parentesco en razas caprinas de todo el mundo](02-marcadores-snp-str/talenti-2018-panel-snp-caprino.md) — Talenti et al. 2018
+- [Desarrollo de un panel SNP para asignación de parentesco en poblaciones ovinas francesas](02-marcadores-snp-str/tortereau-2017-panel-snp-ovino.md) — Tortereau et al. 2017
 - [Caracterización genética de cuatro razas de perro con microarray CanineHD](02-marcadores-snp-str/yang-2019-caninehd-snp-perro.md) — Yang et al. 2019
+- [Diseño de un panel SNP para identificación de paternidad en la oveja Eşme](02-marcadores-snp-str/yilmaz-2025-panel-snp-ovino.md) — Yilmaz et al. 2025
 
 **3. Genómica animal (21)**
 - [Genoma caprino de referencia ARS1](03-genomica-animal/bickhart-2017-genoma-caprino-ars1.md) — Bickhart et al. 2017
@@ -76,9 +87,22 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Predicción genómica de rasgos relacionados con la displasia de cadera canina](04-enfermedades-hereditarias/sanchez-molano-2015-prediccion-genomica-displasia-cadera.md) — Sánchez-Molano et al. 2015
 - [Regulación genética diferencial de la displasia de cadera y la artrosis caninas](04-enfermedades-hereditarias/zhou-2010-displasia-cadera-artrosis-multirraza.md) — Zhou et al. 2010
 
-**5. Variantes asociadas con características físicas (4)**
+**5. Variantes asociadas con características físicas (17)**
 - [Patrones de color del perro explicados por promotores modulares de ASIP](05-variantes-rasgos-fisicos/bannasch-2021-asip-color-perro.md) — Bannasch et al. 2021
+- [Una arquitectura genética simple subyace a la variación morfológica en los perros](05-variantes-rasgos-fisicos/boyko-2010-arquitectura-morfologica-perro.md) — Boyko et al. 2010
+- [La variación del pelaje en el perro doméstico está gobernada por variantes en tres genes](05-variantes-rasgos-fisicos/cadieu-2009-rspo2-fgf5-krt71-pelaje-perro.md) — Cadieu et al. 2009
+- [Una mutación en β-defensina causa el color negro del pelaje en perros domésticos](05-variantes-rasgos-fisicos/candille-2007-cbd103-negro-perro.md) — Candille et al. 2007
+- [Una inserción de retrotransposón en SILV es responsable del patrón merle en el perro doméstico](05-variantes-rasgos-fisicos/clark-2006-silv-merle-perro.md) — Clark et al. 2006
+- [La inserción de un retrovirus endógeno en el oncogén KIT determina el blanco y el manchado blanco en gatos domésticos](05-variantes-rasgos-fisicos/david-2014-kit-blanco-gato.md) — David et al. 2014
+- [El mapeo por asociación genómica identifica la base genética de la variación discreta y cuantitativa de los cuernos en una población silvestre de ovejas](05-variantes-rasgos-fisicos/johnston-2011-rxfp2-cuernos-ovino.md) — Johnston et al. 2011
+- [Especificación y mantenimiento de los patrones de pigmentación en gatos domésticos y silvestres](05-variantes-rasgos-fisicos/kaelin-2012-taqpep-tabby-gato.md) — Kaelin et al. 2012
+- [Mapeo eficiente de rasgos mendelianos en perros mediante asociación genómica](05-variantes-rasgos-fisicos/karlsson-2007-mitf-manchas-blancas-perro.md) — Karlsson et al. 2007
 - [Braquicefalia canina — retrotransposón LINE-1 en SMOC2](05-variantes-rasgos-fisicos/marchant-2017-smoc2-braquicefalia.md) — Marchant et al. 2017
+- [Una mutación de cambio de sentido en el gen del receptor de la hormona estimulante de melanocitos (MC1R) se asocia con el color alazán en caballos](05-variantes-rasgos-fisicos/marklund-1996-mc1r-alazan-caballo.md) — Marklund et al. 1996
+- [La ausencia de cuernos en el bovino: un rasgo autosómico dominante con heterogeneidad alélica](05-variantes-rasgos-fisicos/medugorac-2012-polled-sin-cuernos-bovino.md) — Medugorac et al. 2012
+- [Un retrogén de fgf4 expresado se asocia con la condrodisplasia que define a las razas de patas cortas](05-variantes-rasgos-fisicos/parker-2009-fgf4-patas-cortas-perro.md) — Parker et al. 2009
+- [Variantes derivadas en seis genes explican casi la mitad de la reducción de tamaño en razas de perro](05-variantes-rasgos-fisicos/rimbault-2013-seis-genes-tamano-perro.md) — Rimbault et al. 2013
+- [Una mutación reguladora en cis causa el encanecimiento prematuro del pelo y la susceptibilidad al melanoma en el caballo](05-variantes-rasgos-fisicos/rosengren-pielberg-2008-stx17-gris-caballo.md) — Rosengren Pielberg et al. 2008
 - [Diversidad de la forma del cráneo canino — variante en BMP3](05-variantes-rasgos-fisicos/schoenebeck-2012-bmp3-craneo.md) — Schoenebeck et al. 2012
 - [Un solo alelo IGF1 es un determinante mayor del tamaño pequeño en perros](05-variantes-rasgos-fisicos/sutter-2007-igf1-tamano-perro.md) — Sutter et al. 2007
 
