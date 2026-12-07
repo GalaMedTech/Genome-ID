@@ -2,6 +2,12 @@
 
 Fecha: 30 de noviembre de 2026; actualizado 7 de diciembre de 2026 (se añade la actualización diaria del 7 de diciembre: Prioridad 1 completada con Packer 2015 y Liu 2017).
 
+## Top-up de cierre — 7 de diciembre de 2026
+
+Se añadieron los 8 candidatos residuales verificados que habían quedado anotados por los curadores por tema (de 147 a 155 estudios en total): T1 +3 (De Barba 2024 eDNA de huellas en nieve, Wei 2025 STR en paloma, Dang 2019 13-plex STR en burro), T3 +1 (pangenoma bovino, Zhou 2022), T4 +2 (Baird 2014 COL5A1/COL1A1 — corrección: el año correcto es 2014, no 2004 — y Haywood 2023 toxicosis por cobre en Bedlington), T5 +1 (Kaelin 2021 DKK4 patrón Ticked felino) y T7 +1 (Petersen 2013 diversidad genética del caballo). Ningún candidato quedó excluido: los 8 se verificaron en Crossref/PubMed.
+
+Con esto se cierra la primera barrida completa de los 8 temas. El tema 8 queda esencialmente agotado en literatura directa (solo Pasdar 2023). Pendiente: cambiar el régimen de la actualización diaria para que, a partir de aquí, agregue solo lo que se publique nuevo cada día.
+
 ## Carga masiva — Oleada 2 (Temas 4, 6, 7 y 8) — 7 de diciembre de 2026
 
 Se añadieron 55 estudios verificados (de 92 a 147 estudios en total): Tema 4 de 15 a 27, Tema 6 de 3 a 17, Tema 7 de 3 a 18 y Tema 8 de 2 a 16.

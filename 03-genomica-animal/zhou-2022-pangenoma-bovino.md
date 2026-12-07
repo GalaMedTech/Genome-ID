@@ -1,0 +1,14 @@
+# Pangenoma bovino: secuencias ausentes y nuevas variantes estructurales en el ganado mundial
+
+| Elemento | Información |
+| --- | --- |
+| Publicación | Zhou Y, Yang L, Han X, Han J, Hu Y, Li F, Xia H, Peng L, Boschiero C, Rosen BD, Bickhart DM, Zhang S, Guo A, Van Tassell CP, Smith TPL, Yang L, Liu GE. "Assembly of a pangenome for global cattle reveals missing sequences and novel structural variations, providing new insights into their diversity and evolutionary history". *Genome Research*, 2022;32(8):1585–1601. [https://doi.org/10.1101/gr.276550.122](https://doi.org/10.1101/gr.276550.122) |
+| Especie | Bovino (*Bos taurus* / *Bos indicus*) |
+| Tema | Genómica animal |
+| Metodología | Secuenciación de genoma completo y pangenómica — construcción de un pangenoma bovino a partir de los genomas de 898 bovinos de 57 razas, con catálogo de variantes estructurales (deleciones, inversiones y duplicaciones) predichas por varios métodos combinados |
+| Hallazgo | El pangenoma identificó 83 Mb de secuencia ausente en el genoma de referencia bovino (3,1 % de secuencia nueva respecto a la referencia de 2,71 Gb) y un catálogo de 3,3 millones de deleciones, 0,12 millones de inversiones y 0,18 millones de duplicaciones; las estimaciones de ascendencia e hibridación entre razas con inserciones/deleciones coincidieron con las basadas en SNP, y cientos de deleciones mostraron estratificación por subespecie y raza — por ejemplo, una inserción de un elemento repetido Bov-tA1 en el primer intrón del gen *APPL2*, correlacionada con la distribución geográfica de las razas y situada en una región con elementos reguladores predichos |
+| Evidencia | Fuerte. Muestra muy grande y diversa (898 bovinos, 57 razas) con secuenciación de genoma completo; el catálogo de variantes estructurales se construyó con varios métodos de predicción combinados y los resultados de ascendencia se validaron contra el análisis basado en SNP |
+| Criterios de calidad | No aplica directamente (no es un modelo de IA/predicción; es un estudio pangenómico descriptivo y de recursos). Principios que sí cumple: muestra amplia y multi-raza, métodos de predicción combinados y validación cruzada de los resultados de ascendencia con SNP. Validación externa en una población independiente no reportada. |
+| Evidencia clínica | Sin evidencia clínica a gran escala publicada |
+| Aplicación | Recurso de referencia para estudios de diversidad, domesticación e historia evolutiva del ganado; mejora del mapeo de variantes estructurales asociadas a rasgos productivos y de salud, y base para la selección genómica con pangenomas en lugar de una única referencia |
+| Limitaciones | El pangenoma se construye a partir de lecturas no mapeadas a la referencia, por lo que su completitud depende de la calidad de los ensamblajes y de la cobertura; las implicaciones funcionales de las variantes estructurales (como la inserción en *APPL2*) son inferencias que requieren validación experimental |
