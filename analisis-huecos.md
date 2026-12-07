@@ -2,6 +2,12 @@
 
 Fecha: 30 de noviembre de 2026; actualizado 7 de diciembre de 2026 (se añade la actualización diaria del 7 de diciembre: Prioridad 1 completada con Packer 2015 y Liu 2017).
 
+## Carga masiva — Tema 1 — 7 de diciembre de 2026
+
+Se añadieron 14 estudios verificados (de 78 a 92 estudios en total): Tema 1 de 3 a 17 estudios.
+
+- **Tema 1 (Identificación genética individual, 14 nuevos)**: paneles STR forenses y de parentesco en perro (Canine 25 A 24-plex Du 2023, kit 18 loci Dayton 2009, dos multiplex ISFG Berger 2014, DogFiler 15 STR Wictum 2013), caballo (17-plex Luttman 2022, Pura Sangre Lee & Cho 2006, 24-plex Chen 2010), bovino (17-plex Shang 2024, panel 30 STR Pirenaica Gamarra 2020), cerdo (21-plex Duan 2026, 14 STR Radko 2021), oveja (23 STR Souza 2012), cabra (16 STR Silva 2014) y elefante asiático (caso forense de marfil, Singh 2019). Excluido: Lipinski et al. 2007 (panel STR felino ISAG), ya fichado en el Tema 2 — el subagente lo había incluido por error y se retiró de la tanda para no duplicar. Candidatos verificados para la siguiente tanda: De Barba et al. 2024 (eDNA de huellas en nieve, grandes carnívoros), Wei et al. 2025 (23 STR en paloma mensajera) y Dang et al. 2019 (13-plex STR en burro).
+
 ## Carga masiva — Temas 2 y 5 — 7 de diciembre de 2026
 
 Se añadieron 24 estudios verificados (de 54 a 78 estudios en total): Tema 2 de 3 a 14 estudios y Tema 5 de 4 a 17 estudios.

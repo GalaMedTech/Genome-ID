@@ -24,12 +24,26 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Bioinformática y análisis de datos](07-bioinformatica-analisis-datos/)
 - [Blockchain y credenciales genéticas](08-blockchain-credenciales-geneticas/)
 
-### Índice de estudios (78)
+### Índice de estudios (92)
 
-**1. Identificación genética individual (3)**
+**1. Identificación genética individual (17)**
+- [Validación de dos ensayos multiplex STR caninos según las recomendaciones ISFG](01-identificacion-genetica-individual/berger-2014-dos-multiplex-str-perro.md) — Berger et al. 2014
+- [Sistema STR 24-plex para identificación de caballos de carreras y detección de contaminación de muestras](01-identificacion-genetica-individual/chen-2010-24-plex-caballo-carrera.md) — Chen et al. 2010
+- [Kit STR canino de 18 loci para perfilado forense de ADN de perro](01-identificacion-genetica-individual/dayton-2009-kit-18-str-perro.md) — Dayton et al. 2009
+- [Ensayo STR 24-plex Canine 25 A para identificación individual y parentesco en perro](01-identificacion-genetica-individual/du-2023-ensayo-25a-24-str-perro.md) — Du et al. 2023
+- [Sistema STR 21-plex para identificación individual y parentesco en cerdo](01-identificacion-genetica-individual/duan-2026-21-plex-str-cerdo.md) — Duan et al. 2026
+- [Caracterización genética de la raza bovina Pirenaica para parentesco y trazabilidad](01-identificacion-genetica-individual/gamarra-2020-panel-30-str-pirenaica-bovino.md) — Gamarra et al. 2020
+- [Prueba de parentesco en caballos Pura Sangre de Corea con microsatélites](01-identificacion-genetica-individual/lee-2006-parentesco-purasangre-caballo.md) — Lee & Cho 2006
 - [Ensayo STR 30-plex para identificación individual canina](01-identificacion-genetica-individual/liu-2024-30-plex-str-perro.md) — Liu et al. 2024
+- [Panel 17-plex de microsatélites tetra y pentanucleotídicos para perfilado y paternidad en caballo](01-identificacion-genetica-individual/luttman-2022-17-plex-tetra-penta-caballo.md) — Luttman et al. 2022
 - [Panel STR forense felino — 11 loci para individualización genética](01-identificacion-genetica-individual/menotti-raymond-2005-panel-str-11plex-gato.md) — Menotti-Raymond et al. 2005
+- [Análisis de microsatélites para identificación individual y control de parentesco en razas porcinas de Polonia](01-identificacion-genetica-individual/radko-2021-14-str-parentesco-cerdo.md) — Radko et al. 2021
+- [Sistema STR 17-plex para identificación individual y parentesco en bovino](01-identificacion-genetica-individual/shang-2024-17-plex-str-bovino.md) — Shang et al. 2024
+- [Validación de un panel de microsatélites para parentesco en cabras locales y comerciales de Brasil](01-identificacion-genetica-individual/silva-2014-panel-16-str-parentesco-cabra.md) — Silva et al. 2014
+- [Identificación individual de elefante por STR en un caso transfronterizo de caza furtiva de marfil](01-identificacion-genetica-individual/singh-2019-identificacion-elefante-marfil.md) — Singh et al. 2019
+- [Diversidad genética y evaluación de 23 microsatélites para parentesco en ovejas Santa Inês de Brasil](01-identificacion-genetica-individual/souza-2012-23-str-parentesco-oveja.md) — Souza et al. 2012
 - [STR nineplex para identificación y parentesco canino](01-identificacion-genetica-individual/van-asch-2009-str-nineplex-perro.md) — van Asch et al. 2009
+- [DogFiler: multiplex STR de 15 loci para perfilado canino forense](01-identificacion-genetica-individual/wictum-2013-dogfiler-15-str-perro.md) — Wictum et al. 2013
 
 **2. Marcadores SNP y STR (14)**
 - [SNP frente a microsatélites para verificación de parentesco en caballos marroquíes](02-marcadores-snp-str/aminou-2024-snp-vs-str-caballo.md) — Aminou et al. 2024
