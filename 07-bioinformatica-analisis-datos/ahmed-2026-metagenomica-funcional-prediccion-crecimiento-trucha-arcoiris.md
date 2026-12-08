@@ -1,0 +1,14 @@
+# La metagenómica funcional mejora la predicción genómica de rasgos de crecimiento en trucha arcoíris
+
+| Elemento | Información |
+| --- | --- |
+| Publicación | Ahmed RO, Raymo G, Ali A, Al-Tobasei R, Leeds TD, Salem M. "Functional shotgun metagenomics improves host genomic prediction of growth traits in rainbow trout". *Microbiology Spectrum*, 2026;e02557-26. [https://doi.org/10.1128/spectrum.02557-26](https://doi.org/10.1128/spectrum.02557-26) |
+| Especie | Trucha arcoíris (*Oncorhynchus mykiss*) |
+| Tema | Bioinformática y análisis de datos |
+| Metodología | Predicción genómica integrando tres capas de datos de 351 peces: pedigrí del hospedador, secuenciación del genoma completo de baja cobertura del hospedador y perfiles metagenómicos shotgun de heces. Los efectos del microbioma se representaron con matrices de relación basadas en abundancia taxonómica, vías metabólicas y familias de genes microbianos. Se compararon con validación cruzada modelos de solo pedigrí, solo genómicos, solo microbioma e integrados |
+| Hallazgo | La heredabilidad del hospedador para los rasgos de crecimiento fue de 0,16 a 0,25, mientras que la microbiabilidad alcanzó 0,32 con perfiles de familias de genes microbianos. Las características funcionales del microbioma lograron una capacidad predictiva comparable a la de los modelos genómicos del hospedador para algunos rasgos y, al integrarse con modelos basados en pedigrí o en genómica, aumentaron la capacidad predictiva entre 2 % y 33 %, con las mayores ganancias en rendimiento muscular. Los perfiles funcionales del microbioma dieron mejoras más consistentes que los perfiles taxonómicos |
+| Evidencia | Sólida como estudio de predicción: 351 peces con datos genómicos y metagenómicos emparejados, comparación sistemática de cuatro tipos de modelo con validación cruzada y mejoras cuantificadas por rasgo; un solo estudio y una sola población |
+| Criterios de calidad | Es un modelo de predicción, por lo que sí aplica el marco TRIPOD+AI, PROBAST+AI y STARD-AI: el artículo reporta validación cruzada interna y describe los datos, los rasgos y los modelos con transparencia, pero no reporta validación externa en una población independiente ni una evaluación formal del riesgo de sesgo, por lo que ambas quedan como no reportadas |
+| Evidencia clínica | Sin evidencia clínica a gran escala publicada |
+| Aplicación | Integrar perfiles funcionales del microbioma (familias de genes y vías metabólicas) en los modelos de predicción genómica de rasgos de crecimiento en programas de mejora genética en acuicultura; priorizar características funcionales sobre la composición taxonómica |
+| Limitaciones | Una sola población de trucha arcoíris; los perfiles del microbioma pueden variar con el ambiente, la dieta y el manejo; las ganancias dependen del rasgo (2 %–33 %); no hay validación externa en otra población; el coste de la metagenómica shotgun limita su uso rutinario |

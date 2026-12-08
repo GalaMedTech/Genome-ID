@@ -24,9 +24,9 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Bioinformática y análisis de datos](07-bioinformatica-analisis-datos/)
 - [Blockchain y credenciales genéticas](08-blockchain-credenciales-geneticas/)
 
-### Índice de estudios (155)
+### Índice de estudios (168)
 
-**1. Identificación genética individual (20)**
+**1. Identificación genética individual (21)**
 - [Validación de dos ensayos multiplex STR caninos según las recomendaciones ISFG](01-identificacion-genetica-individual/berger-2014-dos-multiplex-str-perro.md) — Berger et al. 2014
 - [Sistema STR 24-plex para identificación de caballos de carreras y detección de contaminación de muestras](01-identificacion-genetica-individual/chen-2010-24-plex-caballo-carrera.md) — Chen et al. 2010
 - [Sistema 13-plex STR para identificación individual y parentesco en burro](01-identificacion-genetica-individual/dang-2019-13-plex-str-burro.md) — Dang et al. 2019
@@ -43,18 +43,20 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Sistema STR 17-plex para identificación individual y parentesco en bovino](01-identificacion-genetica-individual/shang-2024-17-plex-str-bovino.md) — Shang et al. 2024
 - [Validación de un panel de microsatélites para parentesco en cabras locales y comerciales de Brasil](01-identificacion-genetica-individual/silva-2014-panel-16-str-parentesco-cabra.md) — Silva et al. 2014
 - [Identificación individual de elefante por STR en un caso transfronterizo de caza furtiva de marfil](01-identificacion-genetica-individual/singh-2019-identificacion-elefante-marfil.md) — Singh et al. 2019
+- [Asignación individual en bandadas cerradas de conservación de gallina con 30 loci microsatélite](01-identificacion-genetica-individual/song-2026-asignacion-individual-gallina.md) — Song et al. 2026
 - [Diversidad genética y evaluación de 23 microsatélites para parentesco en ovejas Santa Inês de Brasil](01-identificacion-genetica-individual/souza-2012-23-str-parentesco-oveja.md) — Souza et al. 2012
 - [STR nineplex para identificación y parentesco canino](01-identificacion-genetica-individual/van-asch-2009-str-nineplex-perro.md) — van Asch et al. 2009
 - [Validación de un ensayo de genotipado múltiple con 23 loci STR en paloma](01-identificacion-genetica-individual/wei-2025-ensayo-23-str-paloma.md) — Wei et al. 2025
 - [DogFiler: multiplex STR de 15 loci para perfilado canino forense](01-identificacion-genetica-individual/wictum-2013-dogfiler-15-str-perro.md) — Wictum et al. 2013
 
-**2. Marcadores SNP y STR (14)**
+**2. Marcadores SNP y STR (15)**
 - [SNP frente a microsatélites para verificación de parentesco en caballos marroquíes](02-marcadores-snp-str/aminou-2024-snp-vs-str-caballo.md) — Aminou et al. 2024
 - [Identificación individual y trazabilidad genética en el cerdo con el sistema SNPlex](02-marcadores-snp-str/ballester-2007-panel-snp-porcino.md) — Ballester et al. 2007
 - [Desarrollo de un panel SNP de asignación de parentesco en razas ovinas cárnicas del noreste de España](02-marcadores-snp-str/calvo-2021-panel-snp-ovino.md) — Calvo et al. 2021
 - [Estandarización de un panel SNP para parentesco e identificación en el gato doméstico](02-marcadores-snp-str/de-groot-2021-panel-snp-gato.md) — de Groot et al. 2021
 - [Selección y uso de marcadores SNP para identificación y paternidad en bovino de carne de EE. UU.](02-marcadores-snp-str/heaton-2002-panel-snp-bovino.md) — Heaton et al. 2002
 - [Panel SNP para tipificación de ADN en el caballo doméstico](02-marcadores-snp-str/holl-2017-panel-snp-caballo.md) — Holl et al. 2017
+- [Perfil genómico para estructura genética forense canina y predicción de raza](02-marcadores-snp-str/jiang-2026-perfil-genomico-forense-perro.md) — Jiang et al. 2026
 - [SNP frente a microsatélites para verificación de parentesco en razas de caballos](02-marcadores-snp-str/kim-2025-snp-vs-str-caballo.md) — Kim et al. 2025
 - [Panel internacional STR de parentesco e identificación en el gato doméstico](02-marcadores-snp-str/lipinski-2007-panel-str-gato.md) — Lipinski et al. 2007
 - [Paneles SNP para asignación de parentesco en razas locales de pequeños rumiantes de Brasil](02-marcadores-snp-str/rodrigues-2026-panel-snp-pequenos-rumiantes.md) — Rodrigues et al. 2026
@@ -64,7 +66,8 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Caracterización genética de cuatro razas de perro con microarray CanineHD](02-marcadores-snp-str/yang-2019-caninehd-snp-perro.md) — Yang et al. 2019
 - [Diseño de un panel SNP para identificación de paternidad en la oveja Eşme](02-marcadores-snp-str/yilmaz-2025-panel-snp-ovino.md) — Yilmaz et al. 2025
 
-**3. Genómica animal (22)**
+**3. Genómica animal (23)**
+- [Pangenoma inmune del camello: grafo pangenómico y determinantes candidatos de resistencia a la viruela del camello](03-genomica-animal/abdel-aziem-2026-pangenoma-inmune-camello.md) — Abdel-Aziem 2026
 - [Genoma caprino de referencia ARS1](03-genomica-animal/bickhart-2017-genoma-caprino-ars1.md) — Bickhart et al. 2017
 - [Genoma felino de referencia Felis_catus_9.0](03-genomica-animal/buckley-2020-genoma-gato-felis-catus-9.md) — Buckley et al. 2020
 - [Genoma del conejo](03-genomica-animal/carneiro-2014-genoma-conejo.md) — Carneiro et al. 2014
@@ -88,7 +91,7 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Genoma porcino de referencia Sscrofa11.1](03-genomica-animal/warr-2020-genoma-cerdo-sscrofa11.md) — Warr et al. 2020
 - [Pangenoma bovino global: secuencias faltantes y nuevas variantes estructurales](03-genomica-animal/zhou-2022-pangenoma-bovino.md) — Zhou et al. 2022
 
-**4. Enfermedades hereditarias (29)**
+**4. Enfermedades hereditarias (32)**
 - [Mielopatía degenerativa canina — mutación SOD1](04-enfermedades-hereditarias/awano-2009-sod1-mielopatia-degenerativa.md) — Awano et al. 2009
 - [Base genética de la rotura del ligamento cruzado craneal en perros (COL5A1/COL1A1)](04-enfermedades-hereditarias/baird-2014-col5a1-col1a1-ligamento-cruzado-perro.md) — Baird et al. 2014
 - [Rotura del ligamento cruzado craneal en Labrador — 99 loci de riesgo](04-enfermedades-hereditarias/baker-2017-ligamento-cruzado-labrador.md) — Baker et al. 2017
@@ -100,6 +103,7 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Toxicosis por cobre en Labrador Retriever — ATP7B de riesgo y ATP7A protector](04-enfermedades-hereditarias/fieten-2016-atp7a-atp7b-toxicosis-cobre-labrador.md) — Fieten et al. 2016
 - [Haplotipo del gen de fibrilina 2 (FBN2) asociado a displasia de cadera y artrosis incipiente en perros](04-enfermedades-hereditarias/friedenberg-2011-fbn2-displasia-cadera.md) — Friedenberg et al. 2011
 - [Toxicosis por cobre en Bedlington Terrier asociada con múltiples variantes genéticas independientes](04-enfermedades-hereditarias/haywood-2023-toxicosis-cobre-bedlington.md) — Haywood et al. 2023
+- [Edición alélica con meganucleasa del gen RHO P23H en cerdos con retinosis pigmentaria autosómica dominante](04-enfermedades-hereditarias/jalligampala-2026-edicion-meganucleasa-p23h-retinosis-cerdo.md) — Jalligampala et al. 2026
 - [Osteosarcoma canino — 33 loci de riesgo en tres razas](04-enfermedades-hereditarias/karlsson-2013-osteosarcoma-multirraza.md) — Karlsson et al. 2013
 - [Estudio de asociación genómica en labradores suecos: locus de displasia de cadera en el cromosoma 24 (gen NDRG3)](04-enfermedades-hereditarias/kieler-2024-displasia-cadera-labrador-sueco.md) — Kieler et al. 2024
 - [Análisis genómico de genes de proteínas de membrana basal y matriz cartilaginosa como candidatos para displasia de cadera en labrador retriever](04-enfermedades-hereditarias/lavrijsen-2014-displasia-cadera-labrador.md) — Lavrijsen et al. 2014
@@ -110,6 +114,8 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Cardiomiopatía arritmogénica del ventrículo derecho en Boxer — deleción STRN](04-enfermedades-hereditarias/meurs-2010-strn-cardiomiopatia-arritmogenica-boxer.md) — Meurs et al. 2010
 - [Cardiomiopatía dilatada familiar en Doberman — mutación PDK4](04-enfermedades-hereditarias/meurs-2012-pdk4-cardiomiopatia-dilatada-doberman.md) — Meurs et al. 2012
 - [Impacto de la conformación facial en la salud canina: síndrome braquicefálico obstructivo de las vías respiratorias (BOAS)](04-enfermedades-hereditarias/packer-2015-boas-conformacion-perro.md) — Packer et al. 2015
+- [Variantes asociadas con fractura ósea catastrófica en purasangres de carreras](04-enfermedades-hereditarias/palomino-lago-2026-fractura-catastrofica-purasangre.md) — Palomino Lago et al. 2026
+- [Inversión recurrente en el gen EDA en perros con displasia ectodérmica hipohidrótica ligada al cromosoma X](04-enfermedades-hereditarias/perret-2026-inversion-eda-displasia-ectodermica-perro.md) — Perret et al. 2026
 - [Torsión gástrica (GDV) en perro — factores genéticos de susceptibilidad](04-enfermedades-hereditarias/piras-2020-torsion-gastrica-gdv-perro.md) — Piras et al. 2020
 - [Obesidad en labrador retriever — deleción en POMC](04-enfermedades-hereditarias/raffan-2016-pomc-obesidad-labrador.md) — Raffan et al. 2016
 - [Predicción genómica de rasgos relacionados con la displasia de cadera canina](04-enfermedades-hereditarias/sanchez-molano-2015-prediccion-genomica-displasia-cadera.md) — Sánchez-Molano et al. 2015
@@ -119,7 +125,7 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Toxicosis por cobre en Bedlington Terrier — deleción del exón 2 de COMMD1 (MURR1)](04-enfermedades-hereditarias/van-de-sluis-2002-commd1-toxicosis-cobre-bedlington.md) — van de Sluis et al. 2002
 - [Regulación genética diferencial de la displasia de cadera y la artrosis caninas](04-enfermedades-hereditarias/zhou-2010-displasia-cadera-artrosis-multirraza.md) — Zhou et al. 2010
 
-**5. Variantes asociadas con características físicas (18)**
+**5. Variantes asociadas con características físicas (21)**
 - [Patrones de color del perro explicados por promotores modulares de ASIP](05-variantes-rasgos-fisicos/bannasch-2021-asip-color-perro.md) — Bannasch et al. 2021
 - [Una arquitectura genética simple subyace a la variación morfológica en los perros](05-variantes-rasgos-fisicos/boyko-2010-arquitectura-morfologica-perro.md) — Boyko et al. 2010
 - [La variación del pelaje en el perro doméstico está gobernada por variantes en tres genes](05-variantes-rasgos-fisicos/cadieu-2009-rspo2-fgf5-krt71-pelaje-perro.md) — Cadieu et al. 2009
@@ -127,9 +133,12 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Una inserción de retrotransposón en SILV es responsable del patrón merle en el perro doméstico](05-variantes-rasgos-fisicos/clark-2006-silv-merle-perro.md) — Clark et al. 2006
 - [La inserción de un retrovirus endógeno en el oncogén KIT determina el blanco y el manchado blanco en gatos domésticos](05-variantes-rasgos-fisicos/david-2014-kit-blanco-gato.md) — David et al. 2014
 - [El mapeo por asociación genómica identifica la base genética de la variación discreta y cuantitativa de los cuernos en una población silvestre de ovejas](05-variantes-rasgos-fisicos/johnston-2011-rxfp2-cuernos-ovino.md) — Johnston et al. 2011
+- [Revisión de regiones genómicas y genes candidatos prioritarios asociados con la productividad y la adaptabilidad en el ganado africano autóctono](05-variantes-rasgos-fisicos/jesang-2026-genes-candidatos-ganado-africano.md) — Jesang et al. 2026
+- [Una mutación sin sentido en LTBP2 remodela la matriz extracelular y promueve el sobrecrecimiento esquelético](05-variantes-rasgos-fisicos/jiang-2026-ltbp2-crecimiento-esqueletico-conejo-cerdo.md) — Jiang et al. 2026
 - [Especificación y mantenimiento de los patrones de pigmentación en gatos domésticos y silvestres](05-variantes-rasgos-fisicos/kaelin-2012-taqpep-tabby-gato.md) — Kaelin et al. 2012
 - [Genética del desarrollo del patrón de color en gatos (DKK4, patrón Ticked)](05-variantes-rasgos-fisicos/kaelin-2021-dkk4-ticked-gato.md) — Kaelin et al. 2021
 - [Mapeo eficiente de rasgos mendelianos en perros mediante asociación genómica](05-variantes-rasgos-fisicos/karlsson-2007-mitf-manchas-blancas-perro.md) — Karlsson et al. 2007
+- [Diversidad de secuencia en el gen de la miostatina de poblaciones de caballos kazajos](05-variantes-rasgos-fisicos/kozhakhmet-2026-mstn-diversidad-caballo-kazajo.md) — Kozhakhmet et al. 2026
 - [Braquicefalia canina — retrotransposón LINE-1 en SMOC2](05-variantes-rasgos-fisicos/marchant-2017-smoc2-braquicefalia.md) — Marchant et al. 2017
 - [Una mutación de cambio de sentido en el gen del receptor de la hormona estimulante de melanocitos (MC1R) se asocia con el color alazán en caballos](05-variantes-rasgos-fisicos/marklund-1996-mc1r-alazan-caballo.md) — Marklund et al. 1996
 - [La ausencia de cuernos en el bovino: un rasgo autosómico dominante con heterogeneidad alélica](05-variantes-rasgos-fisicos/medugorac-2012-polled-sin-cuernos-bovino.md) — Medugorac et al. 2012
@@ -158,12 +167,14 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Ausencia de miopatía miofibrilar en Quarter Horses con diagnóstico histopatológico de miopatía por almacenamiento de polisacáridos tipo 2 y falta de asociación con las pruebas genéticas comerciales](06-pruebas-geneticas-veterinarias/valberg-2023-pssm2-mfm-quarter-horse.md) — Valberg et al. 2023
 - [Comparación de la identificación de raza por agencias de adopción y la identificación de raza por ADN en perros](06-pruebas-geneticas-veterinarias/voith-2009-identificacion-visual-vs-adn-perro.md) — Voith et al. 2009
 
-**7. Bioinformática y análisis de datos (19)**
+**7. Bioinformática y análisis de datos (22)**
+- [La metagenómica funcional mejora la predicción genómica de rasgos de crecimiento en trucha arcoíris](07-bioinformatica-analisis-datos/ahmed-2026-metagenomica-funcional-prediccion-crecimiento-trucha-arcoiris.md) — Ahmed et al. 2026
 - [DoGSD — base de datos de SNP del genoma de perro y lobo](07-bioinformatica-analisis-datos/bai-2015-dogsd-snp-perro-lobo.md) — Bai et al. 2015
 - [Predicción genómica de la rotura del ligamento cruzado anterior en labrador retriever](07-bioinformatica-analisis-datos/baker-2020-prediccion-rotura-lca-labrador.md) — Baker et al. 2020
 - [Orígenes y legado genético de los perros prehistóricos](07-bioinformatica-analisis-datos/bergstrom-2020-perros-prehistoricos-genomas-antiguos.md) — Bergström et al. 2020
 - [Bovine HapMap — estructura genética de las razas bovinas](07-bioinformatica-analisis-datos/bovine-hapmap-2009-estructura-razas-bovino.md) — The Bovine HapMap Consortium 2009
 - [Predicción genómica conjunta de displasia de cadera en labradores de Reino Unido y EE. UU.](07-bioinformatica-analisis-datos/edwards-2018-prediccion-conjunta-displasia-cadera-labrador.md) — Edwards et al. 2018
+- [assessPool: un pipeline flexible para análisis de genómica de poblaciones con datos de secuenciación agrupada (pool-seq)](07-bioinformatica-analisis-datos/freel-2026-assesspool-pipeline-poolseq-genomica-poblacional.md) — Freel et al. 2026
 - [Imputación de datos de genotipado canino con 365 genomas completos](07-bioinformatica-analisis-datos/hayward-2019-imputacion-genotipos-perro.md) — Hayward et al. 2019
 - [Animal QTLdb — base de conocimiento de QTL y asociaciones genómicas en ganado](07-bioinformatica-analisis-datos/hu-2019-animal-qtldb-ganado.md) — Hu et al. 2019
 - [Catálogo completo de variantes biomédicas basado en genomas de 582 perros y 8 lobos](07-bioinformatica-analisis-datos/jagannathan-2019-catalogo-variantes-perro.md) — Jagannathan et al. 2019
@@ -175,11 +186,12 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Selección genómica: predicción del valor genético total con mapas densos de marcadores](07-bioinformatica-analisis-datos/meuwissen-2001-seleccion-genomica-valor-genetico.md) — Meuwissen et al. 2001
 - [Cladograma genómico de 161 razas caninas](07-bioinformatica-analisis-datos/parker-2017-cladogama-161-razas-perro.md) — Parker et al. 2017
 - [Diversidad genética del caballo moderno a partir de datos SNP de genoma completo](07-bioinformatica-analisis-datos/petersen-2013-diversidad-genetica-caballo.md) — Petersen et al. 2013
+- [Varianza de dominancia genómica y comparación de modelos genómicos y de pedigrí en vacuno lechero de Nueva Zelanda](07-bioinformatica-analisis-datos/schmidlin-wilson-2026-varianza-dominancia-genomica-vacuno-lechero.md) — Schmidlin Wilson et al. 2026
 - [OMIA — base de datos de herencia mendeliana en animales vertebrados](07-bioinformatica-analisis-datos/tammen-2024-omia-base-datos-vertebrados.md) — Tammen et al. 2024
 - [Reloj epigenético: traducción de la edad entre perro y humano por metilación del ADN](07-bioinformatica-analisis-datos/wang-2020-reloj-epigenetico-edad-perro.md) — Wang et al. 2020
 - [Animal-ImputeDB — paneles de referencia de imputación para 13 especies animales](07-bioinformatica-analisis-datos/yang-2020-animal-imputedb-imputacion-multiespecie.md) — Yang et al. 2020
 
-**8. Blockchain y credenciales genéticas (16)**
+**8. Blockchain y credenciales genéticas (17)**
 - [Blockchain para genómica y salud: revisión, estado actual, clasificación y cuestiones abiertas](08-blockchain-credenciales-geneticas/adanur-dedeturk-2021-blockchain-genomica-salud-revision.md) — Adanur Dedeturk et al. 2021
 - [¿Puede blockchain revolucionar la producción de carne? Transparencia, confianza y cumplimiento](08-blockchain-credenciales-geneticas/ahmadi-kaliji-2025-blockchain-carne-trazabilidad.md) — Ahmadi Kaliji et al. 2025
 - [ConsentChain: arquitectura blockchain de consentimiento dinámico para compartir datos genómicos clínicos](08-blockchain-credenciales-geneticas/albalwy-2021-consentchain-consentimiento-genomico.md) — Albalwy et al. 2021
@@ -189,6 +201,7 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Blockchain en la seguridad de datos bioinformáticos: evidencia sistemática, brechas y caminos a seguir](08-blockchain-credenciales-geneticas/boadu-2026-blockchain-bioinformatica-revision.md) — Boadu et al. 2026
 - [El modelo Genesy para un ecosistema justo de datos genómicos basado en blockchain](08-blockchain-credenciales-geneticas/carlini-2020-genesy-ecosistema-datos-genomicos.md) — Carlini et al. 2020
 - [Avances recientes en trazabilidad de la carne, verificación de autenticidad y sistemas de certificación voluntaria](08-blockchain-credenciales-geneticas/conter-2025-trazabilidad-carne-adn-blockchain.md) — Conter 2025
+- [Blockchain y aprendizaje federado para la integridad, la privacidad y el cumplimiento ético de los datos de salud: revisión sistemática](08-blockchain-credenciales-geneticas/corte-real-2026-blockchain-aprendizaje-federado-datos-salud-revision.md) — Corte-Real et al. 2026
 - [FLEX: confianza descentralizada e intercambio seguro de datos ganaderos](08-blockchain-credenciales-geneticas/ghafoor-2025-flex-datos-ganado-blockchain.md) — Ghafoor et al. 2025
 - [Compartición autenticada con blockchain de datos genómicos y clínicos de pacientes con cáncer: estudio de cohorte prospectivo](08-blockchain-credenciales-geneticas/glicksberg-2020-cancer-gene-trust-blockchain.md) — Glicksberg et al. 2020
 - [Plataforma blockchain para gestionar y proteger datos genómicos personales: el caso LifeCODE.ai en China](08-blockchain-credenciales-geneticas/jin-2019-lifecode-datos-genomicos-blockchain.md) — Jin et al. 2019

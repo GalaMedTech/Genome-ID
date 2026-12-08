@@ -1,0 +1,14 @@
+# Diversidad de secuencia en el gen de la miostatina de poblaciones de caballos kazajos
+
+| Elemento | Información |
+| --- | --- |
+| Publicación | Kozhakhmet A, Kapassuly T, Dossybayev K, Akhmetov U, Torekhanov M, Kozhanov Z, Kryukov K, Arita M, Ciani E, Torekhanov A, Bekmanov B. "Sequence diversity in the myostatin gene of Kazakh horse populations". *BMC Genomics*, 2026 (publicado en línea el 6 de diciembre de 2026). [https://doi.org/10.1186/s12864-026-13648-0](https://doi.org/10.1186/s12864-026-13648-0) |
+| Especie | Caballo kazajo (*Equus ferus caballus*): razas Mugalzhar, Adai y Kostanay, y tipo Zhaby |
+| Tema | Variantes asociadas con características físicas |
+| Metodología | Secuenciación de alto rendimiento del gen *MSTN* (miostatina) en 60 caballos kazajos de seis zonas de muestreo; alineamiento con el genoma de referencia EquCab3; análisis de desequilibrio de ligamiento y de haplotipos |
+| Hallazgo | Se identificaron 26 polimorfismos en el gen *MSTN* (24 SNP y 2 indels), la mayoría en regiones intrónicas. La sustitución c.1444G>A (g.66608679), un polimorfismo descrito previamente y asociado con el rendimiento atlético, mostró la mayor frecuencia del alelo menor (MAF = 0,175) y la mayor heterocigosidad observada (Ho = 0,350) entre todos los loci identificados. El desequilibrio de ligamiento fue predominantemente débil, lo que refleja la ausencia de una presión de selección intensiva reciente, salvo en segmentos concretos con r² > 0,8 |
+| Evidencia | Moderada. Secuenciación directa del gen *MSTN* en 60 caballos de tres razas locales y un tipo; la asociación de c.1444G>A con el rendimiento atlético procede de estudios previos, no se midió el rendimiento en este estudio. Los resultados se limitan a la diversidad de secuencia y a la estructura de haplotipos |
+| Criterios de calidad | No aplica directamente (no es un modelo de IA/predicción). Principios que sí cumple: secuenciación directa con genoma de referencia estándar (EquCab3); reporte transparente de frecuencias alélicas y de desequilibrio de ligamiento; inferencia genealógica a partir de haplotipos. Limitación: sin medición de rendimiento atlético ni asociación genotipo–fenotipo en esta muestra |
+| Evidencia clínica | Sin evidencia clínica a gran escala publicada |
+| Aplicación | El locus *MSTN* es informativo para reconstruir las relaciones genealógicas entre haplotipos y tiene potencial como marcador en estrategias de genotipado para selección en caballos kazajos; caracteriza la diversidad de un gen asociado al rendimiento atlético en razas locales poco estudiadas |
+| Limitaciones | No se midió el rendimiento atlético en estos 60 caballos, por lo que la asociación con el rendimiento se apoya en literatura previa. Muestra limitada a poblaciones kazajas; los resultados no se generalizan a otras razas. La mayoría de los polimorfismos son intrónicos y su efecto funcional no se evaluó |
