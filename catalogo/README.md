@@ -9,10 +9,10 @@ Catálogo público de variantes genéticas en salud animal: los registros que al
 
 ## Alcance actual
 
-- **231 registros**: 114 felinos y 117 caninos.
+- **442 registros**: 211 bovinos, 114 felinos y 117 caninos.
 - Cada registro está verificado contra OMIA y su estudio original revisado por pares. No se inventan genes, variantes, razas, prevalencias ni DOI.
 - Las variantes inciertas o en disputa (VUS) están marcadas como tal en su resumen clínico, para interpretarse con cautela.
-- El catálogo crece por especie completa, una especie a la vez, hasta cubrir todas las variantes verificables de esa especie. Felinos completos (2026-12-08). Bovinos en curso.
+- El catálogo crece por especie completa, una especie a la vez, hasta cubrir todas las variantes verificables de esa especie. Felinos completos (2026-12-08). Bovinos completos (2026-12-08). Caballos en curso.
 
 ## Fuentes
 
