@@ -1,0 +1,13 @@
+gene_symbol,drug_name,risk_level,action_note
+ABCB1,Ivermectina,contraindicated,"Evitar dosis altas (tratamiento de sarna demodécica/sarcóptica): causan neurotoxicidad en homocigotos mutantes y pueden afectar a heterocigotos. La dosis preventiva de dirofilariosis según etiqueta es segura."
+ABCB1,Loperamida,contraindicated,"Evitar en perros con la mutación MDR1: a dosis antidiarreicas causa neurotoxicidad."
+ABCB1,Acepromacina,caution,"Reducir la dosis en perros MDR1 mutante/mutante y mutante/normal; valorar alternativa sedante."
+ABCB1,Butorfanol,caution,"Reducir la dosis en perros con la mutación MDR1."
+ABCB1,Vincristina,caution,"Reducir la dosis de quimioterapia para evitar toxicidad grave."
+ABCB1,Vinblastina,caution,"Reducir la dosis de quimioterapia para evitar toxicidad grave."
+ABCB1,Doxorrubicina,caution,"Reducir la dosis de quimioterapia para evitar toxicidad grave."
+ABCB1,Paclitaxel,caution,"Reducir la dosis de quimioterapia para evitar toxicidad grave."
+ABCB1,Apomorfina,caution,"Puede causar depresión del sistema nervioso central a dosis estándar; valorar dosis menor o alternativa para inducir el vómito."
+ABCB1,Selamectina,monitor,"Segura a la dosis preventiva de etiqueta; vigilar a dosis altas (10–20× la dosis preventiva)."
+ABCB1,Milbemicina,monitor,"Segura a la dosis preventiva de etiqueta; vigilar a dosis altas."
+ABCB1,Moxidectina,monitor,"Segura a la dosis preventiva de etiqueta; vigilar a dosis altas."
