@@ -13,10 +13,10 @@ Cada registro tiene un identificador único **GMT** (GalaMedTech), que lo identi
 
 ## Alcance actual
 
-- **442 registros**: 211 bovinos, 114 felinos y 117 caninos (GMT-00001 a GMT-00442).
+- **496 registros**: 211 bovinos, 114 felinos, 117 caninos y 54 equinos (GMT-00001 a GMT-00496).
 - Cada registro está verificado contra OMIA y su estudio original revisado por pares. No se inventan genes, variantes, razas, prevalencias ni DOI.
 - Las variantes inciertas o en disputa (VUS) están marcadas como tal en su resumen clínico, para interpretarse con cautela.
-- El catálogo crece por especie completa, una especie a la vez, hasta cubrir todas las variantes verificables de esa especie. Felinos completos (2026-12-08). Bovinos completos (2026-12-08). Caballos en curso (recibirán GMT-00443 en adelante).
+- El catálogo crece por especie completa, una especie a la vez, hasta cubrir todas las variantes verificables de esa especie. Felinos completos (2026-12-08). Bovinos completos (2026-12-08). Equinos completos (2026-12-08). Ovinos en curso (recibirán GMT-00497 en adelante).
 
 ## Fuentes
 
