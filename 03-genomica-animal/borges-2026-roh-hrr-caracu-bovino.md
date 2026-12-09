@@ -1,0 +1,14 @@
+# Corridas de homocigosidad y regiones ricas en heterocigosidad en un hato de bovino Caracu
+
+| Elemento | Información |
+| --- | --- |
+| Publicación | Borges GHC, Carrara ER, Santana ML, Ligori VA, Sussai GZ, da Silva Soares TL, Dos Santos Gonçalves Cyrillo JN, de Paula Soares Valente J, Vicentini RR, El Faro L. "Evaluation of runs of homozygosity and heterozygosity-rich regions in a locally adapted Caracu cattle herd". *Mammalian Genome*, publicado en línea 8 de diciembre de 2026. [https://doi.org/10.1007/s00335-026-10303-7](https://doi.org/10.1007/s00335-026-10303-7) |
+| Especie | Bovino (*Bos taurus taurus*), raza Caracu |
+| Tema | Genómica animal |
+| Metodología | Genotipado SNP de alta densidad: 956 animales genotipados con 95.256 marcadores SNP, de los cuales se retuvieron 935 animales y 84.200 SNP tras control de calidad; análisis de corridas de homocigosidad (ROH), regiones ricas en heterocigosidad (HRR) y coeficiente de consanguinidad genómico (FROH) sobre 2.487,65 Mb en 29 autosomas |
+| Hallazgo | El hato Caracu, predominantemente cerrado y seleccionado por peso corporal, presenta un nivel sustancial de homocigosidad genómica: se identificaron 54.252 ROH, con predominio de segmentos de 2 a 4 Mb (FROH medio de 2,4 % en esa clase) y un FROH medio global de 9,04 %; una isla de ROH en el cromosoma 20 (2,73 Mb) contiene 16 genes previamente asociados con adaptación, inmunidad, respuesta al estrés térmico y pigmentación; se identificaron 9.011 regiones ricas en heterocigosidad, con una cobertura genómica (DHRR) de 0,27 % |
+| Evidencia | Sólida: estudio revisado por pares en *Mammalian Genome* con 956 animales genotipados y 84.200 SNP retenidos tras control de calidad, cubriendo 2.487,65 Mb en 29 autosomas |
+| Criterios de calidad | No aplica directamente (no es un modelo de IA/predicción; es un estudio de arquitectura genómica poblacional). Principios que sí cumple: muestra grande con control de calidad explícito (animales y SNP retenidos reportados); métodos estándar de ROH y HRR; reporte transparente de los estadísticos por clase de segmento y por cromosoma. Validación externa en otro hato o población no reportada |
+| Evidencia clínica | Sin evidencia clínica a gran escala publicada |
+| Aplicación | Gestión genómica de razas locales adaptadas: monitoreo de la consanguinidad y de la diversidad en hatos cerrados; conservación de recursos genéticos adaptados a ambientes tropicales; identificación de regiones genómicas candidatas para adaptación e inmunidad |
+| Limitaciones | Estudio de un solo hato, predominantemente cerrado y seleccionado por peso corporal, por lo que los resultados no se generalizan a otras poblaciones Caracu; no se probó asociación entre las regiones identificadas (incluida la isla de ROH del cromosoma 20) y fenotipos medidos; los 16 genes de la isla se asocian previamente con adaptación e inmunidad en la literatura, no se validaron de nuevo en este hato |

@@ -1,0 +1,14 @@
+# La selección natural y artificial generan vías distintas de diversificación craneal en murciélagos y perros domésticos
+
+| Elemento | Información |
+| --- | --- |
+| Publicación | Calahorra-Oliart A, Kane A, Hutagalung A, Yohe LR. "Natural and artificial selection generate distinct cranial diversification pathways in bats and domestic dogs". *Evolution*, publicado en línea 3 de diciembre de 2026. [https://doi.org/10.1093/evolut/qpag151](https://doi.org/10.1093/evolut/qpag151) |
+| Especie | Perro doméstico (*Canis familiaris*) y otras especies de cánidos (33 cánidos en total, razas de perro y especies silvestres); murciélagos filostómidos neotropicales (62 especies) |
+| Tema | Variantes asociadas con características físicas |
+| Metodología | Morfometría geométrica tridimensional del cráneo en 33 cánidos y 62 especies de filostómidos; análisis de disparidad y modularidad craneal y comparación de las direcciones dominantes de variación de la forma |
+| Hallazgo | La selección artificial en el perro generó la mayor diversidad de forma craneal dentro de una sola especie, pero confinada en gran medida a un solo eje dominante (alargamiento y acortamiento del hocico), mientras que los murciélagos, con una integración craneal más fuerte, se dispersaron por varios ejes y ocuparon regiones del morfoespacio inaccesibles para los perros: ambos clados se solapan en gran medida en el morfoespacio y varían a lo largo de un eje primario de alargamiento/acortamiento del hocico, pero el cráneo canino, ligeramente más modular, mostró mayor disparidad por unidad de tiempo evolutivo concentrada en ese único eje |
+| Evidencia | Moderada: estudio revisado por pares en *Evolution* con morfometría 3D de 95 taxones de dos clados con ancestro común (Laurasiatheria); es un estudio comparativo descriptivo, sin datos genómicos propios |
+| Criterios de calidad | No aplica directamente (no es un modelo de IA/predicción; es un estudio de morfometría comparada). Principios que sí cumple: método explícito y reproducible (morfometría geométrica 3D); comparación cuantitativa de disparidad y modularidad entre clados; reporte transparente de los límites del análisis. Validación externa con datos genómicos no reportada |
+| Evidencia clínica | Sin evidencia clínica a gran escala publicada |
+| Aplicación | Marco para entender los límites que la selección artificial impone a la forma del cráneo en el perro y para interpretar la variación morfológica entre razas; referencia comparativa para estudios de morfología craneal canina |
+| Limitaciones | Estudio morfométrico sin datos genómicos: no se identificaron variantes genéticas concretas asociadas con la forma craneal; las conclusiones sobre los límites de la selección son inferencias comparativas, no pruebas causales; el estudio no evalúa salud ni enfermedad asociadas con la morfología craneal |

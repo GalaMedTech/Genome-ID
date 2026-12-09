@@ -1,0 +1,14 @@
+# Ensamblaje genómico de telómero a telómero del cerdo miniatura Wuzhishan
+
+| Elemento | Información |
+| --- | --- |
+| Publicación | Ren Y, Wang F, Li X, Liu G, Sun R, Zheng X, Zhang Y, Lin R, Lu X, Chen L, Xin W, Chao Z. "A telomere-to-telomere genome assembly of the Wuzhishan pig". *G3: Genes, Genomes, Genetics*, publicado en línea 2 de diciembre de 2026. [https://doi.org/10.1093/g3journal/jkag295](https://doi.org/10.1093/g3journal/jkag295) |
+| Especie | Cerdo (*Sus scrofa*), minicerdo Wuzhishan (WZS), originario de la provincia de Hainan, China |
+| Tema | Genómica animal |
+| Metodología | Ensamblaje genómico de telómero a telómero (T2T) sin huecos con lecturas PacBio HiFi, lecturas ultralargas Oxford Nanopore y datos Hi-C; evaluación de calidad con puntuación QV y completitud BUSCO; anotación génica y análisis comparativo con otros genomas porcinos T2T publicados |
+| Hallazgo | Primer genoma de referencia T2T del cerdo Wuzhishan: ensamblaje de aproximadamente 2,68 Gb organizado en 20 cromosomas, con N50 de andamio de aproximadamente 142,87 Mb, puntuación de calidad QV de 70,2 y completitud BUSCO de 99,3 %; se predijeron 23.100 genes codificantes de proteínas y se ensamblaron telómeros completos en los 20 cromosomas; el cromosoma Y es el más largo entre los genomas porcinos T2T publicados; los genes de diferenciación sexual (incluido SRY) y de inmunidad innata (PRKX y DDX3X) están conservados en la mayoría de los cromosomas Y porcinos, mientras que SLC25A4 (metabolismo energético) y CSF2RA (receptor de macrófagos) se identificaron solo en el ensamblaje WZS-T2T entre los genomas analizados |
+| Evidencia | Sólida: estudio revisado por pares en *G3* con ensamblaje T2T sin huecos y métricas de calidad altas y reportadas (QV 70,2; BUSCO 99,3 %; telómeros completos en 20 cromosomas) |
+| Criterios de calidad | No aplica directamente (no es un modelo de IA/predicción; es un recurso de genoma de referencia). Principios que sí cumple: método explícito y reproducible (combinación de tres tecnologías de secuenciación); evaluación cuantitativa de completitud y exactitud con métricas estándar; comparación con otros ensamblajes T2T porcinos. Validación en una cohorte poblacional no aplica a un ensamblaje de referencia de un individuo |
+| Evidencia clínica | Sin evidencia clínica a gran escala publicada |
+| Aplicación | Genoma de referencia de alta calidad para la mejora del minicerdo Wuzhishan y para su uso como modelo biomédico; base para estudios del cromosoma Y porcino y de la variación génica entre razas |
+| Limitaciones | Ensamblaje de un solo individuo: las diferencias de contenido génico en el cromosoma Y (SLC25A4 y CSF2RA exclusivos del WZS-T2T) pueden reflejar variación individual o diferencias en la completitud de los ensamblajes, no necesariamente rasgos de la raza; no hay validación poblacional de las variantes identificadas |

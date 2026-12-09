@@ -1,0 +1,14 @@
+# Estimación precisa de la consanguinidad canina con secuenciación de genoma completo de ultrabaja cobertura
+
+| Elemento | Información |
+| --- | --- |
+| Publicación | Kim R, Smith D, Rubbi L, Kislik G, Pellegrini M. "Accurate estimation of canine inbreeding using ultra low-coverage whole genome sequencing". *PLOS ONE*, 2026. [https://doi.org/10.1371/journal.pone.0347449](https://doi.org/10.1371/journal.pone.0347449) |
+| Especie | Perro (*Canis lupus familiaris*) |
+| Tema | Bioinformática y análisis de datos |
+| Metodología | Secuenciación de genoma completo de ultrabaja cobertura (ulcWGS) como alternativa económica a la secuenciación de cobertura alta o media y a los arrays de SNP; panel de referencia multirraza construido a partir de muestras de genoma completo de alta cobertura; estimación de la consanguinidad en muestras independientes de ulcWGS mediante corridas de homocigosidad (RoH) y coeficientes de consanguinidad (F); modelado de la relación entre estas medidas y la profundidad de secuenciación con regresión no lineal |
+| Hallazgo | La secuenciación de ultrabaja cobertura permite estimar la consanguinidad de forma fiable y económica: las medidas relativas de RoH y F se correlacionaron significativamente, y los perros de raza pura mostraron más corridas de homocigosidad y coeficientes de consanguinidad más altos que los perros mestizos, como se esperaba; el modelado frente a la profundidad de secuenciación genera estimaciones de consanguinidad relativas a la profundidad |
+| Evidencia | Moderada: estudio revisado por pares en *PLOS ONE* con validación del método frente a un panel de referencia multirraza de alta cobertura; el tamaño de muestra de las muestras de ultrabaja cobertura no se reporta en el resumen disponible |
+| Criterios de calidad | No aplica directamente (no es un modelo de IA/predicción; es un método de estimación genómica). Principios que sí cumple: validación contra datos de alta cobertura como referencia; método explícito y reproducible (RoH y F modelados frente a la profundidad); reporte transparente de la correlación entre medidas. Validación externa en una cohorte independiente no reportada |
+| Evidencia clínica | Sin evidencia clínica a gran escala publicada |
+| Aplicación | Monitoreo genético económico de la consanguinidad en perros de raza y mestizos, programas de cría y gestión de poblaciones silvestres; amplía el acceso a la estimación de consanguinidad donde la secuenciación de alta cobertura o los arrays de SNP resultan costosos |
+| Limitaciones | El tamaño de muestra de las muestras de ultrabaja cobertura no se reporta en el resumen disponible; las estimaciones son relativas a la profundidad de secuenciación, no absolutas; el panel de referencia es específico del perro y el método requeriría un panel propio para otras especies; no hay validación en una cohorte independiente |

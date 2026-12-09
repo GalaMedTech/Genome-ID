@@ -1,0 +1,14 @@
+# Genomas de referencia de cuatro peces cipriniformes de las turberas ácidas del sudeste asiático
+
+| Elemento | Información |
+| --- | --- |
+| Publicación | Sudasinghe H, Liu Z, Triginer-Llabrés L, Hui Tan H, Britz R, Salzburger W, Peichel CL, Rüber L. "Reference genomes of four miniature and non-miniature cypriniform fishes inhabiting acidic peat-swamp forest blackwaters of Southeast Asia". *G3: Genes, Genomes, Genetics*, publicado en línea 6 de diciembre de 2026. [https://doi.org/10.1093/g3journal/jkag327](https://doi.org/10.1093/g3journal/jkag327) |
+| Especie | Peces cipriniformes: *Paedocypris* sp., *Sundadanio atomus*, *Boraras brigittae* y *Rasbora kalochroma* |
+| Tema | Genómica animal |
+| Metodología | Ensamblaje y anotación de genomas de referencia de alta calidad para cuatro especies endémicas de turberas ácidas; evaluación de contigüidad (nivel de pseudocromosoma), completitud por k-mers y BUSCO; análisis de elementos transponibles y de longitud de intrones |
+| Hallazgo | Cuatro genomas de referencia anotados para linajes que se adaptaron de forma independiente a las aguas negras ácidas, hipóxicas y pobres en nutrientes de las turberas del sudeste asiático: tamaños de genoma de 401 a 1.290 Mb y heterocigosidad de 0,34 a 1,7 %; todos los ensamblajes alcanzaron contigüidad de nivel pseudocromosómico, completitud por k-mers superior al 99 % y completitud BUSCO de 94,5 a 98,9 %; los análisis revelaron diferencias entre linajes en el paisaje de elementos transponibles y una notable reducción de la longitud de los intrones en las miniaturas progenéticas (*Paedocypris*, que incluye el pez más pequeño conocido, y *Sundadanio atomus*), frente a la enana proporcionada *B. brigittae* y la no miniatura *R. kalochroma* |
+| Evidencia | Sólida para un recurso genómico: estudio revisado por pares en *G3* con cuatro ensamblajes anotados y métricas de calidad altas y reportadas (completitud por k-mers > 99 %; BUSCO 94,5–98,9 %) |
+| Criterios de calidad | No aplica directamente (no es un modelo de IA/predicción; es un recurso de genomas de referencia). Principios que sí cumple: método explícito y reproducible; evaluación cuantitativa de completitud con métricas estándar; comparación entre cuatro linajes con fenotipos contrastantes (miniatura progenética, enana proporcionada y no miniatura). Validación funcional de los genes candidatos no reportada |
+| Evidencia clínica | Sin evidencia clínica a gran escala publicada |
+| Aplicación | Marco comparativo para investigar la adaptación genómica a ambientes extremos y la base genómica de la miniaturización corporal; recurso para genómica de la conservación de peces endémicos de turberas, un hábitat amenazado |
+| Limitaciones | Cuatro especies solamente; las inferencias sobre adaptación y miniaturización se basan en genómica comparada, sin validación funcional de los genes o regiones candidatos; no se evaluaron variantes asociadas con rasgos medidos en poblaciones |
