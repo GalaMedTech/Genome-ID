@@ -24,7 +24,7 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Bioinformática y análisis de datos](07-bioinformatica-analisis-datos/)
 - [Blockchain y credenciales genéticas](08-blockchain-credenciales-geneticas/)
 
-### Índice de estudios (177)
+### Índice de estudios (180)
 
 **1. Identificación genética individual (22)**
 - [Validación de dos ensayos multiplex STR caninos según las recomendaciones ISFG](01-identificacion-genetica-individual/berger-2014-dos-multiplex-str-perro.md) — Berger et al. 2014
@@ -67,7 +67,7 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Caracterización genética de cuatro razas de perro con microarray CanineHD](02-marcadores-snp-str/yang-2019-caninehd-snp-perro.md) — Yang et al. 2019
 - [Diseño de un panel SNP para identificación de paternidad en la oveja Eşme](02-marcadores-snp-str/yilmaz-2025-panel-snp-ovino.md) — Yilmaz et al. 2025
 
-**3. Genómica animal (27)**
+**3. Genómica animal (28)**
 - [Pangenoma inmune del camello: grafo pangenómico y determinantes candidatos de resistencia a la viruela del camello](03-genomica-animal/abdel-aziem-2026-pangenoma-inmune-camello.md) — Abdel-Aziem 2026
 - [Genoma caprino de referencia ARS1](03-genomica-animal/bickhart-2017-genoma-caprino-ars1.md) — Bickhart et al. 2017
 - [Corridas de homocigosidad y regiones ricas en heterocigosidad en un hato de bovino Caracu](03-genomica-animal/borges-2026-roh-hrr-caracu-bovino.md) — Borges et al. 2026
@@ -96,6 +96,7 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Genoma porcino de referencia Sscrofa11.1](03-genomica-animal/warr-2020-genoma-cerdo-sscrofa11.md) — Warr et al. 2020
 - [Pangenoma bovino global: secuencias faltantes y nuevas variantes estructurales](03-genomica-animal/zhou-2022-pangenoma-bovino.md) — Zhou et al. 2022
 
+- [Los linajes que dieron origen a las razas europeas de perro divergieron en la Alta Edad Media](03-genomica-animal/botigue-2026-linajes-razas-europeas-perro.md) — Botigué et al. 2026
 **4. Enfermedades hereditarias (33)**
 - [Mielopatía degenerativa canina — mutación SOD1](04-enfermedades-hereditarias/awano-2009-sod1-mielopatia-degenerativa.md) — Awano et al. 2009
 - [Base genética de la rotura del ligamento cruzado craneal en perros (COL5A1/COL1A1)](04-enfermedades-hereditarias/baird-2014-col5a1-col1a1-ligamento-cruzado-perro.md) — Baird et al. 2014
@@ -155,7 +156,7 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Diversidad de la forma del cráneo canino — variante en BMP3](05-variantes-rasgos-fisicos/schoenebeck-2012-bmp3-craneo.md) — Schoenebeck et al. 2012
 - [Un solo alelo IGF1 es un determinante mayor del tamaño pequeño en perros](05-variantes-rasgos-fisicos/sutter-2007-igf1-tamano-perro.md) — Sutter et al. 2007
 
-**6. Pruebas genéticas veterinarias (17)**
+**6. Pruebas genéticas veterinarias (18)**
 - [Consejo genético en medicina veterinaria: hacia una definición basada en la evidencia para la práctica de pequeños animales](06-pruebas-geneticas-veterinarias/adant-2025-consejo-genetico-veterinario.md) — Adant et al. 2025
 - [Pruebas genéticas directas al consumidor en perros: interpretación y comprensión por parte del público](06-pruebas-geneticas-veterinarias/adant-2026-comprension-publico-pruebas-dtc.md) — Adant et al. 2026
 - [Encuesta sobre pruebas genéticas directas al consumidor en pequeños animales en laboratorios europeos](06-pruebas-geneticas-veterinarias/adant-2026-encuesta-laboratorios-europeos-dtc.md) — Adant et al. 2026
@@ -174,7 +175,8 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Ausencia de miopatía miofibrilar en Quarter Horses con diagnóstico histopatológico de miopatía por almacenamiento de polisacáridos tipo 2 y falta de asociación con las pruebas genéticas comerciales](06-pruebas-geneticas-veterinarias/valberg-2023-pssm2-mfm-quarter-horse.md) — Valberg et al. 2023
 - [Comparación de la identificación de raza por agencias de adopción y la identificación de raza por ADN en perros](06-pruebas-geneticas-veterinarias/voith-2009-identificacion-visual-vs-adn-perro.md) — Voith et al. 2009
 
-**7. Bioinformática y análisis de datos (24)**
+- [Evaluación por pedigrí de parámetros demográficos, diversidad genética y salud en el perro Kooiker holandés (1942–2023)](06-pruebas-geneticas-veterinarias/limpens-2026-pedigri-diversidad-salud-kooiker.md) — Limpens et al. 2026
+**7. Bioinformática y análisis de datos (25)**
 - [La metagenómica funcional mejora la predicción genómica de rasgos de crecimiento en trucha arcoíris](07-bioinformatica-analisis-datos/ahmed-2026-metagenomica-funcional-prediccion-crecimiento-trucha-arcoiris.md) — Ahmed et al. 2026
 - [DoGSD — base de datos de SNP del genoma de perro y lobo](07-bioinformatica-analisis-datos/bai-2015-dogsd-snp-perro-lobo.md) — Bai et al. 2015
 - [Predicción genómica de la rotura del ligamento cruzado anterior en labrador retriever](07-bioinformatica-analisis-datos/baker-2020-prediccion-rotura-lca-labrador.md) — Baker et al. 2020
@@ -200,6 +202,7 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Animal-ImputeDB — paneles de referencia de imputación para 13 especies animales](07-bioinformatica-analisis-datos/yang-2020-animal-imputedb-imputacion-multiespecie.md) — Yang et al. 2020
 - [Análisis comparativo de QTL de rasgos lecheros en rumiantes con priorización por red](07-bioinformatica-analisis-datos/yilmaz-2026-qtl-rasgos-lecheros-rumiantes.md) — Yılmaz 2026
 
+- [GENPAT: anatomía de una plataforma cooperativa de vigilancia genómica Una Salud](07-bioinformatica-analisis-datos/de-ruvo-2026-genpat-vigilancia-genomica.md) — De Ruvo et al. 2026
 **8. Blockchain y credenciales genéticas (17)**
 - [Blockchain para genómica y salud: revisión, estado actual, clasificación y cuestiones abiertas](08-blockchain-credenciales-geneticas/adanur-dedeturk-2021-blockchain-genomica-salud-revision.md) — Adanur Dedeturk et al. 2021
 - [¿Puede blockchain revolucionar la producción de carne? Transparencia, confianza y cumplimiento](08-blockchain-credenciales-geneticas/ahmadi-kaliji-2025-blockchain-carne-trazabilidad.md) — Ahmadi Kaliji et al. 2025
