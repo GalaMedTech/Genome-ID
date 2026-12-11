@@ -26,7 +26,7 @@ Cada registro tiene un identificador único **GMT** (GalaMedTech), que lo identi
 
 ## Relación con la biblioteca de evidencia
 
-Este catálogo es distinto de la biblioteca de evidencia de este mismo repositorio (las fichas de estudios en las 8 carpetas temáticas). La biblioteca recoge estudios; el catálogo recoge variantes genéticas curadas y verificadas. Ambos se actualizan: la biblioteca a diario con lo recién publicado, el catálogo por especie completa.
+Este catálogo es distinto de la biblioteca de evidencia de este mismo repositorio (las fichas de estudios en las 13 carpetas temáticas). La biblioteca recoge estudios; el catálogo recoge variantes genéticas curadas y verificadas. Ambos se actualizan: la biblioteca a diario con lo recién publicado, el catálogo por especie completa.
 
 ## Licencia
 
