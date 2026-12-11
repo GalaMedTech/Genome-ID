@@ -29,7 +29,7 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Oncología genómica](12-oncologia-genomica/)
 - [IA aplicada a la genómica veterinaria](13-ia-genomica-veterinaria/)
 
-### Índice de estudios (239)
+### Índice de estudios (244)
 
 **1. Identificación genética individual (22)**
 - [Validación de dos ensayos multiplex STR caninos según las recomendaciones ISFG](01-identificacion-genetica-individual/berger-2014-dos-multiplex-str-perro.md) — Berger et al. 2014
@@ -72,7 +72,7 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Caracterización genética de cuatro razas de perro con microarray CanineHD](02-marcadores-snp-str/yang-2019-caninehd-snp-perro.md) — Yang et al. 2019
 - [Diseño de un panel SNP para identificación de paternidad en la oveja Eşme](02-marcadores-snp-str/yilmaz-2025-panel-snp-ovino.md) — Yilmaz et al. 2025
 
-**3. Genómica animal (28)**
+**3. Genómica animal (29)**
 - [Pangenoma inmune del camello: grafo pangenómico y determinantes candidatos de resistencia a la viruela del camello](03-genomica-animal/abdel-aziem-2026-pangenoma-inmune-camello.md) — Abdel-Aziem 2026
 - [Genoma caprino de referencia ARS1](03-genomica-animal/bickhart-2017-genoma-caprino-ars1.md) — Bickhart et al. 2017
 - [Corridas de homocigosidad y regiones ricas en heterocigosidad en un hato de bovino Caracu](03-genomica-animal/borges-2026-roh-hrr-caracu-bovino.md) — Borges et al. 2026
@@ -102,6 +102,7 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Pangenoma bovino global: secuencias faltantes y nuevas variantes estructurales](03-genomica-animal/zhou-2022-pangenoma-bovino.md) — Zhou et al. 2022
 
 - [Los linajes que dieron origen a las razas europeas de perro divergieron en la Alta Edad Media](03-genomica-animal/botigue-2026-linajes-razas-europeas-perro.md) — Botigué et al. 2026
+- [Diversidad genómica autosómica, mitocondrial y del cromosoma Y en el poni Eriskay, raza equina en peligro](03-genomica-animal/dell-2026-diversidad-genomica-eriskay-pony.md) — Dell et al. 2026
 **4. Enfermedades hereditarias (33)**
 - [Mielopatía degenerativa canina — mutación SOD1](04-enfermedades-hereditarias/awano-2009-sod1-mielopatia-degenerativa.md) — Awano et al. 2009
 - [Base genética de la rotura del ligamento cruzado craneal en perros (COL5A1/COL1A1)](04-enfermedades-hereditarias/baird-2014-col5a1-col1a1-ligamento-cruzado-perro.md) — Baird et al. 2014
@@ -181,7 +182,7 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Comparación de la identificación de raza por agencias de adopción y la identificación de raza por ADN en perros](06-pruebas-geneticas-veterinarias/voith-2009-identificacion-visual-vs-adn-perro.md) — Voith et al. 2009
 
 - [Evaluación por pedigrí de parámetros demográficos, diversidad genética y salud en el perro Kooiker holandés (1942–2023)](06-pruebas-geneticas-veterinarias/limpens-2026-pedigri-diversidad-salud-kooiker.md) — Limpens et al. 2026
-**7. Bioinformática y análisis de datos (25)**
+**7. Bioinformática y análisis de datos (26)**
 - [La metagenómica funcional mejora la predicción genómica de rasgos de crecimiento en trucha arcoíris](07-bioinformatica-analisis-datos/ahmed-2026-metagenomica-funcional-prediccion-crecimiento-trucha-arcoiris.md) — Ahmed et al. 2026
 - [DoGSD — base de datos de SNP del genoma de perro y lobo](07-bioinformatica-analisis-datos/bai-2015-dogsd-snp-perro-lobo.md) — Bai et al. 2015
 - [Predicción genómica de la rotura del ligamento cruzado anterior en labrador retriever](07-bioinformatica-analisis-datos/baker-2020-prediccion-rotura-lca-labrador.md) — Baker et al. 2020
@@ -208,6 +209,7 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Análisis comparativo de QTL de rasgos lecheros en rumiantes con priorización por red](07-bioinformatica-analisis-datos/yilmaz-2026-qtl-rasgos-lecheros-rumiantes.md) — Yılmaz 2026
 
 - [GENPAT: anatomía de una plataforma cooperativa de vigilancia genómica Una Salud](07-bioinformatica-analisis-datos/de-ruvo-2026-genpat-vigilancia-genomica.md) — De Ruvo et al. 2026
+- [Evaluación de estimadores del coeficiente de consanguinidad en once razas bovinas de carne australianas puras y mezcladas](07-bioinformatica-analisis-datos/manzari-2026-estimadores-consanguinidad-bovino-australiano.md) — Manzari et al. 2026
 **8. Blockchain y credenciales genéticas (17)**
 - [Blockchain para genómica y salud: revisión, estado actual, clasificación y cuestiones abiertas](08-blockchain-credenciales-geneticas/adanur-dedeturk-2021-blockchain-genomica-salud-revision.md) — Adanur Dedeturk et al. 2021
 - [¿Puede blockchain revolucionar la producción de carne? Transparencia, confianza y cumplimiento](08-blockchain-credenciales-geneticas/ahmadi-kaliji-2025-blockchain-carne-trazabilidad.md) — Ahmadi Kaliji et al. 2025
@@ -241,7 +243,7 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Distribución por razas e historia de mdr1-1Δ, la mutación farmacogenética del linaje Collie](09-farmacogenomica-veterinaria/neff-2004-abcb1-distribucion-razas-historia.md) — Neff et al. 2004
 - [Actividad de la tiopurina metiltransferasa (TPMT) eritrocitaria y mielotoxicidad en perros que reciben azatioprina](09-farmacogenomica-veterinaria/rodriguez-2004-tpmt-azatioprina-perro.md) — Rodriguez et al. 2004
 
-**10. Genotipificación de patógenos y resistencia antimicrobiana (12)**
+**10. Genotipificación de patógenos y resistencia antimicrobiana (14)**
 - [Genotipificación de cepas de campo del virus de la peste porcina africana por caracterización parcial del gen p72](10-patogenos-resistencia-antimicrobiana/bastos-2003-genotipado-p72-vppa.md) — Bastos et al. 2003
 - [La secuenciación de genoma completo revela los patrones locales de transmisión de *Mycobacterium bovis* entre bovinos y tejones](10-patogenos-resistencia-antimicrobiana/biek-2012-m-bovis-bovino-tejon.md) — Biek et al. 2012
 - [Salto del virus de influenza aviar altamente patógena H5N1 al ganado lechero](10-patogenos-resistencia-antimicrobiana/caserta-2024-h5n1-bovino-lechero.md) — Caserta et al. 2024
@@ -254,6 +256,8 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Emergencia del mecanismo de resistencia a colistina mediado por plásmidos MCR-1 en animales y humanos en China](10-patogenos-resistencia-antimicrobiana/liu-2016-mcr1-colistina.md) — Liu et al. 2016
 - [*Staphylococcus aureus* CC398: adaptación al hospedador y emergencia de la resistencia a meticilina en el ganado](10-patogenos-resistencia-antimicrobiana/price-2012-sarm-cc398-ganado.md) — Price et al. 2012
 - [Portación de *Escherichia coli* productora de BLEE y AmpC en humanos y mascotas de los mismos hogares](10-patogenos-resistencia-antimicrobiana/toombs-ruane-2020-blee-hogares-mascotas.md) — Toombs-Ruane et al. 2020
+- [Variantes nuevas de genes de resistencia a antibióticos identificadas por metagenómica funcional en animales de cafés de mascotas](10-patogenos-resistencia-antimicrobiana/li-2026-variantes-genes-resistencia-cafes-mascotas.md) — Li et al. 2026
+- [Dinámica temporal de la resistencia a tetraciclina y de la formación de biopelículas en *Escherichia coli* tras el tratamiento con oxitetraciclina en pollos de engorde](10-patogenos-resistencia-antimicrobiana/vargas-2026-dinamica-resistencia-tetraciclina-ecoli-pollos.md) — Vargas et al. 2026
 
 **11. Selección genómica en animales de producción (11)**
 - [Implementación práctica y rentable de la selección genómica en la cría comercial de cerdos mediante imputación](11-seleccion-genomica-produccion/cleveland-hickey-2013-seleccion-genomica-porcino-imputacion.md) — Cleveland et al. 2013
@@ -283,7 +287,7 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Sarcoma histiocítico canino — mutaciones somáticas activadoras en PTPN11 y KRAS](12-oncologia-genomica/takada-2019-ptpn11-kras-sarcoma-histiocitico.md) — Takada et al. 2019
 - [Glioma canino — GWAS multirraza y resecuenciación dirigida identifican un locus con CAMKK2, P2RX7 y DENR](12-oncologia-genomica/truve-2016-glioma-camkk2-p2rx7-denr.md) — Truvé et al. 2016
 
-**13. IA aplicada a la genómica veterinaria (12)**
+**13. IA aplicada a la genómica veterinaria (13)**
 - [Fido-SNP: clasificador de aprendizaje automático del impacto funcional de variantes en el genoma del perro](13-ia-genomica-veterinaria/capriotti-2019-fido-snp-variantes-perro.md) — Capriotti et al. 2019
 - [TRIPOD+AI: guía de reporte para modelos de predicción que usan regresión o aprendizaje automático (estándar metodológico)](13-ia-genomica-veterinaria/collins-2024-tripod-ai.md) — Collins et al. 2024
 - [Modelos de aprendizaje automático para predecir la resistencia antimicrobiana de *Actinobacillus pleuropneumoniae* desde genomas completos](13-ia-genomica-veterinaria/liu-2020-ml-resistencia-antimicrobiana-actinobacillus.md) — Liu et al. 2020
@@ -296,6 +300,7 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [STARD-AI: guía de reporte para estudios de exactitud diagnóstica que usan inteligencia artificial (estándar metodológico)](13-ia-genomica-veterinaria/sounderajah-2025-stard-ai.md) — Sounderajah et al. 2025
 - [GBLUP frente a cuatro modelos de aprendizaje automático para valores genómicos de cría en perros guía](13-ia-genomica-veterinaria/thorsrud-2025-gblup-vs-ml-perros-guia.md) — Thorsrud et al. 2025
 - [Evaluación comparativa de modelos bayesianos, ponderados por SNP y de aprendizaje automático para predicción genómica en Holstein](13-ia-genomica-veterinaria/zheng-2025-evaluacion-modelos-prediccion-genomica-holstein.md) — Zheng et al. 2025
+- [Predicción del potencial zoonótico de *Streptococcus suis* con pan-GWAS y aprendizaje automático](13-ia-genomica-veterinaria/feng-2026-pangwas-ml-riesgo-zoonotico-streptococcus-suis.md) — Feng et al. 2026
 ### Cómo se organiza
 
 El repositorio tiene una carpeta por tema. Dentro de cada carpeta, un archivo por estudio.

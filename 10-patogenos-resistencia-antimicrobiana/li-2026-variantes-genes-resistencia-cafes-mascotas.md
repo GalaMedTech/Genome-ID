@@ -1,0 +1,18 @@
+# Variantes nuevas de genes de resistencia a antibióticos identificadas por metagenómica funcional en animales de cafés de mascotas
+
+| Elemento | Información |
+| --- | --- |
+| Publicación | Li M, Wu Z, Wei J, Ke H, Zhong P, Ling J, Ruan Y, Ye X, Ren H, Sun J, Liu Y, Liao X, Lian X. "Identification of novel antibiotic resistance gene variants in pet café animals". *Ecotoxicology and Environmental Safety*, 2026. [https://doi.org/10.1016/j.ecoenv.2026.121173](https://doi.org/10.1016/j.ecoenv.2026.121173) |
+| PMID | 43166197 |
+| Especie | Multiespecie: perros, gatos, conejos y cobayas (animales de cafés de mascotas) y su ambiente |
+| Tema | Genotipificación de patógenos y resistencia antimicrobiana |
+| Metodología | Metagenómica funcional: 56 muestras fecales de animales y de polvo ambiental de tres cafés de mascotas; bibliotecas metagenómicas funcionales construidas con 20 muestras fecales y cribadas frente a 13 antibióticos; análisis de similitud con modelos ocultos de Markov (HMM), expresión heteróloga, comparación de secuencias y filogenia para validar las variantes candidatas; análisis del contexto genético (elementos móviles y regiones de multirresistencia) |
+| Hallazgo | Se identificaron 167 genes de resistencia (ARG) no redundantes, dominados por resistencia a aminoglucósidos (53,9 %) y betalactámicos (34,1 %), asignados a 72 géneros de 12 filos bacterianos. El cribado por HMM detectó 74 variantes candidatas de baja similitud, y la expresión heteróloga confirmó siete variantes funcionales nuevas: blaPFA, blaPFC, blaPFD, aac(6')-IIe, aph(2″)-Ii, aph(3')-Xa y rmtJ. Estas variantes elevaron las CMI de betalactámicos 16–128 veces y las de aminoglucósidos 32–512 veces, varias con perfiles de sustrato distintos de sus homólogos conocidos, y su contexto genético se asoció a regiones de multirresistencia y elementos genéticos móviles, con potencial de movilización horizontal |
+| Evidencia | Sólida en su diseño: la metagenómica funcional demuestra la función (no solo la presencia de secuencia) y las siete variantes nuevas se confirmaron por expresión heteróloga con medición de CMI; DOI verificado en Crossref y en doi.org (título, revista y autores coinciden) |
+| Tamaño de muestra y población | 56 muestras (fecales de perros, gatos, conejos y cobayas, y polvo ambiental) de tres cafés de mascotas; bibliotecas funcionales a partir de 20 muestras fecales |
+| ¿Replicado? | No. Estudio único en tres locales; la validación funcional interna (expresión heteróloga) confirma la actividad de las variantes, pero no existe replicación en otros entornos ni países |
+| Criterios de calidad | No aplica directamente (no es un modelo de IA/predicción; es un estudio de metagenómica funcional). Principios que sí cumple: confirmación experimental de la función de los genes detectados, cuantificación fenotípica (CMI) y análisis del contexto genético de movilización. Riesgo de sesgo evaluado con marco formal: no reportado |
+| Evidencia clínica | Sin evidencia clínica a gran escala publicada |
+| Aplicación | Los animales de entornos de contacto estrecho humano–animal (cafés de mascotas) son reservorios poco reconocidos de genes de resistencia diversos y movilizables: el estudio respalda incluir estos entornos en la vigilancia Una Salud de la resistencia antimicrobiana, más allá de granjas y clínicas |
+| Limitaciones | Solo tres cafés y un muestreo puntual: no permite estimar prevalencias generales ni transmisión efectiva a humanos; la metagenómica funcional depende de la expresión en el hospedador de laboratorio, por lo que puede perder genes que no se expresan en ese sistema; no se aislaron las bacterias portadoras concretas de cada variante |
+| Registros GMT relacionados | Por determinar |

@@ -1,0 +1,18 @@
+# Evaluación de estimadores del coeficiente de consanguinidad en once razas bovinas de carne australianas puras y mezcladas
+
+| Elemento | Información |
+| --- | --- |
+| Publicación | Manzari Z, Connors NK, Johnston DJ, Ferdosi MH. "Assessing different inbreeding coefficient estimators across eleven purebred and admixed Australian beef cattle breeds". *BMC Genomics*, 2026. [https://doi.org/10.1186/s12864-026-13613-x](https://doi.org/10.1186/s12864-026-13613-x) |
+| PMID | Sin PMID (artículo publicado el 4 de diciembre de 2026; aún no indexado en PubMed al momento del registro) |
+| Especie | Bovino de carne (*Bos taurus* / *Bos indicus* y sus cruces) — once razas australianas: Alexandria, Angus, Brahman, Brangus, Charolais, Droughtmaster, Hereford, Kynuna, Limousin, Santa Gertrudis y Speckle Park |
+| Tema | Bioinformática y análisis de datos |
+| Metodología | Comparación de nueve metodologías de estimación de la consanguinidad: coeficiente de pedigrí (F_PED), coeficientes por exceso de homocigosidad (F_HOM de PLINK y de GCTA), coeficientes derivados de la matriz de relaciones genómicas (F_GRM: VanRaden 1 y 2, Yang y con frecuencia alélica fijada en 0,5) y coeficiente basado en corridas de homocigosidad (F_ROH); validación frente a la consanguinidad verdadera (F_TRUE) en una población simulada |
+| Hallazgo | Los estimadores no son intercambiables: difieren entre razas puras y mezcladas. Frente a F_ROH, el método de Yang (F_GRM_YAN) correlacionó alto en poblaciones reales (0,79 ± 0,069) y simuladas (0,88 ± 0,007), y el exceso de homocigosidad de PLINK también (0,86 ± 0,118 en reales; 0,94 ± 0,021 en simuladas). En la simulación, F_TRUE correlacionó más con F_ROH (0,91), seguido de F_HOM_PLINK y F_GRM_Fixed (0,86) y F_GRM_YAN (0,85), lo que sitúa a F_ROH como el estimador más cercano a la consanguinidad verdadera |
+| Evidencia | Sólida como comparación metodológica: once razas reales puras y mezcladas más una población simulada con consanguinidad verdadera conocida como referencia; DOI verificado en Crossref y en doi.org (título, revista, autores y fecha coinciden) |
+| Tamaño de muestra y población | Once razas bovinas de carne australianas (puras y mezcladas) más una población simulada (Base_simulation); el resumen de la publicación no da una cifra única total de animales verificable, por lo que no se anota un total |
+| ¿Replicado? | Parcial. La validación combina datos reales de once razas con simulación de referencia; no es una replicación por un grupo independiente |
+| Criterios de calidad | No aplica directamente (no es un modelo de IA/predicción clínica; es una comparación de estimadores bioinformáticos). Principios que sí cumple: validación externa del estimador frente a un valor verdadero conocido en simulación, comparación entre múltiples poblaciones reales y reporte transparente de correlaciones con su dispersión. Riesgo de sesgo evaluado con marco formal: no reportado |
+| Evidencia clínica | Sin evidencia clínica a gran escala publicada |
+| Aplicación | Elección informada del estimador de consanguinidad en programas bovinos que usan datos SNP: para monitorizar la consanguinidad real (incluida la antigua) F_ROH es la referencia práctica, y mezclar estimadores entre razas o estudios distorsiona las comparaciones de diversidad |
+| Limitaciones | La referencia «verdadera» procede de simulación, cuyos supuestos (demografía, selección) simplifican la realidad; los resultados dependen de la densidad del arreglo SNP y del filtrado aplicado; no evalúa el efecto de cada estimador sobre decisiones concretas de apareamiento |
+| Registros GMT relacionados | Por determinar |
