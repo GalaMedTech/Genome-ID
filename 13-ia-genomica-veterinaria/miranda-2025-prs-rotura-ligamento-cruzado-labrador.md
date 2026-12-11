@@ -1,0 +1,18 @@
+# Puntuación de riesgo poligénico con modelos bayesianos y de aprendizaje automático para la rotura del ligamento cruzado en labrador retriever
+
+| Elemento | Información |
+| --- | --- |
+| Publicación | Miranda B, Momen M, Sample SJ, Muir P. "Accuracy of genome-enabled polygenic risk score prediction of cruciate ligament rupture risk in the Labrador Retriever". *Frontiers in Veterinary Science*, 2025;12:1625953. [https://doi.org/10.3389/fvets.2025.1625953](https://doi.org/10.3389/fvets.2025.1625953) |
+| PMID | 40933529 |
+| Especie | Perro (*Canis lupus familiaris*, labrador retriever) |
+| Tema | IA aplicada a la genómica veterinaria |
+| Metodología | Predicción del riesgo de rotura del ligamento cruzado (LC) mediante puntuaciones de riesgo poligénico (PRS) a partir de SNP de todo el genoma, en una población de referencia de 1.006 labradores retriever (440 casos y 556 controles; 719 reclutados en UW-Madison y 287 aportados por la Universidad de Cornell). Se evaluaron modelos bayesianos y de aprendizaje automático, con y sin covariables clínicas (sexo, estado de castración, edad, peso, altura a la cruz y los 10 primeros componentes principales de la matriz de parentesco genómico), usando SNP de todo el genoma o solo SNP génicos, con validación cruzada de 10 pliegues y una población de validación independiente (n = 52; parentesco genómico medio con la población de entrenamiento cercano a cero) |
+| Tamaño de muestra y población | 1.006 labradores retriever en la población de referencia/entrenamiento (440 casos, 556 controles) y 52 labradores en la población de validación independiente |
+| Hallazgo | Los modelos con covariables clínicas alcanzaron precisiones de hasta el 88,5%, frente al 77% sin covariables; restringir el modelo a SNP génicos redujo la precisión en algunos modelos, lo que sugiere que también contribuyen SNP de regiones no codificantes. Los autores concluyen que la precisión es suficiente para la aplicación clínica como cribado temprano; esa conclusión es de los autores y no procede de un ensayo de implementación en clínica |
+| Evidencia | Sólida para los estándares de la especie: población de referencia grande (1.006 perros de dos centros), validación cruzada repetida y validación en una población independiente, aunque esta última es pequeña (n = 52); una sola raza |
+| ¿Replicado? | Parcial: hay validación externa en una población independiente dentro del propio estudio, pero el modelo procede del mismo grupo de investigación que desarrolló los modelos previos de PRS para esta enfermedad y no existe replicación por un grupo ajeno ni en otras razas |
+| Criterios de calidad | Sí aplica directamente el marco TRIPOD+AI, PROBAST+AI y STARD-AI. Validación externa: sí, en una población independiente de 52 perros con parentesco genómico casi nulo respecto al entrenamiento. Riesgo de sesgo: no se reporta una evaluación formal tipo PROBAST; gran parte de la precisión procede de covariables clínicas (peso, castración, edad) y no solo del genoma. Transparencia: artículo de acceso abierto con métodos y ajuste de modelos descritos |
+| Evidencia clínica | Sin evidencia clínica a gran escala publicada |
+| Aplicación | Cribado temprano del riesgo de rotura de LC en labrador retriever para manejo preventivo (control de peso, decisiones de castración) y para selección reproductiva orientada a reducir la incidencia en razas de alto riesgo |
+| Limitaciones | Población de validación externa pequeña (52 perros); una sola raza; la precisión depende en gran medida de covariables no genéticas; la utilidad clínica afirmada por los autores aún no se ha demostrado en un estudio de implementación |
+| Registros GMT relacionados | Por determinar |

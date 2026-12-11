@@ -1,0 +1,18 @@
+# Portación de *Escherichia coli* productora de BLEE y AmpC en humanos y mascotas de los mismos hogares
+
+| Elemento | Información |
+| --- | --- |
+| Publicación | Toombs-Ruane LJ, Benschop J, French NP, Biggs PJ, Midwinter AC, Marshall JC, Chan M, Drinković D, Fayaz A, Baker MG, Douwes J, Roberts MG, Burgess SA. "Carriage of extended-spectrum-beta-lactamase- and AmpC beta-lactamase-producing *Escherichia coli* strains from humans and pets in the same households". *Applied and Environmental Microbiology*, 2020;86(24):e01613-20. [https://doi.org/10.1128/AEM.01613-20](https://doi.org/10.1128/AEM.01613-20) |
+| PMID | 33036993 |
+| Especie | *Escherichia coli* productora de betalactamasas de espectro extendido (BLEE) y AmpC — perros, otras mascotas y personas convivientes (Nueva Zelanda) |
+| Tema | Genotipificación de patógenos y resistencia antimicrobiana |
+| Metodología | Estudio de hogares de casos índice humanos con infección urinaria causada por *E. coli* productor de BLEE/AmpC: muestreo fecal de convivientes y mascotas, y secuenciación de genoma completo de los aislados para determinar si las cepas eran clonalmente idénticas a la del caso índice |
+| Hallazgo | Once de los 27 hogares tuvieron convivientes o mascotas portadores de *E. coli* productor de BLEE/AmpC (8 de 18 personas y 5 de 36 animales en esos hogares). El análisis de genoma completo de 125 aislados mostró que en siete hogares la misma cepa circulaba entre el caso índice y otra persona (cinco hogares) o un perro (dos hogares): la transmisión dentro del hogar, incluida la que involucra a las mascotas, puede contribuir a la diseminación comunitaria de estas bacterias resistentes |
+| Evidencia | Diseño dirigido a hogares de casos confirmados, con confirmación genómica de la identidad de cepa —no solo del fenotipo de resistencia— y denominadores explícitos de personas y animales muestreados; muestra pequeña pero completa para su objetivo |
+| Tamaño de muestra y población | 27 hogares neozelandeses de pacientes con infección urinaria por *E. coli* BLEE/AmpC; muestras fecales de 18 personas convivientes y 36 mascotas; 125 aislados de *E. coli* analizados por genoma completo |
+| ¿Replicado? | Sí. Estudios europeos posteriores encontraron lo mismo por genómica: Schmitt et al. (*Antibiotics*, 2021) documentaron cadenas de transmisión de enterobacterias productoras de BLEE entre una clínica veterinaria de animales de compañía y los hogares de los pacientes, con propietarios colonizados por las mismas cepas según WGS, y un estudio longitudinal en Portugal y Reino Unido (2023) confirmó con WGS el intercambio de cepas BLEE/AmpC entre animales de compañía y sus convivientes |
+| Criterios de calidad | No aplica directamente (no es un modelo de IA/predicción; es un estudio observacional con genómica). Principios que sí cumple: confirmación por genoma completo, muestreo de todos los compartimentos del hogar (caso, personas, mascotas) y reporte transparente también de los hogares sin portadores |
+| Evidencia clínica | Sin evidencia clínica a gran escala publicada |
+| Aplicación | Evidencia para incluir a las mascotas en la investigación de hogares con infecciones por bacterias multirresistentes y en las medidas de higiene en la clínica veterinaria y en casa: el enfoque Una Salud aplicado a los animales de compañía |
+| Limitaciones | Solo 27 hogares de un país, reclutados a partir de casos humanos de infección urinaria; el diseño no permite establecer la dirección de la transmisión (humano→mascota o mascota→humano); no mide la frecuencia del fenómeno en la población general |
+| Registros GMT relacionados | Por determinar |

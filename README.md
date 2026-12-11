@@ -23,8 +23,13 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Pruebas genéticas veterinarias](06-pruebas-geneticas-veterinarias/)
 - [Bioinformática y análisis de datos](07-bioinformatica-analisis-datos/)
 - [Blockchain y credenciales genéticas](08-blockchain-credenciales-geneticas/)
+- [Farmacogenómica veterinaria](09-farmacogenomica-veterinaria/)
+- [Genotipificación de patógenos y resistencia antimicrobiana](10-patogenos-resistencia-antimicrobiana/)
+- [Selección genómica en animales de producción](11-seleccion-genomica-produccion/)
+- [Oncología genómica](12-oncologia-genomica/)
+- [IA aplicada a la genómica veterinaria](13-ia-genomica-veterinaria/)
 
-### Índice de estudios (180)
+### Índice de estudios (239)
 
 **1. Identificación genética individual (22)**
 - [Validación de dos ensayos multiplex STR caninos según las recomendaciones ISFG](01-identificacion-genetica-individual/berger-2014-dos-multiplex-str-perro.md) — Berger et al. 2014
@@ -222,6 +227,75 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Consentimiento dinámico y revocable con blockchain para el uso secundario de datos de salud: revisión sistemática](08-blockchain-credenciales-geneticas/phuyal-2026-consentimiento-dinamico-blockchain-revision.md) — Phuyal et al. 2026
 - [Blockchain en la cadena agroalimentaria: revisión sistemática de oportunidades y retos](08-blockchain-credenciales-geneticas/vern-2025-blockchain-agroalimentario-revision.md) — Vern et al. 2025
 
+**9. Farmacogenómica veterinaria (12)**
+- [Metabolismo y disposición de fármacos en el gato: evidencia farmacocinética de diferencias entre especies y mecanismos moleculares (revisión)](09-farmacogenomica-veterinaria/court-2013-metabolismo-farmacos-felino-revision.md) — Court et al. 2013
+- [Identificación de una mutación en el receptor de rianodina porcino asociada a la hipertermia maligna](09-farmacogenomica-veterinaria/fujii-1991-ryr1-hipertermia-maligna-porcino.md) — Fujii et al. 1991
+- [La farmacogenómica de la glucoproteína P y su papel en medicina veterinaria (revisión)](09-farmacogenomica-veterinaria/martinez-2008-farmacogenomica-glucoproteina-p-revision.md) — Martinez et al. 2008
+- [Farmacogenómica del metabolismo lento de fármacos en galgos: variación genética de CYP2B11](09-farmacogenomica-veterinaria/martinez-2020-cyp2b11-galgo-metabolismo-lento.md) — Martinez et al. 2020
+- [Sensibilidad a la ivermectina en Collies asociada a una deleción en el gen mdr1 (ABCB1)](09-farmacogenomica-veterinaria/mealey-2001-abcb1-ivermectina-collie.md) — Mealey et al. 2001
+- [Toxicidad aumentada de quimioterápicos sustratos de la glucoproteína P en una perra con la deleción MDR1](09-farmacogenomica-veterinaria/mealey-2003-abcb1-toxicidad-quimioterapia-perro.md) — Mealey et al. 2003
+- [El polimorfismo ABCB1-1Δ predice la toxicidad hematológica en perros tratados con vincristina](09-farmacogenomica-veterinaria/mealey-2008-abcb1-vincristina-toxicidad-hematologica.md) — Mealey et al. 2008
+- [Papel de la deleción ABCB1 1930_1931delTC en un conglomerado de toxicosis neurológica por lactonas macrocíclicas en gatos](09-farmacogenomica-veterinaria/mealey-2021-abcb1-felino-lactonas-macrociclicas.md) — Mealey et al. 2021
+- [Identificación de una mutación sin sentido en el ABCB1 felino](09-farmacogenomica-veterinaria/mealey-burke-2015-abcb1-felino-mutacion-sin-sentido.md) — Mealey et al. 2015
+- [Distribución por razas del polimorfismo ABCB1-1Δ en 5,368 perros sometidos a genotipado](09-farmacogenomica-veterinaria/mealey-meurs-2008-abcb1-genotipado-5368-perros.md) — Mealey et al. 2008
+- [Distribución por razas e historia de mdr1-1Δ, la mutación farmacogenética del linaje Collie](09-farmacogenomica-veterinaria/neff-2004-abcb1-distribucion-razas-historia.md) — Neff et al. 2004
+- [Actividad de la tiopurina metiltransferasa (TPMT) eritrocitaria y mielotoxicidad en perros que reciben azatioprina](09-farmacogenomica-veterinaria/rodriguez-2004-tpmt-azatioprina-perro.md) — Rodriguez et al. 2004
+
+**10. Genotipificación de patógenos y resistencia antimicrobiana (12)**
+- [Genotipificación de cepas de campo del virus de la peste porcina africana por caracterización parcial del gen p72](10-patogenos-resistencia-antimicrobiana/bastos-2003-genotipado-p72-vppa.md) — Bastos et al. 2003
+- [La secuenciación de genoma completo revela los patrones locales de transmisión de *Mycobacterium bovis* entre bovinos y tejones](10-patogenos-resistencia-antimicrobiana/biek-2012-m-bovis-bovino-tejon.md) — Biek et al. 2012
+- [Salto del virus de influenza aviar altamente patógena H5N1 al ganado lechero](10-patogenos-resistencia-antimicrobiana/caserta-2024-h5n1-bovino-lechero.md) — Caserta et al. 2024
+- [Vías de transmisión del virus de la fiebre aftosa en el Reino Unido en 2007: genómica completa en tiempo real](10-patogenos-resistencia-antimicrobiana/cottam-2008-fiebre-aftosa-reino-unido.md) — Cottam et al. 2007
+- [Combinar la secuenciación de genoma completo con la investigación tradicional para resolver brotes de *Salmonella* asociados a pollo](10-patogenos-resistencia-antimicrobiana/crowe-2017-salmonella-heidelberg-pollo.md) — Crowe et al. 2017
+- [Sistema MLST para *Campylobacter jejuni*: tipificación multihospedador de un patógeno zoonótico alimentario](10-patogenos-resistencia-antimicrobiana/dingle-2001-mlst-campylobacter-jejuni.md) — Dingle et al. 2001
+- [Investigación de brotes de *Salmonella* Typhimurium y sus variantes monofásicas mediante secuenciación de genoma completo, Dinamarca](10-patogenos-resistencia-antimicrobiana/gymoese-2017-salmonella-typhimurium-dinamarca.md) — Gymoese et al. 2017
+- [Espoligotipado: detección y diferenciación simultáneas de cepas del complejo *Mycobacterium tuberculosis*](10-patogenos-resistencia-antimicrobiana/kamerbeek-1997-espoligotipado-complejo-tuberculosis.md) — Kamerbeek et al. 1997
+- [Esquema MLST para *Streptococcus suis*: identificación de clones virulentos del patógeno porcino](10-patogenos-resistencia-antimicrobiana/king-2002-mlst-streptococcus-suis.md) — King et al. 2002
+- [Emergencia del mecanismo de resistencia a colistina mediado por plásmidos MCR-1 en animales y humanos en China](10-patogenos-resistencia-antimicrobiana/liu-2016-mcr1-colistina.md) — Liu et al. 2016
+- [*Staphylococcus aureus* CC398: adaptación al hospedador y emergencia de la resistencia a meticilina en el ganado](10-patogenos-resistencia-antimicrobiana/price-2012-sarm-cc398-ganado.md) — Price et al. 2012
+- [Portación de *Escherichia coli* productora de BLEE y AmpC en humanos y mascotas de los mismos hogares](10-patogenos-resistencia-antimicrobiana/toombs-ruane-2020-blee-hogares-mascotas.md) — Toombs-Ruane et al. 2020
+
+**11. Selección genómica en animales de producción (11)**
+- [Implementación práctica y rentable de la selección genómica en la cría comercial de cerdos mediante imputación](11-seleccion-genomica-produccion/cleveland-hickey-2013-seleccion-genomica-porcino-imputacion.md) — Cleveland et al. 2013
+- [Selección genómica en la raza ovina lechera francesa Lacaune](11-seleccion-genomica-produccion/duchemin-2012-seleccion-genomica-lacaune.md) — Duchemin et al. 2012
+- [Cambios en los diferenciales de selección y los intervalos generacionales en el Holstein de EE. UU. como resultado de la selección genómica](11-seleccion-genomica-produccion/garcia-ruiz-2016-impacto-seleccion-genomica-holstein.md) — García-Ruiz et al. 2016
+- [Aprovechar la información genómica para la mejora del ganado](11-seleccion-genomica-produccion/georges-2019-informacion-genomica-mejora-ganadera.md) — Georges et al. 2019
+- [Mapeo de genes de rasgos complejos en animales domésticos y su uso en programas de mejora](11-seleccion-genomica-produccion/goddard-hayes-2009-genes-rasgos-complejos.md) — Goddard et al. 2009
+- [Selección genómica en bovino lechero: avances y desafíos (revisión invitada)](11-seleccion-genomica-produccion/hayes-2009-seleccion-genomica-lechero-revision.md) — Hayes et al. 2009
+- [Meuwissen, Hayes & Goddard 2001 — el artículo fundacional de este tema; su ficha completa está en el Tema 7 y no se duplica](07-bioinformatica-analisis-datos/meuwissen-2001-seleccion-genomica-valor-genetico.md) — Meuwissen et al. 2001 (referencia cruzada)
+- [Precisiones de los valores genómicos de cría en bovino de carne Angus americano](11-seleccion-genomica-produccion/saatchi-2011-prediccion-genomica-angus.md) — Saatchi et al. 2011
+- [Métodos eficientes para calcular predicciones genómicas](11-seleccion-genomica-produccion/vanraden-2008-metodos-prediccion-genomica.md) — VanRaden et al. 2008
+- [Confiabilidad de las predicciones genómicas en toros Holstein norteamericanos](11-seleccion-genomica-produccion/vanraden-2009-confiabilidad-holstein.md) — VanRaden et al. 2009
+- [Selección genómica en bovino lechero: la experiencia del USDA](11-seleccion-genomica-produccion/wiggans-2017-seleccion-genomica-usda.md) — Wiggans et al. 2017
+- [Implementación de la selección genómica en la industria avícola](11-seleccion-genomica-produccion/wolc-2016-seleccion-genomica-avicultura.md) — Wolc et al. 2016
+
+**12. Oncología genómica (12)**
+- [Linfoma canino — el exoma tumoral refleja el fondo genético de cada raza (TRAF3, FBXW7, POT1, PTEN)](12-oncologia-genomica/elvers-2015-exoma-linfomas-tres-razas.md) — Elvers et al. 2015
+- [Carcinoma ocular de células escamosas en caballo belga — la variante de riesgo DDB2 T338M](12-oncologia-genomica/knickelbein-2019-ddb2-scc-ocular-caballo-belga.md) — Knickelbein et al. 2020
+- [Hemangiosarcoma canino y angiosarcoma humano — un paisaje mutacional compartido (TP53, PIK3CA)](12-oncologia-genomica/megquier-2019-hemangiosarcoma-paisaje-mutacional.md) — Megquier et al. 2019
+- [Tumores mamarios caninos — GWAS identifica factores germinales de riesgo (CDK5RAP2)](12-oncologia-genomica/melin-2016-gwas-tumores-mamarios-cdk5rap2.md) — Melin et al. 2016
+- [Carcinoma urotelial y prostático canino — diagnóstico molecular de BRAF V595E en orina por ddPCR](12-oncologia-genomica/mochizuki-2015-braf-v595e-carcinoma-urotelial.md) — Mochizuki et al. 2015
+- [Tumor venéreo transmisible canino — el genoma del linaje celular somático más antiguo conocido](12-oncologia-genomica/murchison-2014-genoma-tvtc-linaje-ancestral.md) — Murchison et al. 2014
+- [Tumores mamarios en la perra — asociación con BRCA1 y BRCA2 en Springer Spaniel inglés](12-oncologia-genomica/rivera-2009-brca1-brca2-tumores-mamarios.md) — Rivera et al. 2009
+- [Carcinoma oral de células escamosas felino — primer paisaje genómico por exoma completo (TP53)](12-oncologia-genomica/rodney-2023-carcinoma-oral-escamoso-felino.md) — Rodney et al. 2023
+- [Osteosarcoma canino — SETD2 mutado de forma recurrente en exomas tumorales de tres razas](12-oncologia-genomica/sakthikumar-2018-setd2-osteosarcoma-exoma.md) — Sakthikumar et al. 2018
+- [Sarcoma histiocítico en Boyero de Berna — haplotipo de riesgo en el locus MTAP-CDKN2A](12-oncologia-genomica/shearin-2012-mtap-cdkn2a-sarcoma-histiocitico-bernes.md) — Shearin et al. 2012
+- [Sarcoma histiocítico canino — mutaciones somáticas activadoras en PTPN11 y KRAS](12-oncologia-genomica/takada-2019-ptpn11-kras-sarcoma-histiocitico.md) — Takada et al. 2019
+- [Glioma canino — GWAS multirraza y resecuenciación dirigida identifican un locus con CAMKK2, P2RX7 y DENR](12-oncologia-genomica/truve-2016-glioma-camkk2-p2rx7-denr.md) — Truvé et al. 2016
+
+**13. IA aplicada a la genómica veterinaria (12)**
+- [Fido-SNP: clasificador de aprendizaje automático del impacto funcional de variantes en el genoma del perro](13-ia-genomica-veterinaria/capriotti-2019-fido-snp-variantes-perro.md) — Capriotti et al. 2019
+- [TRIPOD+AI: guía de reporte para modelos de predicción que usan regresión o aprendizaje automático (estándar metodológico)](13-ia-genomica-veterinaria/collins-2024-tripod-ai.md) — Collins et al. 2024
+- [Modelos de aprendizaje automático para predecir la resistencia antimicrobiana de *Actinobacillus pleuropneumoniae* desde genomas completos](13-ia-genomica-veterinaria/liu-2020-ml-resistencia-antimicrobiana-actinobacillus.md) — Liu et al. 2020
+- [Aprendizaje automático para identificar los motores principales de la resistencia antimicrobiana en *Salmonella* de pollos de engorde](13-ia-genomica-veterinaria/maguire-2019-ml-resistencia-salmonella-pollos.md) — Maguire et al. 2019
+- [Puntuación de riesgo poligénico con modelos bayesianos y de aprendizaje automático para la rotura del ligamento cruzado en labrador retriever](13-ia-genomica-veterinaria/miranda-2025-prs-rotura-ligamento-cruzado-labrador.md) — Miranda et al. 2025
+- [Arquitectura genética y puntuaciones de riesgo poligénico de la rotura del ligamento cruzado anterior en perros y humanos](13-ia-genomica-veterinaria/momen-2025-arquitectura-genetica-prs-lca-perros-humanos.md) — Momen et al. 2025
+- [PROBAST+AI: herramienta de calidad, riesgo de sesgo y aplicabilidad para modelos de predicción con IA (estándar metodológico)](13-ia-genomica-veterinaria/moons-2025-probast-ai.md) — Moons et al. 2025
+- [Ensamble de perceptrón multicapa y random forest con interpretabilidad SHAP para predecir el consumo residual de alimento en bovino](13-ia-genomica-veterinaria/ong-2026-ensemble-ml-rfi-bovino.md) — Ong et al. 2026
+- [Aprendizaje automático y aprendizaje profundo para la predicción genómica de rasgos de conducta en vacas Holstein](13-ia-genomica-veterinaria/pedrosa-2024-ml-prediccion-genomica-conducta-holstein.md) — Pedrosa et al. 2024
+- [STARD-AI: guía de reporte para estudios de exactitud diagnóstica que usan inteligencia artificial (estándar metodológico)](13-ia-genomica-veterinaria/sounderajah-2025-stard-ai.md) — Sounderajah et al. 2025
+- [GBLUP frente a cuatro modelos de aprendizaje automático para valores genómicos de cría en perros guía](13-ia-genomica-veterinaria/thorsrud-2025-gblup-vs-ml-perros-guia.md) — Thorsrud et al. 2025
+- [Evaluación comparativa de modelos bayesianos, ponderados por SNP y de aprendizaje automático para predicción genómica en Holstein](13-ia-genomica-veterinaria/zheng-2025-evaluacion-modelos-prediccion-genomica-holstein.md) — Zheng et al. 2025
 ### Cómo se organiza
 
 El repositorio tiene una carpeta por tema. Dentro de cada carpeta, un archivo por estudio.
