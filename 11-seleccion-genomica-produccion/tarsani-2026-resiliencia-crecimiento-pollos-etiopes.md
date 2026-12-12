@@ -1,0 +1,18 @@
+# Análisis genómicos basados en secuenciación de la resiliencia del crecimiento al cambio meteorológico en pollos indígenas etíopes en libertad
+
+| Elemento | Información |
+| --- | --- |
+| Publicación | Tarsani E, Sánchez-Molano E, Davoudi P, Kebede FG, Girma M, Solomon B, Kassa B, Esatu W, Watson KA, Hanotte O, Banos G. "Sequencing-based genomic analyses of growth resilience to weather change in free-ranging indigenous Ethiopian chickens". *Gene*, 2026. [https://doi.org/10.1016/j.gene.2026.150529](https://doi.org/10.1016/j.gene.2026.150529) |
+| PMID | 43172370 |
+| Especie | Pollo (*Gallus gallus domesticus*), población indígena Tilili de Etiopía en sistema de semi-pastoreo en libertad |
+| Tema | Selección genómica en animales de producción |
+| Metodología | Registro semanal de peso y tasa de crecimiento estimada (9–19 semanas) cruzado con variables meteorológicas detalladas; modelos de regresión aleatoria de norma de reacción para generar 12 fenotipos de resiliencia del crecimiento por animal; secuenciación de baja cobertura (low-pass) con imputación en todas las aves disponibles; modelos GWAS de locus único y de ventanas genómicas en un solo paso para parámetros genéticos y regiones asociadas |
+| Hallazgo | Tras el control de calidad se retuvieron 2,6 millones de SNP en 2.305 pollos. Las heredabilidades de los fenotipos de resiliencia oscilaron entre 0,05 y 0,19 (P < 0,05). Se identificaron 2 SNP significativos a nivel genómico y 23 sugestivos en ocho autosomas, asociados a la resiliencia del crecimiento frente a cambios de temperatura máxima, mínima y media, precipitación media diaria y un índice temperatura-humedad. El enriquecimiento funcional reveló múltiples genes candidatos vinculados a adaptación, estrés ambiental y respuesta inmune. La arquitectura genética fue en gran medida poligénica, y los autores concluyen que la cría selectiva podría mejorar la resiliencia del crecimiento bajo clima variable |
+| Evidencia | Sólida dentro de su alcance: cohorte grande criada en condiciones reales de campo (2.406 aves registradas; 2.305 genotipadas tras control de calidad), fenotipos de resiliencia definidos formalmente y GWAS con dos enfoques; las heredabilidades son bajas, lo que limita la respuesta esperada a la selección; DOI verificado en Crossref (título, revista y autores coinciden) |
+| Tamaño de muestra y población | 2.406 pollos Tilili registrados semanalmente entre las 9 y las 19 semanas en condiciones de semi-pastoreo; 2.305 con genotipos tras control de calidad (2,6 millones de SNP por secuenciación de baja cobertura e imputación) |
+| ¿Replicado? | No. Primera caracterización de estos fenotipos de resiliencia en esta población; sin replicación en una población independiente |
+| Criterios de calidad | No aplica directamente (no es un modelo de IA/predicción comercial; es un estudio de genética cuantitativa y GWAS). Principios que sí cumple: fenotipado longitudinal intensivo en ambiente real, imputación con control de calidad reportado y doble enfoque de asociación. Riesgo de sesgo evaluado con marco formal: no reportado |
+| Evidencia clínica | Sin evidencia clínica a gran escala publicada |
+| Aplicación | Cría de pollos indígenas adaptados al clima: define fenotipos de resiliencia al clima medibles y con base genética (aunque de heredabilidad baja) que podrían incorporarse a programas de selección en sistemas de bajos insumos |
+| Limitaciones | Heredabilidades bajas (0,05–0,19): la ganancia por selección sería lenta; una sola población y un solo entorno etíope; solo 2 SNP alcanzaron significación genómica |
+| Registros GMT relacionados | Por determinar |

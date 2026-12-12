@@ -1,0 +1,18 @@
+# Diversidad genotípica de Leishmania infantum en mamíferos no humanos y no perros del Mediterráneo: análisis dirigido de SNP mitocondriales y nucleares
+
+| Elemento | Información |
+| --- | --- |
+| Publicación | Carrasco-Martin M, Cózar-Fernández A, Francino O, Roura X, Alcover MM, Martí-Carreras J, Ferrer L, Verde MT, Abad-Valero V, Villanueva-Saz S, Marteles-Aragüés D. "Genotypic Diversity of Leishmania infantum in Non-Human, Non-Dog Mammals of the Mediterranean Area: A Targeted Mitochondrial and Nuclear SNP Analysis". *Zoonoses and Public Health*, 2026. [https://doi.org/10.1111/zph.70112](https://doi.org/10.1111/zph.70112) |
+| PMID | 43177717 |
+| Especie | Hospedadores: gato, visón, mangabey, caballo, ualabí y hurón (mamíferos no humanos y no perros), con aislados de referencia de humano y perro; patógeno: *Leishmania infantum* |
+| Tema | Genotipificación de patógenos y resistencia antimicrobiana |
+| Metodología | Panel de 28 SNP de la región codificante del maxicírculo mitocondrial y de cuatro genes nucleares, diseñado y evaluado para genotipado y análisis filogenético; secuenciación de las muestras y construcción de árboles de máxima verosimilitud con secuencias concatenadas |
+| Hallazgo | Se analizaron 44 secuencias (41 aislados únicos): 8 muestras de 6 mamíferos no humanos y no perros infectados naturalmente en España, 3 aislados control de humanos y perros, 32 aislados humanos y caninos caracterizados previamente y la cepa de referencia JPCM5. Se identificaron 11 genotipos mitocondriales y 11 nucleares distintos; la concatenación de ambos conjuntos elevó la resolución a 18 genotipos. Cada uno de los seis hospedadores no caninos portaba un genotipo concatenado diferente, y los del hurón, el gato y el visón también se encontraron en aislados humanos o caninos. Los árboles muestran que los aislados de estos mamíferos están estrechamente relacionados con los que circulan en humanos y perros en el Mediterráneo; el aislado del caballo tuvo un genotipo único, con llamadas de base mixta en tres posiciones del maxicírculo y una nuclear |
+| Evidencia | Moderada: panel de genotipado evaluado formalmente y análisis filogenético con aislados de referencia, pero el número de muestras nuevas de hospedadores no caninos es pequeño (8 muestras de 6 especies); DOI verificado en Crossref (título, revista y autores coinciden) |
+| Tamaño de muestra y población | 44 secuencias analizadas (41 aislados únicos): 8 muestras nuevas de 6 especies de mamíferos en España, 3 controles y 32 aislados humanos/caninos previos, más la cepa de referencia JPCM5 |
+| ¿Replicado? | Parcial. La comparación con 32 aislados previamente caracterizados actúa como marco de referencia, pero no es una replicación independiente del panel en otra población |
+| Criterios de calidad | No aplica directamente (no es un modelo de IA/predicción; es un estudio de genotipado de patógenos). Principios que sí cumple: panel evaluado antes de su aplicación, uso de cepa de referencia y de aislados caracterizados previamente, y reporte de la ganancia de resolución al concatenar marcadores. Riesgo de sesgo evaluado con marco formal: no reportado |
+| Evidencia clínica | Sin evidencia clínica a gran escala publicada |
+| Aplicación | Vigilancia epidemiológica de la leishmaniosis visceral zoonótica: permite genotipar *L. infantum* en hospedadores distintos del perro y valorar su papel como reservorios conectados con los ciclos humano y canino |
+| Limitaciones | Muy pocas muestras por especie hospedadora; un panel dirigido de 28 SNP + 4 genes tiene menos resolución que la secuenciación de genoma completo; las llamadas mixtas del aislado equino sugieren posible infección mixta no resuelta |
+| Registros GMT relacionados | Por determinar |

@@ -1,0 +1,18 @@
+# Los hospitales de animales de compañía como puntos de convergencia de Enterococcus faecium multirresistente: epidemiología genómica de lo local a lo global en Shanghái
+
+| Elemento | Información |
+| --- | --- |
+| Publicación | Huang J, Xia L, Li Z, Zhang Y, Shang J, Sun B, Li M, Chen Y, Chen W, Cheng Z, Zhao H, Huang S, Zhu Y, Li Q. "Companion Animal Hospitals as Convergence Points for Multidrug-Resistant Enterococcus faecium: Local-to-Global Genomic Epidemiology in Shanghai, China". *Environmental Pollution*, 2026. [https://doi.org/10.1016/j.envpol.2026.129690](https://doi.org/10.1016/j.envpol.2026.129690) |
+| PMID | 43143302 |
+| Especie | Perro y gato (fuentes animales), con muestras humanas (personal) y ambientales; bacteria: *Enterococcus faecium* multirresistente |
+| Tema | Genotipificación de patógenos y resistencia antimicrobiana |
+| Metodología | Muestreo en 15 hospitales de animales de compañía de Shanghái (2022–2024); secuenciación de genoma completo (WGS) de aislados representativos y análisis conjunto con genomas globales; caracterización de complejos clonales y de la arquitectura de elementos genéticos móviles (MGE) |
+| Hallazgo | De 1.139 muestras se recuperaron 260 aislados, con una prevalencia global de multirresistencia del 75,0 %: la mayor en muestras ambientales (88,9 %), caninas (80,6 %) y felinas (77,0 %), y la menor en cepas asociadas al personal (14,3 %). La WGS de 92 aislados representativos, analizados junto con genomas globales hasta un total de 29.000, reveló la emergencia reciente del complejo clonal 94 (CC94) como linaje dominante en animales de compañía (44,7 % de las cepas de mascotas), frente al dominio histórico de CC17, con expansión sincrónica en humanos, animales y ambiente hospitalario en dos años. CC17 y CC94 difirieron en un orden de magnitud en carga de MGE (impulsada por IS256). Una región relacionada con vanM, potencialmente plasmídica, en un aislado canino resistente a vancomicina sugiere que determinantes de resistencia de último recurso pueden estar llegando al reservorio de animales de compañía |
+| Evidencia | Sólida: muestreo amplio multicéntrico (15 hospitales, 1.139 muestras), WGS con contexto global (29.000 genomas) y consistencia entre compartimentos (mascota, humano, ambiente); DOI verificado en Crossref (título, revista y autores coinciden) |
+| Tamaño de muestra y población | 1.139 muestras de 15 hospitales de animales de compañía de Shanghái (2022–2024); 260 aislados recuperados y 92 secuenciados, analizados con genomas globales hasta 29.000 en total |
+| ¿Replicado? | Parcial. El análisis integra genomas globales públicos como contexto comparativo, pero el muestreo primario es de una sola ciudad |
+| Criterios de calidad | No aplica directamente (no es un modelo de IA/predicción; es un estudio de epidemiología genómica). Principios que sí cumple: validación con contexto genómico global, muestreo multicéntrico y reporte de prevalencias por compartimento con denominadores. Riesgo de sesgo evaluado con marco formal: no reportado |
+| Evidencia clínica | Sin evidencia clínica a gran escala publicada |
+| Aplicación | Vigilancia One Health en hospitales veterinarios: respalda incluir el ambiente hospitalario y a las mascotas en la vigilancia de *E. faecium* multirresistente y vigilar la llegada de determinantes tipo vanM al reservorio de animales de compañía |
+| Limitaciones | Una sola ciudad (Shanghái) y periodo 2022–2024; la región vanM es «potencialmente plasmídica» (no demostrada funcionalmente); solo 92 de 260 aislados fueron secuenciados |
+| Registros GMT relacionados | Por determinar |

@@ -1,0 +1,18 @@
+# Estimación de parámetros genéticos para construir un índice de selección en ponedoras White Leghorn de la India
+
+| Elemento | Información |
+| --- | --- |
+| Publicación | Singh S, Kour A, Rajaravindra KS, Prince LLL, Rajkumar U, Kumar S, Chatterjee RN. "Genetic parameter estimation for constructing layer selection index in Indian White Leghorns". *Archives Animal Breeding*, 2026. [https://doi.org/10.5194/aab-69-781-2026](https://doi.org/10.5194/aab-69-781-2026) |
+| PMID | 43163973 |
+| Especie | Pollo (*Gallus gallus domesticus*), población White Leghorn seleccionada para mayor producción de huevos |
+| Tema | Selección genómica en animales de producción |
+| Metodología | Estimación de parámetros genéticos (heredabilidades aditivas y correlaciones genéticas) de rasgos económicos de peso corporal, peso y número de huevos a distintas edades y rasgos de calidad del huevo, en una población seleccionada por número de huevos hasta las 64 semanas (EP64), como base para construir un índice de selección |
+| Hallazgo | La heredabilidad aditiva fue moderada a alta para peso corporal y peso del huevo a distintas edades, pero baja para los rasgos de número de huevos; los rasgos tardíos EP64 y EP72 tuvieron heredabilidades muy bajas (0,09 ± 0,05 y 0,06 ± 0,04). La mayoría de los rasgos de calidad del huevo mostraron heredabilidades medias a altas. La correlación genética entre rasgos de número de huevos a edades consecutivas fue alta y positiva, y disminuyó al aumentar el intervalo; la correlación del número de huevos con peso del huevo y pesos corporales tardíos fue predominantemente negativa. EP64 y EP72 se correlacionaron genéticamente en grado alto con el peso del huevo a las 40 semanas (EW40), el peso corporal a las 40 y 52 semanas (BW40, BW52), la altura del albumen (AH) y la unidad Haugh (HU), por lo que los autores proponen explorar un índice que combine esos rasgos con la producción tardía de huevos |
+| Evidencia | Moderada: estimación de parámetros con errores estándar reportados en una población de selección real; es un estudio de genética cuantitativa clásica (sin genotipado), previo y necesario para diseñar el índice, que aún no está construido ni validado; DOI verificado en Crossref (título, revista y autores coinciden) |
+| Tamaño de muestra y población | Población White Leghorn india seleccionada por producción de huevos hasta las 64 semanas; la publicación no da en su resumen una cifra única verificable de animales, y se anota así en lugar de inventar un total |
+| ¿Replicado? | No. Parámetros estimados en una única población; su aplicabilidad a otras poblaciones de ponedoras requiere reestimación |
+| Criterios de calidad | No aplica directamente (no es un modelo de IA/predicción ni un estudio genómico; es genética cuantitativa clásica). Principios que sí cumple: reporte de heredabilidades con su error estándar y de la matriz de correlaciones genéticas relevante para el índice. Riesgo de sesgo evaluado con marco formal: no reportado |
+| Evidencia clínica | Sin evidencia clínica a gran escala publicada |
+| Aplicación | Diseño de índices de selección en ponedoras: sugiere combinar la producción tardía de huevos con peso del huevo y corporal y con calidad interna del huevo (AH, HU) para una producción de huevos más sostenible |
+| Limitaciones | Heredabilidades muy bajas de los rasgos objetivo tardíos (EP64, EP72): la respuesta directa a la selección sería lenta; correlaciones negativas entre número de huevos y peso del huevo/peso corporal que el índice debe equilibrar; el índice propuesto aún no se ha construido ni probado |
+| Registros GMT relacionados | Por determinar |
