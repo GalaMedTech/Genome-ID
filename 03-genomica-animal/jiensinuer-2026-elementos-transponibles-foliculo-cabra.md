@@ -1,0 +1,18 @@
+# Expresión fase-específica y potencial regulador de los elementos transponibles en el ciclo del folículo piloso de la cabra de cachemira
+
+| Elemento | Información |
+| --- | --- |
+| Publicación | Jiensinuer N, Liang Q, Ma Y, Hu L, Andersson G, Bongcam-Rudloff E, Wan P, Han J, Yang M. "Phase-Specific Expression and Regulatory Potential of Transposable Elements in the Cashmere Goat (Capra hircus) Hair Follicle Cycle". *Journal of Animal Science*, 2026. [https://doi.org/10.1093/jas/skag404](https://doi.org/10.1093/jas/skag404) |
+| PMID | 43177888 |
+| Especie | Cabra de cachemira (*Capra hircus*) |
+| Tema | Genómica animal |
+| Metodología | Análisis transcriptómico (RNA-seq) de todo el genoma de los elementos transponibles (TE) en piel a través de las tres fases del ciclo del folículo piloso (anágena, catágena y telógena); análisis de coexpresión y de localización genómica de los TE diferencialmente expresados respecto a genes foliculares; validación funcional por silenciamiento con siRNA del locus RTE-BovB DR1809839_dup139 en células primarias de papila dérmica de cabra de cachemira |
+| Hallazgo | Se identificaron 3.256 elementos transponibles diferencialmente expresados (DETE) con patrones de expresión muy específicos de fase; la transición telógena→anágena concentró la mayor reprogramación transcripcional (2.589 DETE y 6.351 genes diferencialmente expresados). Predominaron las familias LINE/L1 y LINE/RTE-BovB, específica de rumiantes. Los DETE se localizan de forma no aleatoria cerca de genes foliculares clave (BMP8A/B, WNT10A, grupos KRTAP, CASP8, ZEB2, MCL1 y PER2), con correlaciones de expresión compatibles con un papel regulador en cis. El silenciamiento del locus RTE-BovB DR1809839_dup139 redujo la expresión de su gen vecino PER2 y modificó la de LEF1, FOXN1, CTNNB1, ARNTL y CLOCK, lo que apoya una relación reguladora positiva sobre PER2 |
+| Evidencia | Sólida como estudio de genómica funcional: caracterización a escala genómica en las tres fases del ciclo con validación experimental (siRNA) de un locus candidato; el modelo regulador general sigue siendo generador de hipótesis, como reconocen los propios autores; DOI verificado en Crossref y resumen verificado en PubMed |
+| Tamaño de muestra y población | Muestras de piel de cabra de cachemira en las fases anágena, catágena y telógena del ciclo folicular, más cultivos primarios de células de papila dérmica; la publicación no da en su resumen una cifra única verificable de animales individuales |
+| ¿Replicado? | No: estudio único; la validación funcional se limita a un locus (DR1809839_dup139) en un modelo celular primario |
+| Criterios de calidad | No aplica directamente (no es un modelo de IA/predicción; es un estudio de genómica funcional y transcriptómica). Principios que sí cumple: validación experimental de un candidato (knockdown con siRNA), reporte transparente del carácter hipotético del modelo regulador. Evaluación formal del riesgo de sesgo: no reportada |
+| Evidencia clínica | Sin evidencia clínica a gran escala publicada |
+| Aplicación | Identifica elementos transponibles candidatos a marcadores genéticos para prolongar la fase de crecimiento y mejorar la regeneración cíclica de la fibra de cachemira en programas de cría molecular caprina; aporta una capa reguladora (ADN repetitivo) a la interpretación del genoma caprino |
+| Limitaciones | El papel regulador en cis es en su mayor parte correlativo (coexpresión y proximidad genómica); solo un locus fue validado funcionalmente y en células en cultivo, no in vivo; no se demuestra efecto sobre la producción o la calidad de la fibra en animales |
+| Registros GMT relacionados | Por determinar |
