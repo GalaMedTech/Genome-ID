@@ -1,0 +1,18 @@
+# Genómica de *Providencia stuartii* ST207 en carne de ave de venta al por menor: conversión lisogénica mediada por profagos candidata y correspondencia espaciador-profago CRISPR tipo I-F
+
+| Elemento | Información |
+| --- | --- |
+| Publicación | Shil S, Datta SP, Chowdhury J, Karmakar UK, Koner GS, Saha B, Ghosh SK, Mandal A, Debnath A. "Genomic insights into *Providencia stuartii* ST207 from retail poultry meat: candidate prophage-mediated lysogenic conversion and type I-F CRISPR spacer-prophage matching". *Molecular Genetics and Genomics*, 2026 (publicado el 14 de diciembre de 2026). [https://doi.org/10.1007/s00438-026-02560-7](https://doi.org/10.1007/s00438-026-02560-7) |
+| PMID | 43181534 |
+| Especie | *Providencia stuartii* ST207 (bacteria, posible reservorio de genes de resistencia antimicrobiana en aves) aislada de carne de ave de venta al por menor |
+| Tema | Genotipificación de patógenos y resistencia antimicrobiana |
+| Metodología | Secuenciación y ensamblado de genomas a partir de metagenomas (MAG) de cultivos de enriquecimiento; comparación de genoma central normalizada por sitio, mapeo de lecturas e identidad nucleotídica media (ANI); detección de profagos (Phigaro), de sistemas CRISPR-Cas y de genes de resistencia (ARG) a nivel de nucleótido y de proteína |
+| Hallazgo | Los seis genomas ST207 están emparentados pero no forman un único linaje clonal (las dos muestras mejor resueltas difieren en 14.861 SNP; el ANI dentro de la cohorte, mediana 99,01 %, no superó el ANI frente a genomas RefSeq no relacionados, 99,14 %). Se identificaron 17 regiones profágicas candidatas, incluida una de 32,3 kb con el gen cat3_1, cuya proteína es una acetiltransferasa de cloranfenicol tipo A (25,6 % de identidad con CAT-III, con los residuos catalíticos conservados) invisible para el cribado de ARG por nucleótidos. Un espaciador CRISPR tipo I-F de una muestra coincide con ese profago (96,88 % de identidad), firma compatible con conflicto CRISPR-fago pasado o en curso. aac(2')-Ia, catA3 y tet(B) estaban en las seis muestras y en casi todos los genomas RefSeq de la especie |
+| Evidencia | Análisis genómico comparativo cuidadoso que distingue parentesco de clonalidad y detecta un ARG divergente solo visible a nivel de proteína; los propios autores formulan la conversión lisogénica como candidata, no demostrada |
+| Tamaño de muestra y población | Seis genomas ensamblados desde metagenomas (completitud 74,6–100 %) de cultivos de enriquecimiento de carne de ave de venta al por menor en Bengala Occidental, India, comparados con genomas RefSeq de *P. stuartii* |
+| ¿Replicado? | No. Es la primera caracterización de este tipo en *P. stuartii* de carne de ave; no hay confirmación experimental (fenotípica) de la resistencia atribuida a cat3_1 |
+| Criterios de calidad | No aplica directamente (no es un modelo de IA/predicción; es un estudio de genómica de vigilancia). Principios que sí cumple: reporte transparente de la completitud parcial de los MAG y de los límites del ANI, y verificación por mapeo de lecturas. Confirmación fenotípica de resistencia no reportada |
+| Evidencia clínica | Sin evidencia clínica a gran escala publicada |
+| Aplicación | Vigilancia genómica de la seguridad alimentaria: incorporar la anotación a nivel de proteína junto al cribado por nucleótidos para no pasar por alto ARG divergentes transportados por profagos en bacterias no incluidas en la vigilancia rutinaria |
+| Limitaciones | Solo seis genomas, ensamblados desde metagenomas con completitud variable; la función de cat3_1 se infiere por homología proteica sin ensayo fenotípico; la coincidencia espaciador-profago no demuestra inmunidad CRISPR efectiva |
+| Registros GMT relacionados | Por determinar |
