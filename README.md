@@ -29,7 +29,7 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Oncología genómica](12-oncologia-genomica/)
 - [IA aplicada a la genómica veterinaria](13-ia-genomica-veterinaria/)
 
-### Índice de estudios (328)
+### Índice de estudios (345)
 
 **1. Identificación genética individual (24)**
 - [Validación de dos ensayos multiplex STR caninos según las recomendaciones ISFG](01-identificacion-genetica-individual/berger-2014-dos-multiplex-str-perro.md) — Berger et al. 2014
@@ -75,7 +75,7 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Diseño de un panel SNP para identificación de paternidad en la oveja Eşme](02-marcadores-snp-str/yilmaz-2025-panel-snp-ovino.md) — Yilmaz et al. 2025
 - [Selección y optimización de marcadores SNP para verificación de parentesco en cabras Chengdu Grey y Yunshang Black](02-marcadores-snp-str/hou-2026-panel-snp-parentesco-cabras-chengdu-yunshang.md) — Hou et al. 2026
 
-**3. Genómica animal (40)**
+**3. Genómica animal (43)**
 - [Pangenoma inmune del camello: grafo pangenómico y determinantes candidatos de resistencia a la viruela del camello](03-genomica-animal/abdel-aziem-2026-pangenoma-inmune-camello.md) — Abdel-Aziem 2026
 - [Genoma caprino de referencia ARS1](03-genomica-animal/bickhart-2017-genoma-caprino-ars1.md) — Bickhart et al. 2017
 - [Corridas de homocigosidad y regiones ricas en heterocigosidad en un hato de bovino Caracu](03-genomica-animal/borges-2026-roh-hrr-caracu-bovino.md) — Borges et al. 2026
@@ -117,6 +117,9 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Atlas de núcleos individuales del hígado de la gallina ponedora adulta y efecto de la anotación genómica enriquecida](03-genomica-animal/lagoutte-2026-atlas-nucleos-higado-ponedora.md) — Lagoutte et al. 2026
 - [Atlas regulador multitejido del bovino y variación no codificante diferenciada entre poblaciones](03-genomica-animal/wang-2026-atlas-regulador-multitejido-bovino.md) — Wang et al. 2026
 - [Divergencia postglacial de la foca gris y su reversión contemporánea](03-genomica-animal/konstantopoulou-2026-divergencia-postglacial-foca-gris.md) — Konstantopoulou et al. 2026
+- [Caracterización genómica comparada de los bovinos griegos Brachyceros y Katerini por secuenciación en pool](03-genomica-animal/kyrgiafini-2026-genomica-pool-bovino-griego-brachyceros-katerini.md) — Kyrgiafini et al. 2026
+- [Mapa exploratorio de variaciones de número de copias en el mithun Siangmi por resecuenciación](03-genomica-animal/kumar-2026-cnv-mithun-siangmi.md) — Kumar et al. 2026
+- [Paisaje de potenciadores H3K27ac resuelto por haplotipo en el cerdo: 448.648 potenciadores en 151 sitios](03-genomica-animal/jiang-2026-paisaje-potenciadores-h3k27ac-cerdo.md) — Jiang et al. 2026
 **4. Enfermedades hereditarias (34)**
 - [Mielopatía degenerativa canina — mutación SOD1](04-enfermedades-hereditarias/awano-2009-sod1-mielopatia-degenerativa.md) — Awano et al. 2009
 - [Base genética de la rotura del ligamento cruzado craneal en perros (COL5A1/COL1A1)](04-enfermedades-hereditarias/baird-2014-col5a1-col1a1-ligamento-cruzado-perro.md) — Baird et al. 2014
@@ -152,7 +155,7 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Toxicosis por cobre en Bedlington Terrier — deleción del exón 2 de COMMD1 (MURR1)](04-enfermedades-hereditarias/van-de-sluis-2002-commd1-toxicosis-cobre-bedlington.md) — van de Sluis et al. 2002
 - [Regulación genética diferencial de la displasia de cadera y la artrosis caninas](04-enfermedades-hereditarias/zhou-2010-displasia-cadera-artrosis-multirraza.md) — Zhou et al. 2010
 - [Toxicidad y eficacia de un vector AAV que combina silenciamiento y reemplazo de rodopsina en un modelo canino de retinosis pigmentaria RHO](04-enfermedades-hereditarias/dufour-2026-terapia-genica-rho-perro.md) — Dufour et al. 2026
-**5. Variantes asociadas con características físicas (32)**
+**5. Variantes asociadas con características físicas (33)**
 - [Patrones de color del perro explicados por promotores modulares de ASIP](05-variantes-rasgos-fisicos/bannasch-2021-asip-color-perro.md) — Bannasch et al. 2021
 - [Una arquitectura genética simple subyace a la variación morfológica en los perros](05-variantes-rasgos-fisicos/boyko-2010-arquitectura-morfologica-perro.md) — Boyko et al. 2010
 - [La variación del pelaje en el perro doméstico está gobernada por variantes en tres genes](05-variantes-rasgos-fisicos/cadieu-2009-rspo2-fgf5-krt71-pelaje-perro.md) — Cadieu et al. 2009
@@ -185,6 +188,7 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Paisaje hologenómico en pollo: variante intrónica de DOCK7 asociada a interacciones hospedador-microbioma y rasgos de producción](05-variantes-rasgos-fisicos/gong-2026-dock7-hologenomica-pollo.md) — Gong et al. 2026
 - [Variantes de cambio de sentido candidatas asociadas a la adaptación a la altitud en cabras nativas de Nepal](05-variantes-rasgos-fisicos/kawaguchi-2026-variantes-sentido-altitud-cabra-nepal.md) — Kawaguchi et al. 2026
 - [FHL1 y LOX modulan el desarrollo muscular pectoral por etapas en pollos indígenas](05-variantes-rasgos-fisicos/jiang-2026-fhl1-lox-desarrollo-muscular-pollo.md) — Jiang et al. 2026
+- [Dos variantes estructurales de novo solapadas en KIT y despigmentación extrema en una familia bovina](05-variantes-rasgos-fisicos/jivanji-2026-variantes-estructurales-kit-despigmentacion-bovino.md) — Jivanji et al. 2026
 **6. Pruebas genéticas veterinarias (19)**
 - [Consejo genético en medicina veterinaria: hacia una definición basada en la evidencia para la práctica de pequeños animales](06-pruebas-geneticas-veterinarias/adant-2025-consejo-genetico-veterinario.md) — Adant et al. 2025
 - [Pruebas genéticas directas al consumidor en perros: interpretación y comprensión por parte del público](06-pruebas-geneticas-veterinarias/adant-2026-comprension-publico-pruebas-dtc.md) — Adant et al. 2026
@@ -256,7 +260,7 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Consentimiento dinámico y revocable con blockchain para el uso secundario de datos de salud: revisión sistemática](08-blockchain-credenciales-geneticas/phuyal-2026-consentimiento-dinamico-blockchain-revision.md) — Phuyal et al. 2026
 - [Blockchain en la cadena agroalimentaria: revisión sistemática de oportunidades y retos](08-blockchain-credenciales-geneticas/vern-2025-blockchain-agroalimentario-revision.md) — Vern et al. 2025
 
-**9. Farmacogenómica veterinaria (20)**
+**9. Farmacogenómica veterinaria (21)**
 - [Metabolismo y disposición de fármacos en el gato: evidencia farmacocinética de diferencias entre especies y mecanismos moleculares (revisión)](09-farmacogenomica-veterinaria/court-2013-metabolismo-farmacos-felino-revision.md) — Court et al. 2013
 - [Identificación de una mutación en el receptor de rianodina porcino asociada a la hipertermia maligna](09-farmacogenomica-veterinaria/fujii-1991-ryr1-hipertermia-maligna-porcino.md) — Fujii et al. 1991
 - [La farmacogenómica de la glucoproteína P y su papel en medicina veterinaria (revisión)](09-farmacogenomica-veterinaria/martinez-2008-farmacogenomica-glucoproteina-p-revision.md) — Martinez et al. 2008
@@ -277,8 +281,9 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [CYP2B6 equino: identificación genómica, expresión y caracterización funcional con ketamina](09-farmacogenomica-veterinaria/peters-2013-cyp2b6-equino-ketamina.md) — Peters et al. 2013
 - [Análisis genético de los ortólogos equinos de CYP2D6 humano: complejidad de la familia CYP2D en caballos](09-farmacogenomica-veterinaria/scantamburlo-2023-cyp2d-equino.md) — Scantamburlo et al. 2023
 - [Análisis in silico e in vitro de variantes genéticas de las isoenzimas equinas CYP3A94, CYP3A95 y CYP3A97](09-farmacogenomica-veterinaria/vimercati-2019-cyp3a-equino-variantes.md) — Vimercati et al. 2019
+- [Genes de actividad neuronal asociados con la farmacocinética de la xilacina en caballos](09-farmacogenomica-veterinaria/bacon-2026-gwas-farmacocinetica-xilacina-caballo.md) — Bacon et al. 2026
 
-**10. Genotipificación de patógenos y resistencia antimicrobiana (48)**
+**10. Genotipificación de patógenos y resistencia antimicrobiana (57)**
 - [Genotipificación de cepas de campo del virus de la peste porcina africana por caracterización parcial del gen p72](10-patogenos-resistencia-antimicrobiana/bastos-2003-genotipado-p72-vppa.md) — Bastos et al. 2003
 - [La secuenciación de genoma completo revela los patrones locales de transmisión de *Mycobacterium bovis* entre bovinos y tejones](10-patogenos-resistencia-antimicrobiana/biek-2012-m-bovis-bovino-tejon.md) — Biek et al. 2012
 - [Salto del virus de influenza aviar altamente patógena H5N1 al ganado lechero](10-patogenos-resistencia-antimicrobiana/caserta-2024-h5n1-bovino-lechero.md) — Caserta et al. 2024
@@ -327,7 +332,16 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Caracterización genómica de *Escherichia coli* asociado a mastitis en Cerdeña](10-patogenos-resistencia-antimicrobiana/addis-2026-ecoli-mastitis-cerdena-genomica.md) — Addis et al. 2026
 - [Genoma completo de virus de la enfermedad de Newcastle subgenotipo VII.2 en Vietnam](10-patogenos-resistencia-antimicrobiana/nguyen-2026-newcastle-vietnam-genoma-completo.md) — Nguyen et al. 2026
 - [Genoma borrador de *E. coli* multirresistente Ec-AP06F de bovino en Bangladés](10-patogenos-resistencia-antimicrobiana/pondit-2026-ecoli-ec-ap06f-bovino-banglades.md) — Pondit et al. 2026
-**11. Selección genómica en animales de producción (19)**
+- [Aislamiento y caracterización genómica de un aislado de herpesvirus anguílido 1 de anguila americana enferma](10-patogenos-resistencia-antimicrobiana/li-2026-herpesvirus-anguila-anghv1-genoma.md) — Li et al. 2026
+- [Infección por *Cryptosporidium* en ardillas de Finlandia: subtipo zoonótico *C. mortiferum* gp60 XIVaA20G2T1](10-patogenos-resistencia-antimicrobiana/tipu-2026-cryptosporidium-ardillas-finlandia-gp60.md) — Tipu et al. 2026
+- [Construcción de un clon infeccioso del virus de la enteritis del visón y evaluación de su patogenicidad en visones](10-patogenos-resistencia-antimicrobiana/yao-2026-clon-infeccioso-virus-enteritis-vison.md) — Yao et al. 2026
+- [Investigación genómica de *Escherichia coli* productor de BLEE: rutas de transmisión One Health en Yakarta](10-patogenos-resistencia-antimicrobiana/puspandari-2026-ecoli-blee-yakarta-genomica-one-health.md) — Puspandari et al. 2026
+- [Los priones de reno noruego convergen en una sola cepa, distinta de las del desgaste crónico de Norteamérica](10-patogenos-resistencia-antimicrobiana/defranco-2026-priones-reno-noruego-cepa-cwd.md) — DeFranco et al. 2026
+- [El tratamiento con ceftiofur de la metritis aumenta el resistoma fecal en vacas lecheras](10-patogenos-resistencia-antimicrobiana/ray-2026-resistoma-fecal-ceftiofur-vacas-lecheras.md) — Ray et al. 2026
+- [Cambios temporales en Salmonella de reproductoras de pollo amarillo de Guangdong: ST92 y multirresistencia](10-patogenos-resistencia-antimicrobiana/li-2026-salmonella-gallinas-guangdong-genotipos-ram.md) — Li et al. 2026
+- [Diversidad genética de Paenibacillus larvae en Anatolia: 226 aislados, casi todos ERIC I](10-patogenos-resistencia-antimicrobiana/karaoglu-2026-diversidad-genetica-paenibacillus-larvae-abejas-anatolia.md) — Karaoğlu et al. 2026
+- [Portación longitudinal de E. coli productor de BLEE en perros con dieta cruda, sus dueños y el hogar](10-patogenos-resistencia-antimicrobiana/morgan-2026-ecoli-blee-perros-dieta-cruda-longitudinal.md) — Morgan et al. 2026
+**11. Selección genómica en animales de producción (22)**
 - [Implementación práctica y rentable de la selección genómica en la cría comercial de cerdos mediante imputación](11-seleccion-genomica-produccion/cleveland-hickey-2013-seleccion-genomica-porcino-imputacion.md) — Cleveland et al. 2013
 - [Selección genómica en la raza ovina lechera francesa Lacaune](11-seleccion-genomica-produccion/duchemin-2012-seleccion-genomica-lacaune.md) — Duchemin et al. 2012
 - [Cambios en los diferenciales de selección y los intervalos generacionales en el Holstein de EE. UU. como resultado de la selección genómica](11-seleccion-genomica-produccion/garcia-ruiz-2016-impacto-seleccion-genomica-holstein.md) — García-Ruiz et al. 2016
@@ -348,6 +362,9 @@ Genome ID es un proyecto en desarrollo. Este repositorio no es todavía un produ
 - [Varioma completo y genómica funcional para la predicción genómica de la grasa dorsal en cerdos](11-seleccion-genomica-produccion/zhou-2026-prediccion-genomica-grasa-dorsal-cerdo.md) — Zhou et al. 2026
 - [Consanguinidad genómica y señales de selección en razas bovinas lecheras de la India (ROH)](11-seleccion-genomica-produccion/kumar-2026-roh-razas-lecheras-india.md) — Kumar et al. 2026
 - [Prolificidad ovina: variantes de GDF9 y nuevos contribuyentes genéticos en razas canadienses](11-seleccion-genomica-produccion/poisson-2026-prolificidad-ovejas-gdf9.md) — Poisson et al. 2026
+- [Huellas de selección y consanguinidad genómica en el búfalo egipcio: 59.481 ROH y 20 regiones candidatas](11-seleccion-genomica-produccion/salem-2026-huellas-seleccion-consanguinidad-bufalo-egipcio.md) — Salem et al. 2026
+- [Huellas de selección divergentes entre el bovino Pingliang Red y el Hanwoo](11-seleccion-genomica-produccion/li-2026-huellas-seleccion-pingliang-hanwoo-bovino.md) — Li et al. 2026
+- [Huellas de selección en ovejas Dorper y tibetanas: crecimiento y adaptación a la altitud](11-seleccion-genomica-produccion/hu-2026-huellas-seleccion-oveja-dorper-tibetana.md) — Hu et al. 2026
 **12. Oncología genómica (17)**
 - [Linfoma canino — el exoma tumoral refleja el fondo genético de cada raza (TRAF3, FBXW7, POT1, PTEN)](12-oncologia-genomica/elvers-2015-exoma-linfomas-tres-razas.md) — Elvers et al. 2015
 - [Carcinoma ocular de células escamosas en caballo belga — la variante de riesgo DDB2 T338M](12-oncologia-genomica/knickelbein-2019-ddb2-scc-ocular-caballo-belga.md) — Knickelbein et al. 2020
